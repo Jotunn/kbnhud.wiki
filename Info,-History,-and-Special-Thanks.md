@@ -1,5 +1,5 @@
 # Info and History
-Back in December 2011, I discovered KNHUD, and loved it. It was, however, thoroughly broken, having not been updated by Chippy for about 6 months. I took it upon myself to learn HUD coding and fix the damn thing myself.  In April 2012, I met Quartz, who jumped in and we worked together on version 3.0.0. Now, closing on 2 years later, I have kept the super minimalistic look and design of the main elements, with a bit of changes and some additions. The HUD remains a Competitive HUD through and through, primarily designed with 6v6 in mind. 
+Back in December 2011, I discovered KNHUD, and loved it. It was, however, thoroughly broken, having not been updated by Chippy for about 6 months. I took it upon myself to learn HUD coding and fix the damn thing myself.  In April 2012, I met Quartz, who jumped in and we worked together on version 3.0.0. Now, closing on 2 years later, I have kept the super minimalistic look and design of the main elements, with a bit of changes and some additions. The HUD remains a HUD made for Competitive TF2 through and through, primarily designed with 6v6 in mind. 
 
 # Special Thanks
 This goes to Quartz, who helped me make the HUD what it is now.
