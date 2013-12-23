@@ -10,4 +10,4 @@ We would like to also extend our thanks to Sinders and chippy for providing help
 
 Thanks also goes to all those who joined our steam group and join our group chats to give us pointers. We want to hear from y'all.
 
-We would also like to thank all the people who got involved in playtesting 3.0.0 in its alpha/beta stages. You helped shape the final rendition of the HUD, now all we have to do are bug fixes. 
+We would also like to thank all the people who got involved in playtesting 3.0.0 in its alpha/beta stages. You helped shape the final rendition of the HUD, now all we have to do are bug fixes, same goes to those who helped me un-kink the kinks in 4.0.0
