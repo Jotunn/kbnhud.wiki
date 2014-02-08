@@ -1,6 +1,6 @@
 ## This is the changelog for the HUD. Obviously.
 
-### KBNHud 4.0.1 (2/7/14)
+### KBNHud 4.0.1 (Full changelog in download) (2/7/14)
 Fixed changes to loadout panel
 
 Fixed changes to backpack panels
