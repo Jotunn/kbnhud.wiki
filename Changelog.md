@@ -1,5 +1,10 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud 4.0.1 (2/7/14)
+Fixed changes to loadout panel
+Fixed changes to backpack panels
+Updated to FOG's crosshairs V3, updated crosshair setup and customization system
+
 ### KBNHud 3.6.9.2 (6/6/13)
 Fixed new loadout panel thingy.
 
