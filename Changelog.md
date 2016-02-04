@@ -1,5 +1,10 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud 4.0.2 (6/11/14)
+More minimal taunt selection dialog
+
+Any and all broken pieces of engy build/destroy menus
+
 ### KBNHud 4.0.1 (Full changelog in download) (2/7/14)
 Fixed changes to loadout panel
 
