@@ -224,7 +224,7 @@ Added new tournament spectator panels (Thanks Rays!)
 
 Fixed stuff for vaccinator as best I could while being limited by Valve's fetish for hardcoding stuff
 
-### KBNHud 3.6.5 (12/11/2012)
+### KBNHud 3.6.5 (12/11/12)
 **HAPPY BIRTHDAY KBNHud!**
 
 I put this HUD together for the first time on 12/11/11, one year ago from the day I'm releasing this update, and released it after two months of indecision over whether or not to release it at all. I now know I made the right decision to release it. My skills in this field have come such a long way since the first release, and I have to thank so many people for making this possible. I can't believe its already been an entire year.
@@ -253,36 +253,36 @@ Chippy for letting Quartz and I use old KNHUD as a base for this HUD
 
 So many other people who have given feedback, support, help, and suggestions. 
 
-### KBNHud 3.5.5 (12/5/2012)
+### KBNHud 3.5.5 (12/5/12)
 Added main menu navigation setup for controllers
 
 Switched back to having 3 layers of buttons on main menu
 
 Fixed other stuff that Valve broke when updating for Big Picture mode
 
-### KBNHud 3.5.4
+### KBNHud 3.5.4 (11/30/12)
 Added HUD name and current version to both main menus
 
 Added the new meters from last update
 
-### KBNHud 3.5.3
+### KBNHud 3.5.3 (11/16/12)
 Added no health cross numbers override back
 
 Changed Health cross centering, overheal/low health indicator, etc for better centering and less lopsidedness
 
 Fixed placement of Diamondback crits counter
 
-### KBNHud 3.5.2
+### KBNHud 3.5.2 (11/8/12)
 Fixed crashing on joining MvM queue
 
 Fixed minor parts of the tournament HUD
 
 Fixed the top panel showing the classes cutting off in Calignous Caper
 
-### KBNHud 3.5.1.2
+### KBNHud 3.5.1.2 (11/4/12)
 Fixed main menu stuff
 
-### KBNHud 3.5.1
+### KBNHud 3.5.1 (10/31/12)
 Added smaller halloween boss health meter
 
 Added new placements for tournament HUD panels (ExTV style placement and one other
@@ -301,7 +301,7 @@ Fixed some minmode issues
 
 Special thanks to Ap Mana for tournament panel advice
 
-### KBNHud 3.5.0
+### KBNHud 3.5.0 (10/27/12)
 Added Wheel of Fate icons
 
 Added a whole host of custom MvM panels to fit HUD style
@@ -314,7 +314,7 @@ Fixed kill counter going to "1..." when you have over 100 kills (minmode on and 
 
 I still have no idea why it crashes when joining an MvM queue
 
-### KBNHud 3.4.6.2
+### KBNHud 3.4.6.2 (10/14/12)
 Added a new, fixed simple text menu
 
 Added previously used class image that shows on all classes, not just showing the disguise you have on
@@ -325,7 +325,7 @@ Fixed crashing at lobby menus
 
 Special thanks to Quartz for new text menu
 
-### KBNHud 3.4.6
+### KBNHud 3.4.6 (10/7/12)
 Added better class images that only show up when using a disguise as a spy to compromise between those who want it for spy and those who don't want default class images at all
 
 Swapped the backpack color for genuine and self made/community items because they were reversed
@@ -340,12 +340,12 @@ Fixed issue causing the damage circle to not appear in hudlayout.res
 
 Removed simple KNHUD text menu due to updating issues and general glitches
 
-### KBNHud 3.4.5.2
+### KBNHud 3.4.5.2 (9/21/12)
 Added class images in default location at bottom left of screen to aid spies
 
 Added new counter for MvM money that is still on the ground
 
-### KBNHud 3.4.5
+### KBNHud 3.4.5 (8/25/12)
 Added new round timers
 
 Added new, fixed item inspect panel
@@ -356,21 +356,21 @@ Moved voice chat to middle right of screen to accomodate new inspect panel, also
 
 Special thanks to "chaosk | jollyranchers" (steam name) for providing the concept and basis of the new timers and inspect panel.
 
-### KBNHud 3.4.4
+### KBNHud 3.4.4 (8/23/12)
 Changed MvM scoreboard from stock to fit style and added difficulty text
 
 Fixed disguise status panel interfering with cloak bar and healer ID panel
 
 Fixed more tiny bugs
 
-### KBNHud 3.4.3.2
+### KBNHud 3.4.3.2 (8/20/12)
 Moved credits counter to left of health to prevent clipping with end of wave winpanel
 
 Removed help text from canteen counter and moved it to the right of ammo to prevent clipping with end of wave winpanel
 
 Fixed respawn timer on tournament panels
 
-### KBNHud 3.4.3
+### KBNHud 3.4.3 (8/20/12)
 Added better canteen meter
 
 Moved credits counter to below health
@@ -379,7 +379,7 @@ Added sapper to the label of the hype meter
 
 Fixed health showing above sentry busters and giants
 
-### KBNHud 3.4.1
+### KBNHud 3.4.1 (8/18/12)
 Added more hidden MvM shit
 
 Moved tournament respawn timer to top left due to MvM requirements, and made it use a larger font
@@ -388,17 +388,17 @@ Fixed Tournament mode HUD as a whole
 
 Removed secondary TargetID system due to complications
 
-### KBNHud 3.4.0
+### KBNHud 3.4.0 (8/16/12)
 Added all the MvM stuff
 
 Added MvM button to main menu
 
 Thanks to Sinders for help making this update
 
-### KBNHud 3.2.4
+### KBNHud 3.2.4 (8/2/12)
 Added Cleaver meter
 
-### KBNHud 3.1.4
+### KBNHud 3.1.4 (7/29/12)
 Added new TargetID panels
 
 Note: First release on new gaming computer. New download should be free of all the junk folders the ones made on the old Mac had
@@ -407,10 +407,10 @@ Added install instructions for 64-bit windows to readme
 
 Thanks to Sinders for new TargetID panels
 
-### KBNHud 3.1.3
+### KBNHud 3.1.3 (7/13/12)
 Fixed Freezecam panels
 
-### KBNHud 3.1.2
+### KBNHud 3.1.2 (7/10/12)
 Added in old KNHUD text menu as override, modded to include scoreboard switch buttons
 
 Fixed dueling score panel on scoreboard
@@ -421,15 +421,15 @@ Removed broken health cross removal overrides
 
 Special thanks to Sinders and e.v.e HUD for the Special Delivery CTF panel fix code.
 
-### KBNHud 3.1.1
+### KBNHud 3.1.1 (7/10/12)
 Fixed even more stuff from Pyromania update.
 
-### KBNHud 3.1.0
+### KBNHud 3.1.0 (7/1/12)
 Added Focus meter for new Sniper Rifle
 
 Fixed Marked for Death images and milk images
 
-### KBNHud 3.0.0
+### KBNHud 3.0.0 (5/29/12)
 Added CUSTOMIZATIONS! (Now you can choose some optional customizations to the HUD to modify it to your liking)
 
 Added black circle around crosshair that blinks when you damage enemies (Can be enabled or disabled);
@@ -487,35 +487,35 @@ We would like to thank Summoner for being the first one to show up in the group 
 And of course we can't forget our creators: Special thanks to Chippy(the creator of KNHud) and Sinders(the creator of e.v.e HUD) which was responsible for most of the v3 updates. More thanks to Sinders for providing us with help when we needed it.
 
 
-### KBNHud 2.8.2:
+### KBNHud 2.8.2 (5/3/12)
 Fixed main menu in accordance with May 3rd update.
 
-### KBNHud 2.8.1:
+### KBNHud 2.8.1 (4/25/12)
 Reverted strange backpack colors and genuine backpack colors to their originals.
 
-### KBNHud 2.8:   
+### KBNHud 2.8 (4/21/12)
 Moved newer meters closer to crosshair. Added a health received notification, team colored bar next to health cross, improved legibility of Target ID health numbers, and reverted to KNHUD 6v6 and 12v12 scoreboards.
 
-### KBNHud 2.6: 
+### KBNHud 2.6 (4/16/12)
 Fixed Spy-cicle meter to not cover the text stating the weapon your disguise is wearing, and added a complex, detailed new menu for those who want it.
 
-### KBNHud 2.4:
+### KBNHud 2.4 (4/13/12)
 Made an emergency complete rebuild of HUD and HUD elements as I was encountering severe errors; and added the PVHUD end-of-round leaderboard panel as well as getting the health cross to work in player and spectator view. This includes when you look at someone and the disguise status panel when playing spy.
 
-### KBNHud 2.3:
+### KBNHud 2.3 (3/26/12)
 I like the PVHud alt main menu and scoreboards. I hope you do too. Minmode toggles to 6v6 (12 player) competitive scoreboard. Turning minmode off goes back to 16v16 (32 player). I did this because some of us play on servers with more than 24 slots.
 
-### KBNHud 2.1:
+### KBNHud 2.1 (3/1/12)
 Added a Building monitor set more characteristic of KNHud, with all but the counters and meters transparent, and kill counters.
 
-### KBNHud 2.0:
+### KBNHud 2.0 (2/22/12)
 Added engineer building notifications that include sentry kill counters. These are from e.v.e Hud. Credit to Sinders, the creator of e.v.e HUD
 
-### KBNHud 1.2:
+### KBNHud 1.2 (2/18/12)
 Removed files from scripts folder that applied to some of my own skins/mods
 
-### KBNHud 1.1:
+### KBNHud 1.1 (2/13/12)
 No Changelog
 
-### KBNHud:
+### KBNHud (Made on 12/11/11, released on (2/12/12)
 No Changelog
