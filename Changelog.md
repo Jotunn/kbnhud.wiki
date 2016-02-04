@@ -194,4 +194,13 @@ I like the PVHud alt main menu and scoreboards. I hope you do too. Minmode toggl
 Added a Building monitor set more characteristic of KNHud, with all but the counters and meters transparent, and kill counters.
 
 ### KBNHud 2.0:
-Added engineer building notifications that include sentry kill counters. These are from e.v.eHud. Credit to the creator of e.v.e HUD
+Added engineer building notifications that include sentry kill counters. These are from e.v.e Hud. Credit to Sinders, the creator of e.v.e HUD
+
+### KBNHud 1.2:
+Removed files from scripts folder that applied to some of my own skins/mods
+
+### KBNHud 1.1:
+No Changelog
+
+### KBNHud:
+No Changelog
