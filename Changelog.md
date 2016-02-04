@@ -1,9 +1,130 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v419A2 (2/2/16)
+Fixed new team icons (eeugh) not showing up on scoreboard. Team names will also properly show up when in tournament mode and names are set by the team. 
+
+Added override that disables the team icons in scoreboard and moves team names back to where they were placed before. (Hotfix 1)
+
+### KBNHud v419 (2/1/16)
+Fixed scoreboard cutting off player names. Done my reducing space between other elements. Names will still be cut off on the sixes and highlander scoreboards due to the reduced overall width, but it is far less obnoxious than before. If the Ping value is cut off in the minmode scoreboards, disable and re-enable minmode. Did the trick for me.
+
+Fixed overlapping of item meters, and in the process, standardizing the design of all the item effect meters to the same style, wide and thin instead of a mix of that and thick, short ones. To tell the difference, simply remember that the order in which the meters are stacked corresponds to which weapon slot they read from. If a scout has the Soda Popper/Baby Face's Blaster, Mad Milk/Cleaver, and the Sandman/Wrap Assassin equipped,
+the Soda Popper/Blaster meter will be on top, Milk/Cleaver in the middle, and Sandman/Assassin at the bottom. Same for Soldier's Grordbort weapons, Focus meter over Jarate, Loose Cannon over Shield charge, etc.
+
+### KBNHud v418A2 (12/20/15)
+Fixed animations file issue that prevented access to new missions
+
+### KBNHud v418 (12/20/15)
+Added Tough Break stuff
+
+Fixed more random small things
+
+Sorry I took two days to realize that a major update happened.
+
+### KBNHud v417A2 (11/20/15)
+Added preliminary support for new Steam Controller HUD elements, however, testing and refining these requires me to have a steam controller, and that requires money that I don't have
+
+Disabled Scream Fortress 2015 stuff
+
+Took a while to realize that I had to disable Halloween 2015 stuff because of Fallout 4; hence the name of the update.
+
+### KBNHud v417 (10/29/15)
+Added Mannpower PowerUp icons
+
+Fixed stuff for Scream Fortress 2015
+
+Fixed font issues in all overrides
+
+### KBNHud v416 (10/13/15)
+Renamed all instances of the main font from kbn to actual font name, MavenPro (i.e kbnBlack12 is now MavenProBlack12)
+
+Changed placement of MvM power canteen counter to be below currency numbers
+
+Moved some parts of MvM scoreboard (move and enlarged map name and campaign name)
+
+Removed yellow background from missed currency counter
+
+Fixed most of Robot Destruction HUD, further modification would require me making whole new images and sprites to work with, so this is unlikely
+
+Other minor edits to robot destruction HUD
+
+Made edits to Player Destruction that are very similar to edits to RD mentioned above
+
+Fixed numerous minor things, too many to list here
+
+Fixed most, if not all issues caused by invasion update
+
+### KBNHud v415 (9/10/15)
+Changed to a custom-ish Pass Time HUD
+
+Fixed green numbers on all scoreboards: big board, sixes, and highlander
+
+Fixed Backpack panels
+
+Fixed Gun Mettle rarity colors
+
+### KBNHud v414A2 (7/5/15)
+Changed HUD update numbering scheme. A2, A3, and onward indicate a mini 
+patch to the latest update. It is also faster to type, and easier for 
+the Gamebanana mirror. LAZINESS INBOUND!
+
+Fixed new spectator information
+
+Removed custom Tournament mode spectator panel placements. Valve broke the 
+two panels being moved independently of each other, so no point in
+custom placements
+
+Special thanks to my mixtape
+
+### KBNHud 4.1.4 (7/2/15)
+Added scoreboard override that changes the 6v6 (sixes) minmode scoreboard to a highlander 9v9 
+
+Added Gun Mettle Update Scoreboard changes (coins)
+
+Renamed CUSTOMIZATIONS folder to Overrides
+
+Renamed "Damage Circle" to "Hit marker" everywhere it is mentioned to be more general, given the ease of customizing the shown shape
+
+Switched off all-caps in the overrides stuff
+
+Note: Have a good one everybody! Enjoy spy not smacking his face with his own gun!
+
+Special thanks to Delfy for the new hitmarker code and stuff, and 1112e for the edition name
+
+### KBNHud 4.1.3 (10/30/14)
+Fixed all the crap Valve broke
+
+The TargetID is sorta transparent because it's opacity is now linked to a client-side (your computer) ConVar. I don't know the exact command to change the opacity as I write this, but I will find it. The Health showing above their heads will jitter and flash a crapton because of how Valve rigged it to attach to the playermodels, and when they go up stairs, it will be near impossible to read. I disagree with this change personally.
+
+### KBNHud 4.1.2 (9/26/14)
+Widened server name box on big scoreboard (finally) and cleaned up some other bits on the scoreboard.
+
+Fixed backpack panels
+
+Fixed Huntsman showing two arrow meters(this has the side effect of the demoman's sticky launcher charge meter having marker lines)
+
+Fixed highest killstreak player on the end-of-round winpanel not being shown
+
+Still haven't figured out why the ammo counters still have the reddish/blue-ish tint to them. Sorry for those whom are annoyed with this problem.
+
+### KBNHud 4.1.1 (7/1/14)
+Added main menu server shortcut buttons
+
+Fixed MvM scoreboard
+
+Fixed Blue player panels being cut off in Advanced Spectator
+
+Special thanks to Sinders for server shortcut button code
+
+### KBNHud 4.1.0 (6/19/14)
+Changelog deleted by accident
+
 ### KBNHud 4.0.2 (6/11/14)
 More minimal taunt selection dialog
 
-Any and all broken pieces of engy build/destroy menus
+Fixed any and all broken pieces of engy build/destroy menus
+
+Special thanks to Sinders for lending me a pip boy to fix the menus
 
 ### KBNHud 4.0.1 (Full changelog in download) (2/7/14)
 Fixed changes to loadout panel
