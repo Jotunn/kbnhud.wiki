@@ -170,7 +170,62 @@ Fixed even more stuff from Pyromania update.
 Fixed some stuff after Pyromania update and added Focus meter for sniper.
 
 ### KBNHud 3.0.0
-Details in download. Way too many to list them all here. Go get it.
+Added CUSTOMIZATIONS! (Now you can choose some optional customizations to the HUD to modify it to your liking)
+
+Added black circle around crosshair that blinks when you damage enemies (Can be enabled or disabled);
+
+Added Spy disguise outline animation (don't worry its a small one ;])
+
+Added HP bucket indicator, now can either just be text, text with an outline, or keep the cross and have an outline;
+
+Added some new minimal animations;
+
+Changed Player HP cross completely redesigned as well as team indicator;
+
+Changed Scoreboard now is 16v16 instead of 12v12 (6v6 is still there through mainmenu);
+
+Changed Mainmenu completely new (thanks Sinders!) Now clean and really stylish;
+
+Changed TargetUI & HealerUI completely redesigned! Now better visibility and has a HP cross;
+
+Changed Disguise status also completely redesigned like TargetUI;
+
+Changed Objective Timers;
+
+Changed KOTH Timers;
+
+Changed CTF Objective Panel;
+
+Changed Every single item meter is now more visible;
+
+Changed Hud is now 2px more centered, a minor change that was bugging us for some time;
+
+Changed Winpanel;
+
+Changed Engineer building status;
+
+Changed class menu;
+
+Payload race indicator is now in one track only;
+
+Changed Freezepanel(thanks Sinders!); 
+
+Changed Arena winpanel
+
+Fixed lots of main menu bugs related to replay menu, the item menu and the Mann Co. Store
+
+Fixed some misplaced HUD elements which were blocking vital information
+
+Fixed small bugs and misplaced elements
+
+Fixed haunted item backpack color
+
+Note: The Black circle may need to have its position changed if you aren't using 1920x1080 or 1680x1050 resolution, or haven't disabled it using the override. (See readme for instructions on how to do this)
+
+We would like to thank Summoner for being the first one to show up in the group chat and actually helping us improve by providing feedback as well as his opinions. Also we would like to thank Ryte, Soup8 and Mentlegen for providing continuous feedback on the Alpha and Beta releases as well as everyone who showed up in group chats and helped in testing.
+
+And of course we can't forget our creators: Special thanks to Chippy(the creator of KNHud) and Sinders(the creator of e.v.e HUD) which was responsible for most of the v3 updates. More thanks to Sinders for providing us with help when we needed it.
+
 
 ### KBNHud 2.8.2:
 Fixed main menu in accordance with May 3rd update.
