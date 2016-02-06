@@ -3,7 +3,7 @@
 ### KBNHud v419A2 (2/2/16)
 Fixed new team icons (eeugh) not showing up on scoreboard. Team names will also properly show up when in tournament mode and names are set by the team. 
 
-Added override that disables the team icons in scoreboard and moves team names back to where they were placed before. (Hotfix 1)
+Changed default scoreboard to one that has no team icons, enabled by a patch made to the game, and created overrides for either the sixes or highlander boards to not have team icons (default) or to have them. **Note that having the icons significantly reduces the space for competitive team names on all the boards, especially the small boards.** (Hotfix 1)
 
 ### KBNHud v419 (2/1/16)
 Fixed scoreboard cutting off player names. Done by reducing space between other elements. Names will still be cut off on the sixes and highlander scoreboards due to the reduced overall width, but it is far less obnoxious than before. If the Ping value is cut off in the minmode scoreboards, disable and re-enable minmode. Did the trick for me.
