@@ -149,6 +149,7 @@ Changed the setup of many lines of code so streamline customization
 Changed design of the disguise status panel slightly
 
 **MAJOR COLOR CUSTOMIZATION CHANGES FOLLOW; SEE README FOR CUSTOMIZATION INSTRUCTIONS**
+
 Moved damage circle color changing to the Customization section of ClientScheme.res
  
 Moved damage indicator color changing to the Customization section of ClientScheme.res
