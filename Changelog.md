@@ -6,10 +6,9 @@ Fixed new team icons (eeugh) not showing up on scoreboard. Team names will also 
 Added override that disables the team icons in scoreboard and moves team names back to where they were placed before. (Hotfix 1)
 
 ### KBNHud v419 (2/1/16)
-Fixed scoreboard cutting off player names. Done my reducing space between other elements. Names will still be cut off on the sixes and highlander scoreboards due to the reduced overall width, but it is far less obnoxious than before. If the Ping value is cut off in the minmode scoreboards, disable and re-enable minmode. Did the trick for me.
+Fixed scoreboard cutting off player names. Done by reducing space between other elements. Names will still be cut off on the sixes and highlander scoreboards due to the reduced overall width, but it is far less obnoxious than before. If the Ping value is cut off in the minmode scoreboards, disable and re-enable minmode. Did the trick for me.
 
-Fixed overlapping of item meters, and in the process, standardizing the design of all the item effect meters to the same style, wide and thin instead of a mix of that and thick, short ones. To tell the difference, simply remember that the order in which the meters are stacked corresponds to which weapon slot they read from. If a scout has the Soda Popper/Baby Face's Blaster, Mad Milk/Cleaver, and the Sandman/Wrap Assassin equipped,
-the Soda Popper/Blaster meter will be on top, Milk/Cleaver in the middle, and Sandman/Assassin at the bottom. Same for Soldier's Grordbort weapons, Focus meter over Jarate, Loose Cannon over Shield charge, etc.
+Fixed overlapping of item meters, and in the process, standardized the design of all the item effect meters to the same style, wide and thin instead of a mix of that and thick, short ones. To tell the difference, simply remember that the order in which the meters are stacked corresponds to which weapon slot they read from. If a scout has the Soda Popper/Baby Face's Blaster, Mad Milk/Cleaver, and the Sandman/Wrap Assassin equipped, the Soda Popper/Blaster meter will be on top, Milk/Cleaver in the middle, and Sandman/Assassin at the bottom. Same for Soldier's Grordbort weapons, Focus meter over Jarate, Loose Cannon over Shield charge/Sticky carge, etc.
 
 ### KBNHud v418A2 (12/20/15)
 Fixed animations file issue that prevented access to new missions
