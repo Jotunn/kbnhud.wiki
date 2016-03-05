@@ -1,7 +1,30 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v420 (3/4/16)
+Added new, tile main menu, based off the guts of the RevHUD menu, with multiple modifications to improve aesthetics and layout, added as an override.
+
+Added improved advanced options menu, with game settings autoloader, i.e it autoloads max fps config when selected, with no need of restarting the game, and the setting will persist after a game restart.
+
+Added classic KBNHud class selection screen, complete with "E" for loadout and "R" for random class keyboard shortcuts as override.
+
+Added custom main menu background, a lovely picture of my home.
+
+Added keyboard shortcuts to the default class selection menu, cleaned up the file.
+
+Changed Default Main menu to Maven Pro font and added DemoUI button, also changed some icons.
+
+Fixed for compliance with competitive beta.
+
+Fixed simple main menu, internally overhauling it in the process.
+
+Fixed all current console errors pertaining to issues in HUD files after putting it off for literal years, HUD should cause exactly ZERO console errors now.
+
+Fixed duel status panel in highlander mini-scoreboard.
+
 ### KBNHud v419A2 (2/2/16)
 Fixed new team icons (eeugh) not showing up on scoreboard. Team names will also properly show up when in tournament mode and names are set by the team. 
+
+Special thanks to [Dave|7corners](http://steamcommunity.com/profiles/76561198115498092/) for helping me fix the dueling stats panel, and to Decimation for the basis of the advanced options menu, and to [ZHnecc](http://steamcommunity.com/id/ZHnecc) for helping design the new tile menu.
 
 Changed default scoreboard to one that has no team icons, enabled by a patch made to the game, and created overrides for either the sixes or highlander boards to not have team icons (default) or to have them. **Note that having the icons significantly reduces the space for competitive team names on all the boards, especially the small boards.** (Hotfix 1)
 
