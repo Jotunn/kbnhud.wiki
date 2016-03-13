@@ -1,5 +1,24 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v420A2 (3/12/16)
+Added [Clovervidia's](https://steamcommunity.com/sharedfiles/filedetails/?id=167785751) captions to the HUD as a default part of the package. To make them work (on any OS), you must add the following to your autoexec.cfg:
+				
+				closecaption 1
+				cc_subtitles 1
+				cc_lang "clovervidiar"
+				cc_predisplay_time 0
+
+Fixed Main menu Stress test icons
+
+Fixed issues in ClientScheme and Hudlayout
+
+Fixed issue with main HUD font and all other custom fonts not loading properly unless the fonts were installed to your computer.
+
+Special thanks to [Clovervidia](https://steamcommunity.com/sharedfiles/filedetails/?id=167785751) for the captions
+
+### KBNHud v420A1 (3/5/16)
+Fixed error with advanced options menu where FPS cap could be set resetting itself to 30 from 300. (Removed option entirely)
+
 ### KBNHud v420 (3/4/16)
 Added new, tile main menu, based off the guts of the RevHUD menu, with multiple modifications to improve aesthetics and layout, added as an override.
 
