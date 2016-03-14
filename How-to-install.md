@@ -9,7 +9,7 @@ To do so, go to KBNHud/resource/fonts, and select all the files in there, right 
 __TO MAKE THE INCLUDED CAPTIONS WORK, YOU MUST ADD THE FOLLOWING TO YOUR autoexec.cfg:__
 				
 				closecaption 1
-				cc_subtitles 1
+				cc_subtitles 0
 				cc_lang "clovervidiar"
 				cc_predisplay_time 0
 
