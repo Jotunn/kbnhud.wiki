@@ -10,7 +10,7 @@ __TO MAKE THE INCLUDED CAPTIONS WORK, YOU MUST ADD THE FOLLOWING TO YOUR autoexe
 				
 				closecaption 1
 				cc_subtitles 0
-				cc_lang "clovervidiar"
+				cc_lang "clovervidiac"
 				cc_predisplay_time 0
 
 ### Windows
