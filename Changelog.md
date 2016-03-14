@@ -4,7 +4,7 @@
 Added [Clovervidia's](https://steamcommunity.com/sharedfiles/filedetails/?id=167785751) captions to the HUD as a default part of the package. To make them work (on any OS), you must add the following to your autoexec.cfg:
 				
 				closecaption 1
-				cc_subtitles 1
+				cc_subtitles 0
 				cc_lang "clovervidiar"
 				cc_predisplay_time 0
 
