@@ -1,5 +1,19 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v420A4 (3/25/16)
+Added new main menu Streamer button, see people currently streaming TF2 on Twitch.tv to all main menus.
+
+Changed custom main menu background to one of my hometown, the game is to see who knows what town it is and its historical significance.
+
+Fixed round timers not appearing in and out of comp mode.
+
+Fixed missing animation for in game player icons at the top of the screen.
+
+### KBNHud v420A3 (3/18/16)
+Added new player panels for comp mode at the top of the screen, compatibility for stress test 8+9
+
+Moved chatbox to top left corner to prevent overlapping with tournament spectator panels
+
 ### KBNHud v420A2 (3/12/16)
 Added [Clovervidia's](https://steamcommunity.com/sharedfiles/filedetails/?id=167785751) captions to the HUD as a default part of the package. To make them work (on any OS), you must add the following to your autoexec.cfg:
 				
