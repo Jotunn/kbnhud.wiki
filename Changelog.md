@@ -1,5 +1,12 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v420A5 (5/12/16)
+Fixed broken winpanel. Unfortunately, the existing winpanel could not be fixed, and so I made a new one, and with it, a matching Arena winpanel.
+
+Fixed team coloring on KOTH round timers.
+
+Fixed arena team counters
+
 ### KBNHud v420A4 (3/25/16)
 Added new main menu Streamer button, see people currently streaming TF2 on Twitch.tv to all main menus.
 
