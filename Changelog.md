@@ -1,5 +1,10 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v420A6 (6/9/16)
+Fixed missing demo options in advanced options menu.
+
+Fixed Ammo counters having pink and cyan shades and made them show up white again after three years of this issue persisting.
+
 ### KBNHud v420A5 (5/12/16)
 Fixed broken winpanel. Unfortunately, the existing winpanel could not be fixed, and so I made a new one, and with it, a matching Arena winpanel.
 
