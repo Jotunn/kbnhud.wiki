@@ -1,5 +1,13 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v421A2 (7/7/16)
+Fixed main menu buttons not functioning
+
+Removed tile main menu due to needing extended fixing
+
+### KBNHud v421 (7/7/16)
+Fixed HUD not loading due to new versioning system, along with some main menu issues
+
 ### KBNHud v420A6 (6/9/16)
 Fixed missing demo options in advanced options menu.
 
