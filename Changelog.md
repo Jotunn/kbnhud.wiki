@@ -1,7 +1,9 @@
 ## This is the changelog for the HUD. Obviously.
 
 ### KBNHud v421A4 (7/9/16)
-Fixed minor errors due to internal code batch identifiers changing in the last update, causing competitive elements to not display properly
+Fixed error in hudlayout.res that was causing the HUD to be non functional
+
+Fixed remaining casual and comp display errors
 
 ### KBNHud v421A3 (7/8/16)
 Fixed minor errors due to internal code batch identifiers changing in the last update, causing competitive elements to not display properly
