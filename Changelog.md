@@ -1,5 +1,8 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v421A3 (7/8/16)
+Fixed minor errors due to internal code batch identifiers changing in the last update, causing competitive elements to not display properly
+
 ### KBNHud v421A2 (7/7/16)
 Fixed main menu buttons not functioning
 
