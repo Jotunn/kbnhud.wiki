@@ -1,14 +1,11 @@
 ## Main Menu
-![Main Menu](http://i.imgur.com/xOOrjLC.jpg)
+![Main Menu](http://i.imgur.com/zWhTS8s.jpg)
 
 ## Main Menu In-Game
-![Main Menu In-Game](http://i.imgur.com/mjWmN6f.jpg)
+![Main Menu In-Game](http://i.imgur.com/b3DjRH2.jpg)
 
 ## Simple Alternate Main Menu
-![Simple Alternate Main Menu](http://i.imgur.com/RrA1v4I.jpg)
-
-## Tiles Alternate Main Menu
-![Tiles Alternate Main Menu](http://i.imgur.com/s2aeFai.jpg)
+![Simple Alternate Main Menu](http://i.imgur.com/qtHWM9j.jpg)
 
 ## Team Selection
 ![Team Selection](http://i.imgur.com/jnrNKC1.png)
