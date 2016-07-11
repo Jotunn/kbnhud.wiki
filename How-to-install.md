@@ -14,22 +14,22 @@ __TO MAKE THE INCLUDED CAPTIONS WORK, YOU MUST ADD THE FOLLOWING TO YOUR autoexe
 				cc_predisplay_time 0
 
 ### Windows
-Place the folder called KBNHud in the download that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
+Place the KBNHud folder that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
 
 Program Files/Steam/steamapps/common/Team Fortress 2/tf/custom
 
 ### Windows (64-Bit)
-Place the folder called KBNHud in the download that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
+Place the KBNHud folder that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
 
 Program Files(x86)/Steam/steamapps/common/Team Fortress 2/tf/custom
 
 ### Mac OS
-Place the folder called KBNHud in the download that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
+Place the KBNHud folder that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
 
 (your home folder)/Library/Application Support/Steam/steamapps/common/Team Fortress 2/tf/custom
 
 ### Linux
-Place the folder called KBNHud in the download that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
+Place the KBNHud folder that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
 
 ~/Steam/SteamApps/common/Team Fortress 2/tf/custom
 
