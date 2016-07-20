@@ -1,5 +1,18 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v422 (7/20/16)
+Removed fat borders from most default backgrounds to bring a large majority of the HUD elements in line with KBNHud styling
+
+Almost totally replaced use of default TF2 font with KBNHud font, Maven Pro. TF2 font is now a fairly rare thing to see. (Bigger change than you may think it is.)
+
+Fixed team names on scoreboard, removed team icon overrides for better competitive mode compatibility and visual simplicity, team names are now given more space on scoreboard.
+
+Updated visual design and placement of the tournament mode player panels
+
+Made color of casual/comp player panel health bars more visible
+
+Cleaned up disjointed versions of the same thing, ie the inspect panel being different in the killcam, the button activated panel, spectator, and tournament spectator
+
 ### KBNHud v421A4 (7/9/16)
 Fixed error in hudlayout.res that was causing the HUD to be non functional
 
