@@ -13,6 +13,8 @@ __TO MAKE THE INCLUDED CAPTIONS WORK, YOU MUST ADD THE FOLLOWING TO YOUR autoexe
 				cc_lang "clovervidiar"
 				cc_predisplay_time 0
 
+### MAJOR NOTE: DO NOT DELETE THE "info.vdf" FILE FROM THE HUD FOLDER. THE GAME WILL NOT LOAD THE HUD IF THE FILE IS MISSING!
+
 ### Windows
 Place the KBNHud folder that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
 
