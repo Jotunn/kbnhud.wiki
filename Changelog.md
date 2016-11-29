@@ -1,5 +1,14 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v423 (11/29/16)
+Added newer version of better advanced options menu
+
+Fixed FPS drops with the damaged player event
+
+Fixed end of match survey screwing up
+
+Fixed most other glaring issues
+
 ### KBNHud v422 (7/20/16)
 Removed fat borders from most default backgrounds to bring a large majority of the HUD elements in line with KBNHud styling
 
