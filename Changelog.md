@@ -1,6 +1,9 @@
 ## This is the changelog for the HUD. Obviously.
 
 ### KBNHud v423 (11/29/16)
+Actually fixed FPS drops with the damaged player event
+
+### KBNHud v423 (11/29/16)
 Added newer version of better advanced options menu
 
 Fixed FPS drops with the damaged player event
