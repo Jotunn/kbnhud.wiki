@@ -1,5 +1,17 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v425 (3/20/17)
+Updated casual/comp timer panels to not use default TF2 BG, instead it now uses custom one that fits the HUD better.
+
+Minor fixes and changes to the MvM (does anyone even still play that?) elements
+
+Considered shrinking objective based elements such as the CP/KOTH indicators, CTF indicators, and Payload indicators and then placing them at the top of the screen, but decided it would use up too much of the upper view and leave the bottom of screen underutilized, creating obstuctions at one part of the screen unnecessarily.
+
+### KBNHud v424 (12/24/16)
+Updated menu for Smissmas 2016
+
+Late as hell (almost two weeks :/), but thanks for another amazing year of KBNHud, this is now five years in, and still going. Hell, I made this HUD on my dad's old iMac, which has since died, worked on it on my old PC build, and that too has died and been replaced with my current monster. Jeez man. Never thought a HUD would outlive two computers.
+
 ### KBNHud v423A1 (11/29/16)
 Actually fixed FPS drops with the damaged player event
 
