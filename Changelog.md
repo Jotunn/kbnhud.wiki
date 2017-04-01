@@ -1,5 +1,24 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v426 (4/1/17)
+Added full support for PASS Time with customized UI elements.
+
+Added full support for Mannpower mode.
+
+Added preliminary support for PD and RD gamemodes, as dead as they are.
+
+Added all new engineer building panels, with full transparency and reduced size of the sentry panel.
+
+Updated some colors.
+
+Shifted player class figure to the left to stop majority of clipping with PASS Time elements.
+
+Fixed clipping of high ammocount weapons (i.e. Engy pistol) and the killstreak counter.
+
+Fixed some navigation by arrow key setup on the default main menu for what few steam controller uses may pick this HUD up.
+
+Fixed notifications button not appearing on the simple list main menu
+
 ### KBNHud v425 (3/20/17)
 Updated casual/comp timer panels to not use default TF2 BG, instead it now uses custom one that fits the HUD better.
 
