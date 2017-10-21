@@ -1,5 +1,20 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v430 (10/21/17)
+Added new party dashboard. Invite friends from main menu, party chat is included
+
+Main menu includes casual level tracker panel
+
+Main menu now uses the playlist seen in the default HUD menu, as Valve deprecated the old method for the main menu to run commands
+
+Changed several minor bits that will allow the HUD to work at all resolutions
+
+Removed simple main menu due to deprecation of how it ran commands
+
+Main menu is still left-aligned
+
+Fonts in ConTracker still not working, not sure why, will investigate when not mired in class-related stuff
+
 ### KBNHud v426 (4/1/17)
 Added full support for PASS Time with customized UI elements.
 
