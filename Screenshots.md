@@ -1,11 +1,5 @@
 ## Main Menu
-![Main Menu](http://i.imgur.com/zWhTS8s.jpg)
-
-## Main Menu In-Game
-![Main Menu In-Game](http://i.imgur.com/b3DjRH2.jpg)
-
-## Simple Alternate Main Menu
-![Simple Alternate Main Menu](http://i.imgur.com/qtHWM9j.jpg)
+![Main Menu](https://i.imgur.com/OTd2hyx.jpg)
 
 ## Team Selection
 ![Team Selection](http://i.imgur.com/jnrNKC1.png)
