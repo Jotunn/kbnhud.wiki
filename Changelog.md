@@ -1,5 +1,15 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v431 (10/22/17)
+Added proper, customized meter for the Thermal Thruster
+
+Fixed lingering ClientScheme issues, which solved font and color issues in the ConTracker
+
+Fixed some alignment issues in Comp that messed up the round timer panels\
+
+**HOTFIX:**
+Fixed new item panel being unclickable
+
 ### KBNHud v430 (10/21/17)
 Added new party dashboard. Invite friends from main menu, party chat is included
 
