@@ -1,5 +1,16 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v432 (10/26/17)
+Added ConTracker elements for Halloween missions
+
+Added functional player destruction elements, for real this time
+
+Added functional RD elements to match, even though nobody plays that, for real this time
+
+Cleaned up main menu, all elements now use unified styling
+
+Fixed alignment of both sets of crosshairs
+
 ### KBNHud v431 (10/22/17)
 Added proper, customized meter for the Thermal Thruster
 
