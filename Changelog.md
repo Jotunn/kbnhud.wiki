@@ -11,6 +11,8 @@ Cleaned up main menu, all elements now use unified styling
 
 Fixed alignment of both sets of crosshairs
 
+Fixed numerous issues in the backpack and loadout screens
+
 ### KBNHud v431 (10/22/17)
 Added proper, customized meter for the Thermal Thruster
 
