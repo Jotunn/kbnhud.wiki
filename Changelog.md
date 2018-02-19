@@ -1,5 +1,12 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v433 (2/18/18)
+Reset menu image and TF2 logo to default following end of the Jungle Inferno campaign, along with other related elements
+
+Fixed backgrounds on the stat panels that pop up when choosing an item in loadout screens
+
+Fixed XP bar not appearing at end of match in comp/casual games, this still needs some work, but at least it appears
+
 ### KBNHud v432 (10/26/17)
 Added ConTracker elements for Halloween missions
 
