@@ -1,5 +1,5 @@
 ## Main Menu
-![Main Menu](https://i.imgur.com/OTd2hyx.jpg)
+![Main Menu](https://i.imgur.com/Pnivebi.png)
 
 ## Team Selection
 ![Team Selection](http://i.imgur.com/jnrNKC1.png)
