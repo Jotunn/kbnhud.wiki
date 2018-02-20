@@ -7,6 +7,9 @@ Fixed backgrounds on the stat panels that pop up when choosing an item in loadou
 
 Fixed XP bar not appearing at end of match in comp/casual games, this still needs some work, but at least it appears
 
+**HOTFIX:**
+Disabled HUD crosshair that was enabled for some reason
+
 ### KBNHud v432 (10/26/17)
 Added ConTracker elements for Halloween missions
 
