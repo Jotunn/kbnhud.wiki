@@ -1,5 +1,25 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v434 (3/8/18)
+Added back the custom main menu background. To disable, delete KBNHud/materials/console from the installed folders.
+
+Overhauled the TargetID system to fit the HUD theme better, took notes from the RaysHUD TargetID
+
+Simplified the necessary commands in autoexec.cfg by moving the commands for Clovervidia's captions to a seperate .cfg in the HUD files, see the readme for what to put in your autoexec.cfg, both in the download and on the GitHub readme.
+
+
+Made health indicators have a right justification to match ammo counter (when health is in double or single digits, it will appear closer to center)
+
+Fixed tournament mode stopwatch, should no longer conflict with in-game comp mode timer and player panels
+
+Fixed minor alignment issues on the scoreboards
+
+Removed several unnecessary files from the HUD
+
+NOTE: The removal of excess scripts and config files has reduced the size of the download and install, so yay for that.
+
+NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate volunteer testers to help fix this.
+
 ### KBNHud v433 (2/18/18)
 Reset menu image and TF2 logo to default following end of the Jungle Inferno campaign, along with other related elements
 
