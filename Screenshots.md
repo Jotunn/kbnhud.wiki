@@ -32,7 +32,7 @@
 ![Highlander Scoreboard (cl_hud_minmode 1; override)](https://i.imgur.com/HGogzhQ.png)
 
 ## Winpanel & Tournament Mode Spectator
-![Winpanel](http://i.imgur.com/hXKPq5x.png)
+![Winpanel & Tournament Mode Spectator](https://i.imgur.com/2y8Lv5X.png)
 
 ## Tournament Mode Spectator
 ![Tournament Mode Spectator](https://i.imgur.com/V4oTF1b.png)
