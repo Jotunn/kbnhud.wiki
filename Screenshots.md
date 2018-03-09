@@ -1,41 +1,41 @@
 ## Main Menu
-![Main Menu](https://i.imgur.com/Pnivebi.png)
+![Main Menu](https://i.imgur.com/AscNhUp.png)
 
 ## Team Selection
-![Team Selection](http://i.imgur.com/jnrNKC1.png)
+![Team Selection](https://i.imgur.com/BDGq5YE.png)
 
 ## Class Selection
-![Class Selection](http://i.imgur.com/X4gL2TW.png)
+![Class Selection](https://i.imgur.com/N8xpfY1.png)
 
 ## Main UI & Target ID
-![Main UI & Target ID](http://i.imgur.com/nYQ9J9r.png)
+![Main UI & Target ID](https://i.imgur.com/XRY2lfx.png)
 
 ## Disguise Menu
-![Disguise menu](http://i.imgur.com/olBceDw.png)
+![Disguise menu](https://i.imgur.com/WnqZ7tr.png)
 
 ## Build Menu
-![Build Menu](http://i.imgur.com/wPnXD4C.png)
+![Build Menu](https://i.imgur.com/60VxNcs.png)
 
 ## Medic UI
-![Medic UI](http://i.imgur.com/uUlhCip.png)
+![Medic UI](https://i.imgur.com/zc6Vk3Q.png)
 
 ## Medic Vaccinator UI
-![Medic Vaccinator UI](http://i.imgur.com/3ro9SFR.png)
+![Medic Vaccinator UI](https://i.imgur.com/bXvV1WN.png)
 
-## 32p Scoreboard (cl_hud_minmode 0)
-![32p Scoreboard (cl_hud_minmode 0)](http://i.imgur.com/Sr5UGob.png)
+## 32p casual Scoreboard (cl_hud_minmode 0)
+![32p Scoreboard (cl_hud_minmode 0)](https://i.imgur.com/FpScJBM.png)
 
-## Sixes Scoreboard (cl_hud_minmode 1; default)
-![Sixes Scoreboard (cl_hud_minmode 1; default)](http://i.imgur.com/EdrjZ3w.png)
+## 6s Scoreboard (cl_hud_minmode 1; default)
+![Sixes Scoreboard (cl_hud_minmode 1; default)](https://i.imgur.com/lN9b6I1.png)
 
 ## Highlander Scoreboard (cl_hud_minmode 1; override)
-![Highlander Scoreboard (cl_hud_minmode 1; override)](http://i.imgur.com/dGGsUop.png)
+![Highlander Scoreboard (cl_hud_minmode 1; override)](https://i.imgur.com/HGogzhQ.png)
 
-## Winpanel
+## Winpanel & Tournament Mode Spectator
 ![Winpanel](http://i.imgur.com/hXKPq5x.png)
 
 ## Tournament Mode Spectator
-![Tournament Mode Spectator](http://i.imgur.com/Fl7uwMB.png)
+![Tournament Mode Spectator](https://i.imgur.com/V4oTF1b.png)
 
 ## MvM Main UI
 ![MvM Main UI](http://i.imgur.com/hU6TXbn.png)
