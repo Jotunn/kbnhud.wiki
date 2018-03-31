@@ -1,5 +1,26 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v436 (3/31/18)
+Added the fighter pilot crosshairs (Thanks RaysHud!)
+
+Added KonrWings at long last.
+
+MAJOR CHANGE: HUD now uses split scheme files a la rayshud, this is to simplify future updates on my end, readmes will be updated to reflect this.
+
+Revised font titling for crosshair fonts to reflect who made them
+
+Made the map time counter less obtrusive in the casual HUD given that
+it is now the default for all community servers.
+
+NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate volunteer testers to help fix this.
+
+### KBNHud v435 (3/29/18)
+Fixed for Easter Update, will actually run the HUD when the game starts.
+
+Removed file causing broken options to appear in keybinding menu
+
+NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate volunteer testers to help fix this.
+
 ### KBNHud v434 (3/8/18)
 Added back the custom main menu background. To disable, delete KBNHud/materials/console from the installed folders.
 
