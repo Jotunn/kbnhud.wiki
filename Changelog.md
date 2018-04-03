@@ -1,11 +1,21 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v437 (4/2/18)
+
+**MAJOR CHANGE:** HUD installation is simpler now, just copy the unzipped folder directly to tf/custom.
+
+Fixed several leftover issues from the previous version
+
+Fixed minor positioning issues with KOTH timers in the comp/casual HUD
+
+NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate volunteer testers to help fix this.
+
 ### KBNHud v436 (3/31/18)
 Added the fighter pilot crosshairs (Thanks RaysHud!)
 
 Added KonrWings at long last.
 
-MAJOR CHANGE: HUD now uses split scheme files a la rayshud, this is to simplify future updates on my end, readmes will be updated to reflect this.
+**MAJOR CHANGE:** HUD now uses split scheme files a la rayshud, this is to simplify future updates on my end, readmes will be updated to reflect this.
 
 Revised font titling for crosshair fonts to reflect who made them
 
