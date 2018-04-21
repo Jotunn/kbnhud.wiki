@@ -1,5 +1,35 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v439 (4/20/18)
+
+Changed killfeed font for better legibility at low resolutions
+
+Changed killstreak counter to use an icon instead of a text label to make it more compact, moved to below ammo counter
+
+Changed Bazaar Bargain/Eyelander/Air Strike counter to use an icon instead of a text label to make it more compact, moved to top of ammo counter
+
+Shifted metal counter to just below the crosshair, given the popularity of this placement
+
+Shifted sticky counter to just below the crosshair, same reason as for the metal counter
+
+Moved main TargetID down to allow metal counter and sticky counter some breathing space
+
+HUD now uses split animation files to simplify future updates, with all custom KBNHud animations being in "HudAnimations_custom.txt," and any new animations VALVe adds will not break the HUD
+
+Fixed longtime issue of demoman sticky counter showing random text, by way of removing the counter when no stickies are present
+
+Fixed Sticky launcher/Huntsman charge meter cutting off before full charge
+
+NOTE: A lot of quality of life fixes that I should have made ages ago. The HUD is finally coming up to a "standard of quality" that I feel many users have come to expect from a custom HUD, but that KBNHud never really met before either due to my own laziness or just not paying enough attention.
+
+### KBNHud v438 (4/13/18)
+
+Updated visual style of the playlist panel
+
+Download size has been massively reduced
+
+Fixed several issues relating to MvM HUD elements
+
 ### KBNHud v437 (4/2/18)
 
 **MAJOR CHANGE:** HUD installation is simpler now, just copy the unzipped folder directly to tf/custom.
