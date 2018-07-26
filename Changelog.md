@@ -1,5 +1,25 @@
 ## This is the changelog for the HUD. Obviously.
 
+### KBNHud v440 (7/25/18){CURRENT}
+
+Moved new killstreak counter to sit above health after realizing it clips with ubercharge meter.
+
+Changed the Revenge Crits/Diamondback crits/Manmelter crits to use the new icons and placed it above the ammo counter
+
+Increased kill feed font size by 2 to compensate for thinner lettering
+
+Changed all file names to lowercase so the HUD can function in linux
+
+Fixed the size and placement of the Demoman shield charge meter to be consistent with the sticky charge meter.
+
+Fixed placement of "MMPH" meter
+
+Fixed health gained popup to be above the player health at all resolutions
+
+Minor updates to comply with small HUD changes made since last KBNHUD version
+
+Removed an excess font file
+
 ### KBNHud v439 (4/20/18)
 
 Changed killfeed font for better legibility at low resolutions
