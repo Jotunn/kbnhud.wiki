@@ -1,6 +1,18 @@
 ## This is the changelog for the HUD. Obviously.
 
-### KBNHud v440 (7/25/18){CURRENT}
+### KBNHud v441 (8/3/18){CURRENT}
+
+Changed all but one customization option to use the #base system, so installation of overrides is simpler than it ever has been since the HUD was released.
+
+HUD crosshairs are now in a similar state as the customizations, though not exactly so. Fighter pilot crosshairs are packed with the other drag and drop customizations, but the KONR wings and other HUD crosshairs are now controlled from the "crosshairs_hudlayout.res" file in the scripts folder.
+
+Changed main HUD folder to all lowercase lettering for total linux compatibility.
+
+Changed all files relating to the #base system to use consistent naming scheme
+
+Fixed consistency errors in readme files
+
+### KBNHud v440 (7/25/18)
 
 Moved new killstreak counter to sit above health after realizing it clips with ubercharge meter.
 
@@ -19,6 +31,8 @@ Fixed health gained popup to be above the player health at all resolutions
 Minor updates to comply with small HUD changes made since last KBNHUD version
 
 Removed an excess font file
+
+**NOTE:** Starting in September of this year, I will be doing checks to see if the HUD needs updating every three months. If it needs updating, I will do so. The exceptions are any major patches and holiday patches, which will warrant an update ASAP.
 
 ### KBNHud v439 (4/20/18)
 
