@@ -1,6 +1,12 @@
 ## This is the changelog for the HUD. Obviously.
 
-### KBNHud v441 (8/3/18){CURRENT}
+### KBNHud v442 (9/19/18){CURRENT}
+
+Fixed store stamp popup
+
+September quarterly check, nothing new, just a fix for something annoying, thanks CriticalFlaw. Next update will more than likely be next month for the Halloween event.
+
+### KBNHud v441 (8/3/18)
 
 Changed all but one customization option to use the #base system, so installation of overrides is simpler than it ever has been since the HUD was released.
 
