@@ -1,6 +1,10 @@
-## This is the changelog for the HUD. Obviously.
+## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v442 (9/19/18){CURRENT}
+### KBNHud v443 (10/20/18){CURRENT}
+
+Changed to Halloween 2018 promos
+
+### KBNHud v442 (9/19/18)
 
 Fixed store stamp popup
 
