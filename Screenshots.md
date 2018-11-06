@@ -38,7 +38,7 @@
 ![Tournament Mode Spectator](https://i.imgur.com/V4oTF1b.png)
 
 ## MvM Main UI
-![MvM Main UI](http://i.imgur.com/hU6TXbn.png)
+![MvM Main UI](https://i.imgur.com/JhtLZmX.png)
 
 ## MvM Scoreboard
 ![MvM Scoreboard](http://i.imgur.com/hvL7H4N.png)
