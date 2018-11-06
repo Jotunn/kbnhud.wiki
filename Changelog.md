@@ -1,6 +1,20 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v443 (10/20/18){CURRENT}
+### KBNHud v444 (11/5/18){CURRENT}
+
+Added override to enable the maximum health indicator to the main player health element
+
+Shifted killstreak counter and damage popup to not overlap max health indicator
+
+Changed all weapon kill count meters to right side justification to match killstreak counter's left side justification and aligned them with the particular class' ammo counters
+
+Moved MvM money display to below health indicator
+
+Moved MvM remaining money display to above and to thr right of the main money display
+
+Moved the Halloween spells counter to the right of ammo and shrank the overall element
+
+### KBNHud v443 (10/20/18)
 
 Changed to Halloween 2018 promos
 
