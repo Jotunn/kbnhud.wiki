@@ -1,5 +1,11 @@
 ## This is the changelog for the HUD, going back to v1.
 
+### KBNHud v445 (12/19/18)
+
+Updated for Smissmass 2018
+
+Thanks again for these seven years!
+
 ### KBNHud v444 (11/5/18){CURRENT}
 
 Added override to enable the maximum health indicator to the main player health element
