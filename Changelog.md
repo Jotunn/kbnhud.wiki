@@ -1,5 +1,13 @@
 ## This is the changelog for the HUD, going back to v1.
 
+### KBNHud v446 (6/22/19)
+
+Added color line for base health color, thanks davidera on discord
+
+Narrowed the "Resume" button on the top bar in menu to prevent it covering the button for exiting queue on 4:3 displays, thanks to Cok on Discord.
+
+Reset all files in github repository to force all filenames to use lowercase only to ensure linux compatibility
+
 ### KBNHud v445 (12/19/18)
 
 Updated for Smissmass 2018
