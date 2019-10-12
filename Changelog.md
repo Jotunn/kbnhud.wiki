@@ -1,5 +1,9 @@
 ## This is the changelog for the HUD, going back to v1.
 
+### KBNHud v447 (10/12/19)
+
+Updated for Scream Fortress 2019
+
 ### KBNHud v446 (6/22/19)
 
 Added color line for base health color, thanks davidera on discord
