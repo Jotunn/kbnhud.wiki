@@ -1,6 +1,6 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v447 (10/12/19)
+### KBNHud v447 (10/12/19){CURRENT}
 
 Updated for Scream Fortress 2019
 
@@ -18,7 +18,7 @@ Updated for Smissmass 2018
 
 Thanks again for these seven years!
 
-### KBNHud v444 (11/5/18){CURRENT}
+### KBNHud v444 (11/5/18)
 
 Added override to enable the maximum health indicator to the main player health element
 
