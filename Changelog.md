@@ -1,6 +1,6 @@
 ## This is the changelog for the HUD, going back to v1.
 
-###KBNHud v448 (27/8/20) {CURRENT}
+### KBNHud v448 (27/8/20) {CURRENT}
 
 Updated payload and payload race progress bars to a more minimal design
 
