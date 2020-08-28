@@ -1,6 +1,14 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v447 (10/12/19){CURRENT}
+###KBNHud v448 (27/8/20) {CURRENT}
+
+Updated payload and payload race progress bars to a more minimal design
+
+Updated CTF flag compasses to be less obnoxiously large
+
+Thanks to Whisker and budhud for the workaround to the payload cap icons!
+
+### KBNHud v447 (10/12/19)
 
 Updated for Scream Fortress 2019
 
