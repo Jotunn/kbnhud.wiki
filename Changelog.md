@@ -1,6 +1,22 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v448 (27/8/20) {CURRENT}
+### KBNHud v449 (1/9/20) {CURRENT}
+
+Added customizations for the Uberchage display that move the percentage and vaccinator count below the crosshair a la MrSlin's HUD, and another that hides the charge meter for both types of medigun
+
+Changed HUD Crosshairs to use cs style placement, which allows for decimal control of location for better accuracy
+
+Moved MvM currency counters to the opposide end of the main HUD to make room for the fixed status effect icons
+
+Fixed v448 payload icons not loading properly, updated main menu for the summer crate and key
+
+Fixed two crosshair fonts having non-matching names in clientscheme
+
+Fixed display of status effects and buffs, shrunken but still easily visible, now below player health
+
+Thanks to the HUDS.TF Discord for help and advice!
+
+### KBNHud v448 (27/8/20)
 
 Updated payload and payload race progress bars to a more minimal design
 
