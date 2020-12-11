@@ -56,11 +56,14 @@
 
 -Cleaned up MvM elements as a whole - b1_rc6, b2_r2, v5_final
 
--Changed max health customization to read vertically and moved it to sit just right of the main health value - b1_rc7
-
--Moved status effect icons, resistance icons, and mannpower powerup icons to sit below the health value - b1_rc7
-
--Switched default states of the health meters across the board to not having crosses, just text. Player health cross can be re-enabled with a customization file. - b1_rc7
+-Cleaned up look of player health elements - b1_rc7
+	
+        └──Changed max health customization to read vertically and moved it to sit just right of the main health value
+	
+        └──Moved status effect icons, resistance icons, and mannpower powerup icons to sit below the health value
+	
+        └──Switched default states of the health meters across the board to not having crosses, just text. 
+           Player health cross can be re-enabled with a customization file.
 
 -Compressed and simplified the player destruction and robot destruction objective meters to no more than 40px tall to fit new height restrictions due to the timers being on the bottom. - b1_rc9
 
@@ -69,20 +72,22 @@
 -Made the code of several files make more sense - all, finished v5_final
 
 -Moved all timers to the bottom of the screen above the objective meters, shrank them to not interfere with scoped view as sniper - b1_rc3
-
--Increased size of timer per request of a user - b1_rc5
-
--KOTH timers now look more like evehud in design, which KBN had years ago - b1_rc5
-
--Round counter lights are above the KOTH timers and the CP icons - b1_rc5
-
--Shifted C objective of Gravelpit and Degroot Keep to above the timer, janky but works. Plus, only three maps use this setup. - b1_rc5
+	
+        └──Increased size of timer per request of a user - b1_rc5
+	
+        └──KOTH timers now look more like evehud in design, which KBN had
+	   years ago - b1_rc5
+	
+        └──Round counter lights are above the KOTH timers and the CP icons - b1_rc5
+	
+        └──Shifted C objective of Gravelpit and Degroot Keep to above the timer, janky but works. 
+           Plus, only three maps use this setup. - b1_rc5
 
 -Moved comp/casual player panels to the bottom of the screen - b1_rc3
-
--Added override that puts them back at the top of the screen - b1_rc3
-
--Changed health bars for friendly team to be the full height of the panel - v5_final
+	
+        └──Added override that puts them back at the top of the screen - b1_rc3
+	
+        └──Changed health bars for friendly team to be the full height of the panel - v5_final
 
 -Moved HUD crosshairs to use Hypnotize's updated crosshair font, which has the best of the crosshair packs KBN was already using. - b3
 
@@ -93,20 +98,25 @@
 -Overhauled Engy build, destroy, and eureka effect menus into the hyperminimal style. Pip boy stuff is still there though. - b1_rc10
 
 -Overhauled many customization systems: -b1_rc6, finished v5_final
-
--All customization options are now in the ^customizations directory, including the ones below
-
--Color customizations are now in the "Colors" directory
-
--Crosshairs are simplified and now, guide images are in the directory with the crosshairs file to help you choose the one you want, all in the eponymous directory
-
--Hitmarkers now use a material file, which should save on some framerate for the game. Borrowed from Hypnotize; the file to edit these as well as a guide is in the eponymous directory
-
--The old hitmarker/aim guide is now off by default, and can be enabled with the file in the "Aim Guide" directory, though this can also be accomplished with the included KonrWings crosshairs
-
--Unified the directory naming scheme. # directories are actively read by the game, _ directories are for bulk overrides, those being knedit mode and streamer mode. Updated the basefiles directory to be unique against those two other types.
-
--Updated directory names to better describe what the contained overrides actually do - b1_rc11
+	
+        └──All customization options are now in the ^customizations directory, including the ones below
+	
+        └──Color customizations are now in the "Colors" directory
+	
+        └──Crosshairs are simplified and now, guide images are in the directory with the crosshairs 
+           file to help you choose the one you want, all in the eponymous directory
+	
+        └──Hitmarkers now use a material file, which should save on some framerate for the game. 
+           Borrowed from Hypnotize; the file to edit these as well as a guide is in the eponymous directory
+	
+        └──The old hitmarker/aim guide is now off by default, and can be enabled with the file in the "Aim Guide" directory, 
+           though this can also be accomplished with the included KonrWings crosshairs
+	
+        └──Unified the directory naming scheme. # directories are actively read by the game, 
+           _ directories are for bulk overrides, those being knedit mode and streamer mode. 
+           Updated the basefiles directory to be unique against those two other types.
+	
+        └──Updated directory names to better describe what the contained overrides actually do - b1_rc11
 
 -Overhauled taunt menu alongside the build, destroy, and disguise menus. - b1_rc10
 
@@ -125,8 +135,8 @@
 -Set closed captions to disabled by default - b3_rc2
 
 -Set TargetID to not have a background - v5_final
-
--Added customization for full BG and BG for the health only - v5_final
+	
+         └──Added customization for full BG and BG for the health only - v5_final
 
 -Shrank some parts of the building panels, as well as added color customization to them - b2_r3
 
