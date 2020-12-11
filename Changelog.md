@@ -2,7 +2,7 @@
 
 ### KBNHud v5 (12/11/20) {CURRENT}
 
--ADDITIONS
+**ADDITIONS**
 
 -Added a "knedit" mode, with health and ammo displays (and their hangers-on) moved to be more widely spaced out on the horizonal axis; this mimics the KN Edit HUD often used by 6s players. - b1_rc7
 
@@ -38,7 +38,7 @@
 
 -Added override that moves the killstreak counter to the popular spot of over the killfeed, works with or without the kn edit mode. - b1_rc11
 
--CHANGES
+**CHANGES**
 
 -Adjusted Spy disguise status for better visibility of information as well as not overlapping with gravelpit C point icons - b1_rc6
 
@@ -140,7 +140,7 @@
 
 -Updated readme files for both the GitHub and GB mirrors to be more in line with each other, and with informtation that has changed since they were last edited. - b1_rc5, finished v5_final
 
--FIXES
+**FIXES**
 
 -Fixed added time popup to not overlap with the main timer value - b2_r1
 
@@ -162,7 +162,7 @@
 
 -Fixed uncountable general font errors caused by me being lazy about adding fonts to clientscheme for previous updates. Also fixed a bunch of font weights and scoreboard fonts. -b1_rc1, b1_rc10
 
--REMOVALS
+**REMOVALS**
 
 -Removed old, now unused HUD crosshair fonts - b3_rc1
 
@@ -170,7 +170,7 @@
 
 -Removed spy disguise outline animation - b2_r3
 
--KNOWN BUGS
+**KNOWN BUGS**
 
 -Post-mortem freezeframe not showing data properly on first death after joining game/server, works on second death
 
