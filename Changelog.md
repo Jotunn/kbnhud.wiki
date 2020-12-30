@@ -1,6 +1,10 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v5 (12/11/20) {CURRENT}
+### KBNHud v501 (12/29/20) {CURRENT}
+
+-Added the "Call Vote" button back to the main menu after I removed it during the final rework of the menu, and subsquently forgot to add it back before releasing v5. Sorry about that!
+
+### KBNHud v5 (12/11/20)
 
 **ADDITIONS**
 
