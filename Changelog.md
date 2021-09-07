@@ -1,6 +1,17 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v501 (12/29/20) {CURRENT}
+### KBNHud v502 (2/18/21) {CURRENT}
+
+-Changed TargetID to use a centered placement system a la MagnumHUD at the request of several users
+
+-Moved disguise status to sit just next to the player model/icon
+
+-Removed disguise health indicator
+
+-Fixed issues with custom color settings
+
+
+### KBNHud v501 (12/29/20)
 
 -Added the "Call Vote" button back to the main menu after I removed it during the final rework of the menu, and subsquently forgot to add it back before releasing v5. Sorry about that!
 
