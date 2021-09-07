@@ -1,4 +1,4 @@
-## Quick links to the other pages:
+## Quick links:
 ### **[Screenshots](https://imgur.com/a/afZxXt2)**
 ### **[Changelog](https://github.com/Jotunn/KBNHud/wiki/Changelog)**
 ### **[How to install](https://github.com/Jotunn/KBNHud/wiki/How-to-install)**
