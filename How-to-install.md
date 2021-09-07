@@ -1,38 +1,60 @@
 ## **How to install this badass HUD**
+**Installation**
 
-__BEFORE INSTALLING ON MAC AND LINUX, YOU MUST DO THE FOLLOWING:__
+**Where to install:**
 
-For the HUD to use proper fonts, you have to install the custom fonts to your computer. Do not worry, the font files are safe and virus free.
+***Windows***
 
-To do so, go to KBNHud/resource/fonts, and select all the files in there, right click, and click the install option. This is all you need to do, and the HUD should work as intended. This also solves long-existing issues with mac and linux not using proper fonts, and is permanent unless you reinstall your OS.
+Navigate to:
 
-__TO MAKE THE INCLUDED CAPTIONS WORK, YOU MUST ADD THE FOLLOWING TO YOUR autoexec.cfg:__
-				
-				closecaption 1
-				cc_subtitles 0
-				cc_lang "clovervidiar"
-				cc_predisplay_time 0
+`C:/Program Files(x86)/Steam/SteamApps/common/Team Fortress 2/tf/custom`
 
-### MAJOR NOTE: DO NOT DELETE THE "info.vdf" FILE FROM THE HUD FOLDER. THE GAME WILL NOT LOAD THE HUD IF THE FILE IS MISSING!
+Or if you have TF2 installed on a secondary drive
 
-### Windows
-Place the KBNHud folder that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
+`(Letter of your games drive)/SteamLibrary/SteamApps/common/Team Fortress 2/tf/custom`
 
-Program Files/Steam/steamapps/common/Team Fortress 2/tf/custom
+Copy+Paste the `kbnhud-master` folder into the above folders, whichever one you are using
 
-### Windows (64-Bit)
-Place the KBNHud folder that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
+***Mac OS***
 
-Program Files(x86)/Steam/steamapps/common/Team Fortress 2/tf/custom
+Navigate to:
 
-### Mac OS
-Place the KBNHud folder that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
+`(home folder)/Library/Application Support/Steam/SteamApps/common/Team Fortress 2/tf/custom`
 
-(your home folder)/Library/Application Support/Steam/steamapps/common/Team Fortress 2/tf/custom
+Or to:
 
-### Linux
-Place the KBNHud folder that contains "cfg", "materials", "resource", "scripts", and "sound" folders and "info.vdf" in:
+`(Games drive)/SteamLibrary/SteamApps/common/Team Fortress 2/tf/custom`
 
-~/Steam/SteamApps/common/Team Fortress 2/tf/custom
+Copy+Paste the `kbnhud-master` folder into the above folder
 
-#### This will be in all Readme files in the downloads themselves.
+***Linux (Most distros)***
+
+Navigate to
+`~/home/(home folder)/.steam/steam/steamapps/common/Team Fortress 2/tf/custom`
+
+Or to:
+
+`(Games drive)/SteamLibrary/steamapps/common/Team Fortress 2/tf/custom`
+
+Copy+Paste the `kbnhud-master` folder into the above folder
+
+**If the above file paths aren't exact to your distro, simply use the manage files menu option from within steam. The above example is the file path for most distros, as steam makes a folder link to the local data folder used by the distro within `(home folder)/.steam/`**
+
+**Please also note the fonts get weird depending on the desktop environment that is first installed with your distro. As Microsoft iterates on WSL, more and more Windows functions are cropping up. KBNHud is configured to work best with Ubuntu running at 1080p and all of the flaws it has; the two DEs (desktop environments) that I have tested to work near flawlessly with minor changes are KDE Plasma and XFCE (the HUD should work out of the box on XFCE4 and KDE Plasma wihtout any further modification, at least in my own testing). Most others will never quite render fonts properly. I would recommend not using default Ubuntu anyway, as KDE Plasma far outclasses the Gnome based Unity DE that Ubuntu uses. Kubuntu (Ubuntu with KDE) or Xubuntu (Ubuntu with XFCE) are my recommendations. KDE is the better one for beginners, XFCE is faster and lighter, but for more advanced users.**
+
+The final file structure should look like this:
+```
+tf
+└── custom
+    └── kbnhud-master
+        ├── ^customizations
+        ├── cfg
+        ├── materials
+        ├── resource
+        ├── scripts
+        ├── sound
+        ├── info.vdf
+        ├── README.md
+        ├── Screenshot Album.html
+        └── v[version #] CHANGELOG.txt
+```
