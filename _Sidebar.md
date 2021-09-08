@@ -11,7 +11,7 @@ SETUP
 CUSTOMIZATION
 -------
 * [Colors](https://github.com/Jotunn/kbnhud/wiki/Colors)
-* Crosshairs
+* [HUD Crosshairs](https://github.com/Jotunn/kbnhud/wiki/HUD-Crosshairs)
 * Hitmarkers
 * KNEdit Layout
 * Streamer Mode
