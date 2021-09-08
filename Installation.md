@@ -1,6 +1,3 @@
-## **How to install this badass HUD**
-**Installation**
-
 **Where to install:**
 
 ***Windows***
