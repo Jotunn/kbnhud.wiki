@@ -8,5 +8,5 @@
 
 **MENU VTFS:** extracrispy & Rawsor
 
-**HITMARKERS:** Originally written by Quartz
+**HITMARKERS:** Originally written by Quartz, updated versions by Hypnotize
 
