@@ -24,7 +24,7 @@ CUSTOMIZATION
 * [Medic Options](https://github.com/Jotunn/kbnhud/wiki/Medic-Options)
 * [Player Class Model](https://github.com/Jotunn/kbnhud/wiki/Player-Class-Model)
 * [Player Health Options](https://github.com/Jotunn/kbnhud/wiki/Player-Health-Options)
-* Match Player Status panels
+* [Match Player Status Panels](https://github.com/Jotunn/kbnhud/wiki/Match-Player-Status-placements)
 * Scoreboard options
 
 MISC
