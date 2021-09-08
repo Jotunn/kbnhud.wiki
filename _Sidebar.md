@@ -20,7 +20,7 @@ CUSTOMIZATION
 * [Damage Indicator](https://github.com/Jotunn/kbnhud/wiki/Damage-Indicator)
 * [Fighter Pilot Crosshairs](https://github.com/Jotunn/kbnhud/wiki/Fighter-Pilot-Crosshairs)
 * [Killfeed](https://github.com/Jotunn/kbnhud/wiki/Killfeed)
-* Killstreak Counter
+* [Killstreak Counter Location](https://github.com/Jotunn/kbnhud/wiki/Killstreak-Counter-Location)
 * Medic Options
 * Player Class Model
 * Player Health options
