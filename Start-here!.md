@@ -26,3 +26,12 @@ Any folder that starts with an _ (underscore) is a folder with bulk overrides. T
 The exception to the two rules above this is the 4:3 fixes folder. These are file replacements. Choose the desired set, either 16x9 (default) or 4x3, and inside will be a `resource` folder. Copy that resource folder and paste it over the existing one in the main HUD folder, replacing the files your system asks you to replace.
 
 Final note: Some files will have lines that have `[$LINUX]` or `[$OSX]` flags. These flag a certain line as only to be used when the game is run on a certain operating system. Change the line that is appended by the OS you are using.
+
+CONTACT INFO
+======
+If you need further assistance, you can get it via the following methods:
+
+[My Discord Server](https://discord.gg/NhnSysw "Discord server link")
+
+[HUDS.TF Discord server](http://discord.huds.tf/ "HUDS.TF Discord link")
+
