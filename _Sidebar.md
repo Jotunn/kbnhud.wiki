@@ -19,7 +19,7 @@ CUSTOMIZATION
 * [Class Selection Panel](https://github.com/Jotunn/kbnhud/wiki/Class-Selection-panel)
 * [Damage Indicator](https://github.com/Jotunn/kbnhud/wiki/Damage-Indicator)
 * [Fighter Pilot Crosshairs](https://github.com/Jotunn/kbnhud/wiki/Fighter-Pilot-Crosshairs)
-* Killfeed
+* [Killfeed](https://github.com/Jotunn/kbnhud/wiki/Killfeed)
 * Killstreak Counter
 * Medic Options
 * Player Class Model
