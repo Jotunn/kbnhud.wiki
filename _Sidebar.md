@@ -23,7 +23,7 @@ CUSTOMIZATION
 * [Killstreak Counter Location](https://github.com/Jotunn/kbnhud/wiki/Killstreak-Counter-Location)
 * [Medic Options](https://github.com/Jotunn/kbnhud/wiki/Medic-Options)
 * [Player Class Model](https://github.com/Jotunn/kbnhud/wiki/Player-Class-Model)
-* Player Health options
+* [Player Health Options](https://github.com/Jotunn/kbnhud/wiki/Player-Health-Options)
 * Match Player Status panels
 * Scoreboard options
 
