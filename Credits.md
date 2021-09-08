@@ -1,8 +1,13 @@
 **HUD BASE:** KNHUD, which was based on m0rehud
+
 **CROSSHAIRS:** Broesel, Knuckles, Seeker, m0re, Fog, ToonHud, Garm3n
+
 **STREAMER MODE:** Whisker/budhud
+
 **KN-EDIT MODE:** Old KNHUD mods, name from Hypnotize
+
 **MENU VTFS:** extracrispy & Rawsor
+
 **HITMARKERS:** Originally written by Quartz
 
 Special Thanks
