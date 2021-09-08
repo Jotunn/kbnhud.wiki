@@ -1,5 +1,3 @@
-**Changing HUD colors**
-
 **THE MAIN MENU NOW HAS PRESETS FOR DAMAGE NUMBERS, THE COLORED SQUARES ON THE LEFT SIDE**
 
 1. Go to `tf/custom/kbnhud-master/^customizations/#colors` and open `ccolors_clientscheme.res` with a text editor program (eg. Notepad, Notepad++ works best though) and there should be a large heading saying `COLOR CUSTOMIZATION SECTION`, having a online RGB sampler site is recommended.
