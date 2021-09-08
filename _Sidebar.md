@@ -5,7 +5,7 @@ TURN THESE INTO LINKS AFTER YOU MAKE THE PAGES
 
 SETUP
 -------
-* Installation
+* [Installation](https://github.com/Jotunn/kbnhud/wiki/Installation)
 * 4x3 Fixes
 
 CUSTOMIZATION
