@@ -6,7 +6,7 @@ TURN THESE INTO LINKS AFTER YOU MAKE THE PAGES
 SETUP
 -------
 * [Installation](https://github.com/Jotunn/kbnhud/wiki/Installation)
-* 4x3 Fixes
+* [4:3 Fixes](https://github.com/Jotunn/kbnhud/wiki/4x3-Fixes)
 
 CUSTOMIZATION
 -------
