@@ -29,7 +29,7 @@ CUSTOMIZATION
 
 MISC
 ------
-[Changelogs](https://github.com/Jotunn/KBNHud/wiki/Changelog)
+* [Changelogs](https://github.com/Jotunn/KBNHud/wiki/Changelog)
 
 LINKS
 ------
