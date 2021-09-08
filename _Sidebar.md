@@ -10,7 +10,7 @@ SETUP
 
 CUSTOMIZATION
 -------
-* Colors
+* [Colors](https://github.com/Jotunn/kbnhud/wiki/Colors)
 * Crosshairs
 * Hitmarkers
 * KNEdit Layout
