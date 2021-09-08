@@ -13,7 +13,7 @@ CUSTOMIZATION
 * [Colors](https://github.com/Jotunn/kbnhud/wiki/Colors)
 * [HUD Crosshairs](https://github.com/Jotunn/kbnhud/wiki/HUD-Crosshairs)
 * [Hitmarkers](https://github.com/Jotunn/kbnhud/wiki/Hitmarkers)
-* KNEdit Layout
+* [KN-Edit Layout](https://github.com/Jotunn/kbnhud/wiki/KN-Edit-Mode)
 * Streamer Mode
 * Aim Guide
 * Class Selection Panel
