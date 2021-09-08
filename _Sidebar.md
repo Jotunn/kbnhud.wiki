@@ -21,7 +21,7 @@ CUSTOMIZATION
 * [Fighter Pilot Crosshairs](https://github.com/Jotunn/kbnhud/wiki/Fighter-Pilot-Crosshairs)
 * [Killfeed](https://github.com/Jotunn/kbnhud/wiki/Killfeed)
 * [Killstreak Counter Location](https://github.com/Jotunn/kbnhud/wiki/Killstreak-Counter-Location)
-* Medic Options
+* [Medic Options](https://github.com/Jotunn/kbnhud/wiki/Medic-Options)
 * Player Class Model
 * Player Health options
 * Match Player Status panels
