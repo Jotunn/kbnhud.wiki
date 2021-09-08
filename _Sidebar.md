@@ -27,6 +27,10 @@ CUSTOMIZATION
 * Match Player Status panels
 * Scoreboard options
 
+MISC
+------
+[Changelogs](https://github.com/Jotunn/KBNHud/wiki/Changelog)
+
 LINKS
 ------
 * [Download](https://github.com/Jotunn/kbnhud/archive/refs/heads/master.zip)
