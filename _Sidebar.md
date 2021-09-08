@@ -1,0 +1,34 @@
+![blah](https://i.imgur.com/EteMkIp.png)
+
+TURN THESE INTO LINKS AFTER YOU MAKE THE PAGES
+=======
+
+SETUP
+-------
+* Installation
+* 4x3 Fixes
+
+CUSTOMIZATION
+-------
+* Colors
+* Crosshairs
+* Hitmarkers
+* KNEdit Layout
+* Streamer Mode
+* Aim Guide
+* Class Selection Panel
+* Damage Indicator
+* Fighter Pilot Crosshairs
+* Killfeed
+* Killstreak Counter
+* Medic Options
+* Player Class Model
+* Player Health options
+* Match Player Status panels
+* Scoreboard options
+
+LINKS
+------
+* [Download](https://github.com/Jotunn/kbnhud/archive/refs/heads/master.zip)
+* [Screenshots](https://imgur.com/a/afZxXt2)
+* [HUDS.tf](https://huds.tf/site/s-KBNHud)
