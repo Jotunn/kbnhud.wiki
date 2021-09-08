@@ -15,7 +15,7 @@ CUSTOMIZATION
 * [Hitmarkers](https://github.com/Jotunn/kbnhud/wiki/Hitmarkers)
 * [KN-Edit Layout](https://github.com/Jotunn/kbnhud/wiki/KN-Edit-Mode)
 * [Streamer Mode](https://github.com/Jotunn/kbnhud/wiki/Streamer-Mode)
-* Aim Guide
+* [Aim Guide](https://github.com/Jotunn/kbnhud/wiki/Aim-Guide)
 * Class Selection Panel
 * Damage Indicator
 * Fighter Pilot Crosshairs
