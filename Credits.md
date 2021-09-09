@@ -10,5 +10,7 @@
 
 **HITMARKERS:** Originally written by Quartz, updated versions by Hypnotize
 
+**CLOSED CAPTIONS:** Clovervidia
+
 This wiki was shamelessly plagarized from [Hypnotize HUD](https://github.com/Hypnootize/hypnotize-hud/wiki)
 
