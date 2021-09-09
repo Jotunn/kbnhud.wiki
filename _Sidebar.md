@@ -1,10 +1,10 @@
 ![blah](https://i.imgur.com/adiTtc3.png)
-SETUP
+[SETUP](https://github.com/Jotunn/kbnhud/wiki/Setup)
 -------
 * [Installation](https://github.com/Jotunn/kbnhud/wiki/Installation)
 * [4:3 Fixes](https://github.com/Jotunn/kbnhud/wiki/4:3-Fixes)
 
-CUSTOMIZATION
+[CUSTOMIZATION](https://github.com/Jotunn/kbnhud/wiki/Customization)
 -------
 * [Colors](https://github.com/Jotunn/kbnhud/wiki/Colors)
 * [HUD Crosshairs](https://github.com/Jotunn/kbnhud/wiki/HUD-Crosshairs)
@@ -23,18 +23,18 @@ CUSTOMIZATION
 * [Match Player Status Panels](https://github.com/Jotunn/kbnhud/wiki/Match-Player-Status-placements)
 * [Scoreboard](https://github.com/Jotunn/kbnhud/wiki/Scoreboard)
 
-MISC
+[MISC](https://github.com/Jotunn/kbnhud/wiki/Misc)
 ------
 * [Changelogs](https://github.com/Jotunn/KBNHud/wiki/Changelog)
 * [Tools I use](https://github.com/Jotunn/kbnhud/wiki/Tools-I-use-to-edit-this-HUD)
 
-LINKS
+[LINKS](https://github.com/Jotunn/kbnhud/wiki/Links)
 ------
 * [Download](https://github.com/Jotunn/kbnhud/archive/refs/heads/master.zip)
 * [Screenshots](https://imgur.com/a/afZxXt2)
 * [HUDS.tf](https://huds.tf/site/s-KBNHud)
 
-CREDITS
+[CREDITS](https://github.com/Jotunn/kbnhud/wiki/Credits-dir)
 -------
 * [Credits](https://github.com/Jotunn/kbnhud/wiki/Credits)
 * [Special Thanks](https://github.com/Jotunn/kbnhud/wiki/Special-Thanks)
