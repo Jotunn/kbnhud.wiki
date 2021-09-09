@@ -1,0 +1,18 @@
+CUSTOMIZATION
+-------
+* [Colors](https://github.com/Jotunn/kbnhud/wiki/Colors)
+* [HUD Crosshairs](https://github.com/Jotunn/kbnhud/wiki/HUD-Crosshairs)
+* [Hitmarkers](https://github.com/Jotunn/kbnhud/wiki/Hitmarkers)
+* [KN-Edit Layout](https://github.com/Jotunn/kbnhud/wiki/KN-Edit-Mode)
+* [Streamer Mode](https://github.com/Jotunn/kbnhud/wiki/Streamer-Mode)
+* [Aim Guide](https://github.com/Jotunn/kbnhud/wiki/Aim-Guide)
+* [Class Selection Panel](https://github.com/Jotunn/kbnhud/wiki/Class-Selection-panel)
+* [Damage Indicator](https://github.com/Jotunn/kbnhud/wiki/Damage-Indicator)
+* [Fighter Pilot Crosshairs](https://github.com/Jotunn/kbnhud/wiki/Fighter-Pilot-Crosshairs)
+* [Killfeed](https://github.com/Jotunn/kbnhud/wiki/Killfeed)
+* [Killstreak Counter Location](https://github.com/Jotunn/kbnhud/wiki/Killstreak-Counter-Location)
+* [Medic Options](https://github.com/Jotunn/kbnhud/wiki/Medic-Options)
+* [Player Class Model](https://github.com/Jotunn/kbnhud/wiki/Player-Class-Model)
+* [Player Health Options](https://github.com/Jotunn/kbnhud/wiki/Player-Health-Options)
+* [Match Player Status Panels](https://github.com/Jotunn/kbnhud/wiki/Match-Player-Status-placements)
+* [Scoreboard](https://github.com/Jotunn/kbnhud/wiki/Scoreboard)
