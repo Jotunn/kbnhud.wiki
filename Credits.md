@@ -10,3 +10,5 @@
 
 **HITMARKERS:** Originally written by Quartz, updated versions by Hypnotize
 
+This wiki was shamelessly stolen from [Hypnotize HUD](https://github.com/Hypnootize/hypnotize-hud/wiki)
+
