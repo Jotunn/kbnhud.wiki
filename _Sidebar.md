@@ -1,8 +1,4 @@
 ![blah](https://i.imgur.com/adiTtc3.png)
-
-TURN THESE INTO LINKS AFTER YOU MAKE THE PAGES
-=======
-
 SETUP
 -------
 * [Installation](https://github.com/Jotunn/kbnhud/wiki/Installation)
