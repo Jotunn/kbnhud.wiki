@@ -13,7 +13,7 @@ How the ^customizations folder works:
 ------
 Any folder inside of `^customizations` that starts with a # (pound sign, or hashtag for you kids) is a folder the game will be actively loading data from. Things you change in them will directly affect the appearance and function of the HUD. They are as follows:
 
-`colors`: The file in this folder, `ccolors_clientscheme.res`, defines various colors that the HUD uses that users have requested the ability to customize. Detailed instructions are here.
+`colors`: The file in this folder, `ccolors_clientscheme.res`, defines various colors that the HUD uses that users have requested the ability to customize. Detailed instructions are [here](https://github.com/Jotunn/kbnhud/wiki/Colors).
 
 `crosshairs`: The file in this folder, `crosshairs_hudlayout.res`, allows you to choose one of a wide variety of HUD crosshairs. Detailed instructions are here.
 
