@@ -1,5 +1,4 @@
-CUSTOMIZATION
--------
+![yap](https://i.imgur.com/4VQhGXC.png)
 * [Colors](https://github.com/Jotunn/kbnhud/wiki/Colors)
 * [HUD Crosshairs](https://github.com/Jotunn/kbnhud/wiki/HUD-Crosshairs)
 * [Hitmarkers](https://github.com/Jotunn/kbnhud/wiki/Hitmarkers)
