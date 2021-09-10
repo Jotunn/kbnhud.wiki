@@ -15,7 +15,7 @@ Any folder inside of `^customizations` that starts with a # (pound sign, or hash
 
 `colors`: The file in this folder, `ccolors_clientscheme.res`, defines various colors that the HUD uses that users have requested the ability to customize. Detailed instructions are [here](https://github.com/Jotunn/kbnhud/wiki/Colors).
 
-`crosshairs`: The file in this folder, `crosshairs_hudlayout.res`, allows you to choose one of a wide variety of HUD crosshairs. Detailed instructions are here.
+`crosshairs`: The file in this folder, `crosshairs_hudlayout.res`, allows you to choose one of a wide variety of HUD crosshairs. Detailed instructions are [here](https://github.com/Jotunn/kbnhud/wiki/HUD-Crosshairs).
 
 `enabled`: This is the folder where the simple customizations go to be switched on. To shut them off, simply remove the corresponding file from this folder.
 
