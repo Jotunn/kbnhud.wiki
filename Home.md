@@ -19,7 +19,7 @@ Any folder inside of `^customizations` that starts with a # (pound sign, or hash
 
 `enabled`: This is the folder where the simple customizations go to be switched on. To shut them off, simply remove the corresponding file from this folder.
 
-`hitmarkers`: The file in this folder, `hitmarkers_hudlayout.res`, allows you to choose one of a variety of flashing hitmarkers. Detailed instructions are here.
+`hitmarkers`: The file in this folder, `hitmarkers_hudlayout.res`, allows you to choose one of a variety of flashing hitmarkers. Detailed instructions are [here](https://github.com/Jotunn/kbnhud/wiki/Hitmarkers).
 
 Any folder that starts with an _ (underscore) is a folder with bulk overrides. To enable the bulk overrides, remove the underscore from the name of the folder. Add the underscore back to disable the bulk overrides.
 
