@@ -1,6 +1,6 @@
 **HUD BASE:** KNHUD, which was based on m0rehud
 
-**CROSSHAIRS:** Broesel, Knuckles, Seeker, m0re, Fog, ToonHud, Garm3n
+**CROSSHAIRS:** Broesel, Knuckles, Seeker, m0re, Fog, ToonHud, Garm3n; Fixed for Linux by Jotunn
 
 **STREAMER MODE:** Whisker/budhud
 
