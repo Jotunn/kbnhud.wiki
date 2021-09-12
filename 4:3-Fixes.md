@@ -1,3 +1,5 @@
-1. Choose the desired set, either 16x9 (default) or 4x3, and inside will be a `resource` folder. 
+1. Go to `kbnhud-master/^customizations/#resolutions`
 
-2. Copy that resource folder and paste it over the existing one in the main HUD folder, replacing the files your system asks you to replace.
+2. To enable 4x3 mode, change the name of the folder `_4x3` to `4x3`, and then change the name of the folder `16x9` to `_16x9`
+
+3. To disable 4x3 mode, change the name of the folder `4x3`  back to `_4x3`, and then change the name of the folder `_16x9`  back to `16x9`
