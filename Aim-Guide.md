@@ -1,4 +1,4 @@
-1. To enable, copy `aimguide_hudlayout.res` from `^customizations/Aim Guide` into `^customizations/#enabled`
+1. To enable, copy `aimguide_hudlayout.res` into `^customizations/#enabled`
 
 2. To disable, delete the copy of `aimguide_hudlayout.res` from `^customizations/#enabled`
 
