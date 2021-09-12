@@ -1,4 +1,4 @@
-1. To enable, copy `disable_hudplayerclass.res` from `^customizations/Player Class Model` into `^customizations/#enabled`
+1. To enable, copy `disable_hudplayerclass.res` into `^customizations/#enabled`
 
 2. To disable, delete the copy of `disable_hudplayerclass.res` from `^customizations/#enabled`
 
