@@ -15,13 +15,13 @@
 * [Aim Guide](https://github.com/Jotunn/kbnhud/wiki/Aim-Guide)
 * [Damage Indicator](https://github.com/Jotunn/kbnhud/wiki/Damage-Indicator)
 * [Player Class Model](https://github.com/Jotunn/kbnhud/wiki/Player-Class-Model)
-* [Class Selection Panel](https://github.com/Jotunn/kbnhud/wiki/Class-Selection-panel)
 * [Fighter Pilot Crosshairs](https://github.com/Jotunn/kbnhud/wiki/Fighter-Pilot-Crosshairs)
+* [Class Selection Panel](https://github.com/Jotunn/kbnhud/wiki/Class-Selection-panel)
 * [Killfeed](https://github.com/Jotunn/kbnhud/wiki/Killfeed)
-* [Killstreak Counter Location](https://github.com/Jotunn/kbnhud/wiki/Killstreak-Counter-Location)
 * [Medic Options](https://github.com/Jotunn/kbnhud/wiki/Medic-Options)
 * [Player Health Options](https://github.com/Jotunn/kbnhud/wiki/Player-Health-Options)
 * [Match Player Status Panels](https://github.com/Jotunn/kbnhud/wiki/Match-Player-Status-placements)
+* [Killstreak Counter Location](https://github.com/Jotunn/kbnhud/wiki/Killstreak-Counter-Location)
 
 [MISC](https://github.com/Jotunn/kbnhud/wiki/Misc)
 ------
