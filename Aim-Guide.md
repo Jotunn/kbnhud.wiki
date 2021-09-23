@@ -2,4 +2,4 @@
 
 2. To disable, delete the copy of `aimguide_hudlayout.res` from `^customizations/#enabled`
 
-![Example](https://i.imgur.com/H2O40Jr.png)
+![Example](https://i.imgur.com/T5TJdTC.png)
