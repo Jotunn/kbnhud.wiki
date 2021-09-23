@@ -21,6 +21,7 @@
 * [Medic Options](https://github.com/Jotunn/kbnhud/wiki/Medic-Options)
 * [Player Health Options](https://github.com/Jotunn/kbnhud/wiki/Player-Health-Options)
 * [Match Player Status Panels](https://github.com/Jotunn/kbnhud/wiki/Match-Player-Status-placements)
+* [Transparent Viewmodels](https://github.com/Jotunn/kbnhud/wiki/Transparent-Viewmodels)
 
 [MISC](https://github.com/Jotunn/kbnhud/wiki/Misc)
 ------
