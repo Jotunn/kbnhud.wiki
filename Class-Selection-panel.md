@@ -2,4 +2,4 @@
 
 2. To disable, delete the copy of `kbnhudclassic_classselection.res.res` from `^customizations/#enabled`
 
-![Example](https://i.imgur.com/6al9vOU.png)
+![Example](https://i.imgur.com/eAWpeQk.png)
