@@ -2,4 +2,4 @@
 
 2. To disable, delete the copy of `9v9minmode_scoreboard.res` from `^customizations/#enabled`
 
-![Example](https://i.imgur.com/SjA6gli.png)
+![Example](https://i.imgur.com/DYJBE7B.png)
