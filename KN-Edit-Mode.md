@@ -2,4 +2,4 @@
 
 2. To disable this, change `knedit` back to `_knedit`
 
-![Example](https://i.imgur.com/SjA6gli.png)
+![Example](https://i.imgur.com/fbUY9CI.png)
