@@ -5,6 +5,11 @@ Use the sidebar to navigate to specific instructions
 
 Before you go any further:
 ======
+
+If you're on Windows
+------
+KBNHud is now included in [CriticalFlaw's and Revan's HUD Editor](https://www.editor.criticalflaw.ca/), an installer and customization tool that provides a visual system for enabling the customizations you use, as well as set up your crosshairs, colors, and more.
+
 How to edit HUD files
 ------
 While these files can be modified using any text editor, like Notepad, it is highly recommended that you use [Notepad++](https://notepad-plus-plus.org/) since it understands code batching and indentation, or any other editor that does the same. VSCode is an alternative for Windows, and Linux has a great multitude of such apps. The list of programs I use are linked in the sidebar under the MISC category.
