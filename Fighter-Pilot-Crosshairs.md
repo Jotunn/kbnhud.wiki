@@ -2,4 +2,4 @@
 
 2. To disable, delete the copy of the above file from `^customizations/#enabled`
 
-![Example](https://i.imgur.com/9yIpxu8.png)
+![Example](https://i.imgur.com/DgO6BG1.png)
