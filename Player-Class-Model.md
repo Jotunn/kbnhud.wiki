@@ -2,4 +2,4 @@
 
 2. To disable, delete the copy of `disable_hudplayerclass.res` from `^customizations/#enabled`
 
-![Example](https://i.imgur.com/lkfBk2U.png)
+![Example](https://i.imgur.com/wvwZpsZ.png)
