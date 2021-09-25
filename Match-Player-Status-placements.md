@@ -2,4 +2,4 @@
 
 2. To disable, delete the copy of `playerpanelstop_hudmatchstatus.res` from `^customizations/#enabled`
 
-![Example](https://i.imgur.com/S1gWsG7.png)
+![Example](https://i.imgur.com/XTX9ZiS.png)
