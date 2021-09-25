@@ -10,3 +10,10 @@
 ![Example](https://i.imgur.com/t83qWqk.png)
 ![Example](https://i.imgur.com/qc6eXlD.png)
 ![Example](https://i.imgur.com/XyP5cXz.png)
+
+4x3 Mode
+======
+![Example](https://i.imgur.com/tBcZQmz.png)
+![Example](https://i.imgur.com/XpbLvu5.png)
+![Example](https://i.imgur.com/FsRBRQu.png)
+![Example](https://i.imgur.com/RrRQ4oV.png)
