@@ -10,4 +10,4 @@
 
 2. To disable, delete the copy/copies of the options you picked from `^customizations/#enabled`
 
-![Example](https://i.imgur.com/jzwSVhC.png)
+![Example](https://i.imgur.com/BTIRGdG.png)
