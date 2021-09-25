@@ -2,4 +2,4 @@
 
 2. To disable, delete the copy of `toprightcorner_huditemeffectmeter_killstreak.res` from `^customizations/#enabled`
 
-![Example](https://i.imgur.com/eGt5Ym4.png)
+![Example](https://i.imgur.com/TJ8udRN.png)
