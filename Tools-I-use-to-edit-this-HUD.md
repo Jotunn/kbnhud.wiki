@@ -1,6 +1,6 @@
 Code Writing
 ------
-GVIM Text Editor in Arch Linux w/KDE Plasma DE (Early 2017-) - Free - [Information and Download Here](https://www.vim.org/)
+GVIM Text Editor in Arch Linux w/KDE Plasma DE, sometimes Kate (KDE Plasma default text/code editor (Early 2017-) - Free - [Information and Download Here](https://www.vim.org/)
 
 Notepad++ in Windows 7 and 10 (Mid 2012-Early 2017) - Free - [Information and Download Here](https://notepad-plus-plus.org/)
 
