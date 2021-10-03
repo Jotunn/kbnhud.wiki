@@ -18,13 +18,15 @@ How the ^customizations folder works:
 ------
 Any folder inside of `^customizations` that starts with a # (pound sign, or hashtag for you kids) is a folder the game will be actively loading data from. Things you change in them will directly affect the appearance and function of the HUD. They are as follows:
 
-`colors`: The file in this folder, `ccolors_clientscheme.res`, defines various colors that the HUD uses that users have requested the ability to customize. Detailed instructions are [here](https://github.com/Jotunn/kbnhud/wiki/Colors).
+`#colors`: The file in this folder, `ccolors_clientscheme.res`, defines various colors that the HUD uses that users have requested the ability to customize. Detailed instructions are [here](https://github.com/Jotunn/kbnhud/wiki/Colors).
 
-`crosshairs`: The file in this folder, `crosshairs_hudlayout.res`, allows you to choose one of a wide variety of HUD crosshairs. Detailed instructions are [here](https://github.com/Jotunn/kbnhud/wiki/HUD-Crosshairs).
+`#crosshairs`: The file in this folder, `crosshairs_hudlayout.res`, allows you to choose one of a wide variety of HUD crosshairs. Detailed instructions are [here](https://github.com/Jotunn/kbnhud/wiki/HUD-Crosshairs).
 
-`enabled`: This is the folder where the simple customizations go to be switched on. To shut them off, simply remove the corresponding file from this folder.
+`#enabled`: This is the folder where the simple customizations go to be switched on. To shut them off, simply remove the corresponding file from this folder.
 
-`hitmarkers`: The file in this folder, `hitmarkers_hudlayout.res`, allows you to choose one of a variety of flashing hitmarkers. Detailed instructions are [here](https://github.com/Jotunn/kbnhud/wiki/Hitmarkers).
+`#hitmarkers`: The file in this folder, `hitmarkers_hudlayout.res`, allows you to choose one of a variety of flashing hitmarkers. Detailed instructions are [here](https://github.com/Jotunn/kbnhud/wiki/Hitmarkers).
+
+`#resolutions`: There are two folders in here that act as bulk replacements, described directly below this. By default, the HUD will have 16:9 mode enabled. For those of you on 4:3 or 4:3 stretched, see [this page.](https://github.com/Jotunn/kbnhud/wiki/4:3-Fixes)
 
 Any folder that starts with an _ (underscore) is a folder with bulk overrides. To enable the bulk overrides, remove the underscore from the name of the folder. Add the underscore back to disable the bulk overrides.
 
