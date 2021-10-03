@@ -1,6 +1,6 @@
 ![bleh](https://i.imgur.com/EteMkIp.png)
 
-Use the sidebar to navigate to specific instructions
+Use the sidebar to navigate to specific instructions >>>>>>>
 ======
 
 Before you go any further:
