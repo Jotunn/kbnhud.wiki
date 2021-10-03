@@ -15,3 +15,4 @@
 * [Player Health Options](https://github.com/Jotunn/kbnhud/wiki/Player-Health-Options)
 * [Match Player Status Panels](https://github.com/Jotunn/kbnhud/wiki/Match-Player-Status-placements)
 * [Killstreak Counter Location](https://github.com/Jotunn/kbnhud/wiki/Killstreak-Counter-Location)
+* [Transparent Viewmodels](https://github.com/Jotunn/kbnhud/wiki/Transparent-Viewmodels)
