@@ -30,7 +30,7 @@ Any folder inside of `^customizations` that starts with a # (pound sign, or hash
 
 Any folder that starts with an _ (underscore) is a folder with bulk overrides. To enable the bulk overrides, remove the underscore from the name of the folder. Add the underscore back to disable the bulk overrides.
 
-The exception to the two rules above this is the 4:3 fixes folder. These are file replacements. Choose the desired set, either 16x9 (default) or 4x3, and inside will be a `resource` folder. Copy that resource folder and paste it over the existing one in the main HUD folder, replacing the files your system asks you to replace.
+The exception to the rules above this is the `^basefiles` folder. This is the folder where the default versions of pretty much every one of these customizations live. **Modify the contents of this folder at your own risk.**
 
 Final note: Some files will have lines that have `[$LINUX]` or `[$OSX]` flags. These flag a certain line as only to be used when the game is run on a certain operating system. Change the line that is appended by the OS you are using.
 
