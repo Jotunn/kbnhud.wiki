@@ -2,6 +2,8 @@
 
 ### KBNHud v503 (12/11/21) ((CURRENT)) 10th Anniverssary 
 
+**ADDITIONS**
+
 -Added more unique icons to the main menu, as too many had a similar look of three horizontal lines.
 
 -Added link buttons on the main menu that open the following in your default browser: KBNHud's GitHub repo, KBNHud's HUDS.TF site, and my own Discord server.
@@ -15,6 +17,8 @@
 -Added a button to the main menu that automatically launches a local server running tr_walkway_rc2 if the user has the map installed/downloaded
 
 -Added more abbreviations to chat_english.txt
+
+**CHANGES**
 
 -Added two commented lines to the hitmarkers animations file (/custom/kbnhud/scripts/animations/hitmarkers.txt), which when uncommented, cause the HUD crosshairs to blink as hitmarkers in place of separate ones. (For Malik794)
 
@@ -45,6 +49,8 @@
 -Reverted back to older, non-centered TargetID due to numerous unfixable issues with centered TargetID. This also allows health to be displayed in disguise status, and for floating health to function. Rejoice, MvM players. Added a dropshadow to the text displaying the name of who/what you are looking at to improve general visibility versus the version found in v5.
 
 Changed Fighter Pilot Crosshairs to a single, universal file that works no matter what aspect ratio and resolution you are using. (about damn time) This was done to simplify and un-cramp the KBNHud page in the HUD Editor. It also allows for simplifying the associated Wiki page for the HUD and greater ease of use for less experienced users.
+
+**FIXES**
 
 -Fixed remaining issues with the symbol fonts used for the menus in Linux. Also renamed the symbol font file to match kbn as it is "custom" enough for me to be good with calling it my own.
 
