@@ -66,6 +66,8 @@
 
 -Fixed several halloween things
 
+-Fixed Hitmarkers not actually being disabled (Hotfix 1)
+
 **SPECIAL THANKS**
 
 A big thanks to everyone else not mentioned here who lent a hand or maybe some code over these 10 long years, whether you're still around in this or not. It's been an honor and a pleasure, and I wish all of you the best on your continuing paths; while I walk mine. Let's see if TF2 lives for another 10 years.
