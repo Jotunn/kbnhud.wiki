@@ -48,7 +48,7 @@
 
 -Reverted back to older, non-centered TargetID due to numerous unfixable issues with centered TargetID. This also allows health to be displayed in disguise status, and for floating health to function. Rejoice, MvM players. Added a dropshadow to the text displaying the name of who/what you are looking at to improve general visibility versus the version found in v5.
 
-Changed Fighter Pilot Crosshairs to a single, universal file that works no matter what aspect ratio and resolution you are using. (about damn time) This was done to simplify and un-cramp the KBNHud page in the HUD Editor. It also allows for simplifying the associated Wiki page for the HUD and greater ease of use for less experienced users.
+-Changed Fighter Pilot Crosshairs to a single, universal file that works no matter what aspect ratio and resolution you are using. (about damn time) This was done to simplify and un-cramp the KBNHud page in the HUD Editor. It also allows for simplifying the associated Wiki page for the HUD and greater ease of use for less experienced users.
 
 **FIXES**
 
