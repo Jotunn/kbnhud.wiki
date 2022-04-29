@@ -1,6 +1,14 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v503 (12/11/21) ((CURRENT)) 10th Anniverssary 
+### KBNHud v504 ((CURRENT)) (4/28/22)
+
+-Fixed inconsistencies with the Mann Co. Store tabs
+
+-Ironed out items clipping on the main menu, namely the Queue popup and other popups relating to party matches
+
+Thanks to lozangle for helping fix two of the mentioned menu popups 
+
+### KBNHud v503 (12/11/21) 10th Anniverssary 
 
 **ADDITIONS**
 
