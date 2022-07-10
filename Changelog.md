@@ -1,6 +1,10 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v504 ((CURRENT)) (4/28/22)
+### KBNHud v505 ((CURRENT)) (7/922)
+
+-Updated to comply with the June 21 TF2 update
+
+### KBNHud v504 (4/28/22)
 
 -Fixed inconsistencies with the Mann Co. Store tabs
 
