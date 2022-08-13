@@ -1,6 +1,10 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v505 ((CURRENT)) (7/922)
+### KBNHud v506 ((CURRENT)) (8/12/22)
+
+-Updated to comply with the August 11, 2022 TF2 update
+
+### KBNHud v505 (7/922)
 
 -Updated to comply with the June 21 TF2 update
 
