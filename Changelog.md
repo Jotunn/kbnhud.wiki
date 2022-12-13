@@ -1,6 +1,14 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v506 ((CURRENT)) (8/12/22)
+### KBNHud v507 ((CURRENT)) (12/13/22)
+
+-Moved MvM currency counter to hudlayout to fix after the Decmber 6 game patch. 
+
+Apologies about the delay for this fix.
+
+KBNHud is now 11 years old as of two days ago.
+
+### KBNHud v506 (8/12/22)
 
 -Updated to comply with the August 11, 2022 TF2 update
 
