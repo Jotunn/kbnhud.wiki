@@ -1,6 +1,16 @@
 ## This is the changelog for the HUD, going back to v1.
 
-### KBNHud v507 ((CURRENT)) (12/13/22)
+### KBNHud v508 ((CURRENT)) (1/22/23)
+
+-Added smaller size (7px) of the Maven Pro Medium font to facilitate the second fix below.
+
+-Fixed an error I made last April with v504 that caused the button to join a party's match to do nothing.
+
+-Fixed font sizes on the queue popup box.
+
+-Removed several unnecessary files.
+
+### KBNHud v507 (12/13/22)
 
 -Moved MvM currency counter to hudlayout to fix after the Decmber 6 game patch. 
 
