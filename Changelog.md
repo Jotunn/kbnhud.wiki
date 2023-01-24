@@ -348,7 +348,7 @@ Narrowed the "Resume" button on the top bar in menu to prevent it covering the b
 
 Reset all files in github repository to force all filenames to use lowercase only to ensure linux compatibility
 
-### [KBNHud v445 - Nànnuflày Edition](https://github.com/Jotunn/kbnhud/commit/34ced56ecdd40828f87a6821a3a13c96db74c805) (12/19/18)
+### [KBNHud v445 - Nànnuflày Edition - 7th Anniverssary](https://github.com/Jotunn/kbnhud/commit/34ced56ecdd40828f87a6821a3a13c96db74c805) (12/19/18)
 
 Updated for Smissmass 2018
 
