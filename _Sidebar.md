@@ -4,7 +4,7 @@
 [SETUP](https://github.com/Jotunn/kbnhud/wiki/Setup)
 -------
 * [Installation](https://github.com/Jotunn/kbnhud/wiki/Installation)
-* [4:3 Fixes](https://github.com/Jotunn/kbnhud/wiki/4:3-Fixes)
+* [4/3 Fixes](https://github.com/Jotunn/kbnhud/wiki/4:3-Fixes)
 
 [CUSTOMIZATION](https://github.com/Jotunn/kbnhud/wiki/Customization)
 -------
@@ -36,7 +36,6 @@
 ------
 * [Download](https://github.com/Jotunn/kbnhud/archive/refs/heads/master.zip)
 * [Screenshots](https://imgur.com/a/2DSMJ6X)
-* [HUDS.tf](https://huds.tf/site/s-KBNHud)
 
 [CREDITS](https://github.com/Jotunn/kbnhud/wiki/Credits-dir)
 -------
