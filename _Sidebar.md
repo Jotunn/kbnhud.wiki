@@ -4,7 +4,7 @@
 [SETUP](https://github.com/Jotunn/kbnhud/wiki/Setup)
 -------
 * [Installation](https://github.com/Jotunn/kbnhud/wiki/Installation)
-* [4/3 Fixes](https://github.com/Jotunn/kbnhud/wiki/4:3-Fixes)
+* [4/3 Fixes](https://github.com/Jotunn/kbnhud/wiki/4-3-Fixes)
 
 [CUSTOMIZATION](https://github.com/Jotunn/kbnhud/wiki/Customization)
 -------
