@@ -6,6 +6,6 @@
 
 > `medic_percentagenearcrosshair_hudmediccharge.res`
 
-2. To disable, delete the copy/copies of the options you picked from `^customizations/#enabled`
+2. To disable, delete the copy/copies of the options you picked from `^customizations/#enabled`.
 
 ![Example](https://i.imgur.com/Y4OGmJf.png)

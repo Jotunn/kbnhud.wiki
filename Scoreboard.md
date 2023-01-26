@@ -1,5 +1,5 @@
-1. To enable, copy `9v9minmode_scoreboard.res` into `^customizations/#enabled`
+1. To enable, copy `9v9minmode_scoreboard.res` into `^customizations/#enabled`.
 
-2. To disable, delete the copy of `9v9minmode_scoreboard.res` from `^customizations/#enabled`
+2. To disable, delete the copy of `9v9minmode_scoreboard.res` from `^customizations/#enabled`.
 
 ![Example](https://i.imgur.com/GUQUuU2.png)
