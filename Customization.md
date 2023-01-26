@@ -1,4 +1,5 @@
 ![yap](https://i.imgur.com/4VQhGXC.png)
+* [4x3 Fixes](https://github.com/Jotunn/kbnhud/wiki/4x3-Fixes)
 * [Colors](https://github.com/Jotunn/kbnhud/wiki/Colors)
 * [HUD Crosshairs](https://github.com/Jotunn/kbnhud/wiki/HUD-Crosshairs)
 * [Hitmarkers](https://github.com/Jotunn/kbnhud/wiki/Hitmarkers)
