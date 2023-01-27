@@ -1,4 +1,4 @@
-![bleh](https://i.imgur.com/AZgfgDC.png)
+![yarp](https://i.imgur.com/AZgfgDC.png)
 
 SETUP
 -------
