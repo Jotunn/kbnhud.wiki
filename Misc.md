@@ -1,3 +1,5 @@
+![blarp](https://i.imgur.com/qe7Jchl.png)
+
 MISC
 ------
 * [Changelogs](https://github.com/Jotunn/KBNHud/wiki/Changelog)
