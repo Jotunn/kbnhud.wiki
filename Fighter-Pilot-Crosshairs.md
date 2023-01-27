@@ -2,4 +2,4 @@
 
 2. To disable, delete the copy of `fighterpilotcrosshair_hudlayout.res` from `^customizations/#enabled`.
 
-![Example](https://i.imgur.com/mVv8Clu.png)
+![Example](https://i.imgur.com/ANbQzYu.png)
