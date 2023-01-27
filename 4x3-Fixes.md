@@ -6,10 +6,10 @@
 
 16x9 Mode
 ======
-![Example](https://i.imgur.com/vmYvu3B.png)
-![Example](https://i.imgur.com/t83qWqk.png)
-![Example](https://i.imgur.com/qc6eXlD.png)
-![Example](https://i.imgur.com/XyP5cXz.png)
+![Example](https://i.imgur.com/4hLvOkb.png)
+![Example](https://i.imgur.com/WfAwlZQ.png)
+![Example](https://i.imgur.com/WydbIvr.png)
+![Example](https://i.imgur.com/uvXQAis.png)
 
 4x3 Mode
 ======
