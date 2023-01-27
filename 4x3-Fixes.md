@@ -13,7 +13,7 @@
 
 4x3 Mode
 ======
-![Example](https://i.imgur.com/tBcZQmz.png)
-![Example](https://i.imgur.com/XpbLvu5.png)
-![Example](https://i.imgur.com/FsRBRQu.png)
-![Example](https://i.imgur.com/RrRQ4oV.png)
+![Example](https://i.imgur.com/eAqOo7H.png)
+![Example](https://i.imgur.com/3V3t5MI.png)
+![Example](https://i.imgur.com/a1THqfi.png)
+![Example](https://i.imgur.com/M1X0vRm.png)
