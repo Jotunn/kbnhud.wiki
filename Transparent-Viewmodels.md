@@ -4,4 +4,4 @@
 
 **NOTE THAT YOU NEED ADDITIONAL MODIFICATIONS FOR THIS TO WORK, THIS CAN BE FOUND AS AN ADDON TO [MASTERCOMFIG](https://mastercomfig.com/)**
 
-![Example](https://i.imgur.com/TXXcNqU.png)
+![Example](https://imgur.com/vSv1pts)
