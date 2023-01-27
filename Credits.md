@@ -8,6 +8,8 @@
 
 **MENU VTFS:** extracrispy & Rawsor
 
+**MAIN MENU BACKGROUND, BANNERS:** Alena Aenami, via her [ArtStation](https://aenamiart.artstation.com/). The piece used is called [Stardust](https://aenamiart.artstation.com/projects/4Xa124).
+
 **HITMARKERS:** Originally written by Quartz, updated versions by Hypnotize
 
 **CLOSED CAPTIONS:** Clovervidia
