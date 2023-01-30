@@ -24,7 +24,7 @@
 
 * Removed the file from v5 stating that HUD crosshairs have moved to the ^customizations folder from the scripts folder, as this should no longer be necessary after two years going by.
 
-**Special Thanks to:** -Alena Aenami for the new menu BG. Piece name is 'Stardust' and can be found on her ArtStation page, will be linked in the readme and wiki
+**Special Thanks to:** Alena Aenami for the new menu BG. Piece name is 'Stardust' and can be found on her ArtStation page, will be linked in the readme and wiki
 
 ### [KBNHud v508 - Riders on the Storm Edition](https://github.com/Jotunn/kbnhud/releases/tag/v508) (1/22/23)
 
