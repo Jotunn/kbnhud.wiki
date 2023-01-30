@@ -1,6 +1,22 @@
 ## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version.
 
-### [KBNHud v508 - Riders on the Storm Edition](https://github.com/Jotunn/kbnhud/releases/tag/v508) ((CURRENT)) (1/22/23)
+### [KBNHud v509 - The River Edition](https://github.com/Jotunn/kbnhud/releases/tag/v509) ((CURRENT)) (1/29/23)
+
+* Added two lines to chat_english.
+
+* Cleaned up chat_english.
+
+* Changed to new Menu Background to match updated banners.
+
+* Darkened Main Menu buttons to work better with the higher contrast background.
+
+* Removed all references and links to huds.tf due to the site sadly having to shut down.
+
+* Removed the file from v5 stating that HUD crosshairs have moved to the ^customizations folder from the scripts folder, as this should no longer be necessary after two years going by.
+
+**Special Thanks to:** -Alena Aenami for the new menu BG. Piece name is 'Stardust' and can be found on her ArtStation page, will be linked in the readme and wiki
+
+### [KBNHud v508 - Riders on the Storm Edition](https://github.com/Jotunn/kbnhud/releases/tag/v508) (1/22/23)
 
 -Added smaller size (7px) of the Maven Pro Medium font to facilitate the second fix below.
 
