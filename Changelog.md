@@ -1,6 +1,16 @@
 ## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version.
 
-### [KBNHud v509 - The River Edition](https://github.com/Jotunn/kbnhud/releases/tag/v509) ((CURRENT)) (1/29/23)
+### [KBNHud v510 - Oulhin Edition](https://github.com/Jotunn/kbnhud/releases/tag/v510) ((CURRENT)) (1/30/23)
+
+* Added stub 'huditemeffectmeter_action.res' to fix console errors.
+
+* Added band-aid fix for MvM HUD elements getting messed up by having minmode (competitive scoreboard) enabled in the form of large red text telling the user to click the relevant main menu button to fix.
+
+* Fixed console errors related to 'huditemeffectmeter.res' and 'huditemeffectmeter_killstreak.res'.
+
+* Removed a great many unused minmode flags, as minmode is only used for switching scoreboards in KBNHud.
+
+### [KBNHud v509 - The River Edition](https://github.com/Jotunn/kbnhud/releases/tag/v509) (1/29/23)
 
 * Added two lines to chat_english.
 
