@@ -18,17 +18,17 @@
 
 ### [KBNHud v508 - Riders on the Storm Edition](https://github.com/Jotunn/kbnhud/releases/tag/v508) (1/22/23)
 
--Added smaller size (7px) of the Maven Pro Medium font to facilitate the second fix below.
+* Added smaller size (7px) of the Maven Pro Medium font to facilitate the second fix below.
 
--Fixed an error I made last April with v504 that caused the button to join a party's match to do nothing.
+* Fixed an error I made last April with v504 that caused the button to join a party's match to do nothing.
 
--Fixed font sizes on the queue popup box.
+* Fixed font sizes on the queue popup box.
 
--Removed several unnecessary files.
+* Removed several unnecessary files.
 
 ### [KBNHud v507 - Cross-Eyed Mary Edition - 11th Anniverssary](https://github.com/Jotunn/kbnhud/releases/tag/v507) (12/13/22)
 
--Moved MvM currency counter to hudlayout to fix after the Decmber 6 game patch. 
+* Moved MvM currency counter to hudlayout to fix after the Decmber 6 game patch. 
 
 Apologies about the delay for this fix.
 
@@ -36,7 +36,7 @@ KBNHud is now 11 years old as of two days ago.
 
 ### [KBNHud v506 - Hollis Brown Edition](https://github.com/Jotunn/kbnhud/releases/tag/v506) (8/12/22)
 
--Updated to comply with the August 11, 2022 TF2 update
+* Updated to comply with the August 11, 2022 TF2 update
 
 ### [KBNHud v505 - Reef Edition](https://github.com/Jotunn/kbnhud/releases/tag/v505) (7/9/22)
 
@@ -44,9 +44,9 @@ KBNHud is now 11 years old as of two days ago.
 
 ### [KBNHud v504 - Selig Edition](https://github.com/Jotunn/kbnhud/releases/tag/v504) (4/28/22)
 
--Fixed inconsistencies with the Mann Co. Store tabs
+* Fixed inconsistencies with the Mann Co. Store tabs
 
--Ironed out items clipping on the main menu, namely the Queue popup and other popups relating to party matches
+* Ironed out items clipping on the main menu, namely the Queue popup and other popups relating to party matches
 
 Thanks to lozangle for helping fix two of the mentioned menu popups 
 
@@ -54,69 +54,69 @@ Thanks to lozangle for helping fix two of the mentioned menu popups
 
 **ADDITIONS**
 
--Added more unique icons to the main menu, as too many had a similar look of three horizontal lines.
+* Added more unique icons to the main menu, as too many had a similar look of three horizontal lines.
 
--Added link buttons on the main menu that open the following in your default browser: KBNHud's GitHub repo, KBNHud's HUDS.TF site, and my own Discord server.
+* Added link buttons on the main menu that open the following in your default browser: KBNHud's GitHub repo, KBNHud's HUDS.TF site, and my own Discord server.
 
--Added color customization for the dropshadows of the ammo counters
+* Added color customization for the dropshadows of the ammo counters
 
--Added voice chat toggle to the main menu (this is a little iffy. It shuts off voice just fine but re-enabling it is a bit wonky)
+* Added voice chat toggle to the main menu (this is a little iffy. It shuts off voice just fine but re-enabling it is a bit wonky)
 
--Added transparent viewmodels customization at long last. Will work if you have the proper mods installed to enable it.
+* Added transparent viewmodels customization at long last. Will work if you have the proper mods installed to enable it.
 
--Added a button to the main menu that automatically launches a local server running tr_walkway_rc2 if the user has the map installed/downloaded
+* Added a button to the main menu that automatically launches a local server running tr_walkway_rc2 if the user has the map installed/downloaded
 
--Added more abbreviations to chat_english.txt
+* Added more abbreviations to chat_english.txt
 
 **CHANGES**
 
--Added two commented lines to the hitmarkers animations file (/custom/kbnhud/scripts/animations/hitmarkers.txt), which when uncommented, cause the HUD crosshairs to blink as hitmarkers in place of separate ones. (For Malik794)
+* Added two commented lines to the hitmarkers animations file (/custom/kbnhud/scripts/animations/hitmarkers.txt), which when uncommented, cause the HUD crosshairs to blink as hitmarkers in place of separate ones. (For Malik794)
 
--Updated class selection to display class limits as a fractional; eg. before it would say 2(3), now it will say 2/3. X meant either full or that that class was not allowed; full will say 3/3, and if the class is banned, it will say 'Banned'. (Thanks Uncletopia)
+* Updated class selection to display class limits as a fractional; eg. before it would say 2(3), now it will say 2/3. X meant either full or that that class was not allowed; full will say 3/3, and if the class is banned, it will say 'Banned'. (Thanks Uncletopia)
 
--Changed queue popup to have expanded exit/manage button at the bottom of the popup, this is to prevent interference with the KBNHud button.
+* Changed queue popup to have expanded exit/manage button at the bottom of the popup, this is to prevent interference with the KBNHud button.
 
--Overhauled the customizations (again) in order to make the HUD compatible with the TF2 HUD Editor, the spiritual successor to the failed multi-installer from over half a decade ago. This requires a simplified customizations folder. To combat any confusion, I finally made a complete Wiki on the GitHub repo page, and an .html file in ^customizations links to this index with screenshots and instructions for those not using the Editor. (#IF CONFUSED, CLICK THIS#.html)
+* Overhauled the customizations (again) in order to make the HUD compatible with the TF2 HUD Editor, the spiritual successor to the failed multi-installer from over half a decade ago. This requires a simplified customizations folder. To combat any confusion, I finally made a complete Wiki on the GitHub repo page, and an .html file in ^customizations links to this index with screenshots and instructions for those not using the Editor. (#IF CONFUSED, CLICK THIS#.html)
 
--As part of the above, I changed the 4x3 fixes to an uncommentable. In the ^customizations/#resolutions folder, 16x9 is uncommented, and _4x3 is commented. By changing them to _16x9 and 4x3, the menus will be changed to fit on non-widescreen aspect ratios.
+* As part of the above, I changed the 4x3 fixes to an uncommentable. In the ^customizations/#resolutions folder, 16x9 is uncommented, and _4x3 is commented. By changing them to _16x9 and 4x3, the menus will be changed to fit on non-widescreen aspect ratios.
 
--Disabled the team colored bar under player health by default instead of it being enabled by default. The customization that hid it before now activates it: player_health_teamcolor_hudplayerhealth.res
+* Disabled the team colored bar under player health by default instead of it being enabled by default. The customization that hid it before now activates it: player_health_teamcolor_hudplayerhealth.res
 
--Made the damage indicators that show where you were hit from less obtrusive (Thanks Horse)
+* Made the damage indicators that show where you were hit from less obtrusive (Thanks Horse)
 
--Changed the default HUD crosshair color to bright green (0 255 0 255)
+* Changed the default HUD crosshair color to bright green (0 255 0 255)
 
--Changed default damage numbers/metal spent color to fuschia (255 0 255 255)
+* Changed default damage numbers/metal spent color to fuschia (255 0 255 255)
 
--Changed low health and low ammo blink #2 colors to be more different from the initial #1 blink colors, this makes being at low health or low on ammo much more obvious and eye-catching
+* Changed low health and low ammo blink #2 colors to be more different from the initial #1 blink colors, this makes being at low health or low on ammo much more obvious and eye-catching
 
--Changed destroy menu to no longer use icons, merely say "Destroy (building)" in red text, this allowed me to bring the vertical height of the destroy menu down to match the footprint of the build menu, because I'm obsessive like that.
+* Changed destroy menu to no longer use icons, merely say "Destroy (building)" in red text, this allowed me to bring the vertical height of the destroy menu down to match the footprint of the build menu, because I'm obsessive like that.
 
--Changed build menu to use the same metal color as the main indicator when able to build a building. It still displays red when you're short on metal.
+* Changed build menu to use the same metal color as the main indicator when able to build a building. It still displays red when you're short on metal.
 
--Updated Player Destruction elements to fit the general styling of objective displays
+* Updated Player Destruction elements to fit the general styling of objective displays
 
--Reverted back to older, non-centered TargetID due to numerous unfixable issues with centered TargetID. This also allows health to be displayed in disguise status, and for floating health to function. Rejoice, MvM players. Added a dropshadow to the text displaying the name of who/what you are looking at to improve general visibility versus the version found in v5.
+* Reverted back to older, non-centered TargetID due to numerous unfixable issues with centered TargetID. This also allows health to be displayed in disguise status, and for floating health to function. Rejoice, MvM players. Added a dropshadow to the text displaying the name of who/what you are looking at to improve general visibility versus the version found in v5.
 
--Changed Fighter Pilot Crosshairs to a single, universal file that works no matter what aspect ratio and resolution you are using. (about damn time) This was done to simplify and un-cramp the KBNHud page in the HUD Editor. It also allows for simplifying the associated Wiki page for the HUD and greater ease of use for less experienced users.
+* Changed Fighter Pilot Crosshairs to a single, universal file that works no matter what aspect ratio and resolution you are using. (about damn time) This was done to simplify and un-cramp the KBNHud page in the HUD Editor. It also allows for simplifying the associated Wiki page for the HUD and greater ease of use for less experienced users.
 
 **FIXES**
 
--Fixed remaining issues with the symbol fonts used for the menus in Linux. Also renamed the symbol font file to match kbn as it is "custom" enough for me to be good with calling it my own.
+* Fixed remaining issues with the symbol fonts used for the menus in Linux. Also renamed the symbol font file to match kbn as it is "custom" enough for me to be good with calling it my own.
 
--Fixed inconsistencies with kerning of the HUD crosshairs in Linux. I feel this is prudent given the coming advent of the Steam Deck. Some were working out of the box, but very few. Most were very much out of alignment as compared to when the HUD is run in Windows, and impossible to align with xpos and ypos. Pushed these changes to the core version of Hypnotize's crosshairs pack on GitHub for all to use.
+* Fixed inconsistencies with kerning of the HUD crosshairs in Linux. I feel this is prudent given the coming advent of the Steam Deck. Some were working out of the box, but very few. Most were very much out of alignment as compared to when the HUD is run in Windows, and impossible to align with xpos and ypos. Pushed these changes to the core version of Hypnotize's crosshairs pack on GitHub for all to use.
 
--Fixed inconsistencies with Demoman charge meters
+* Fixed inconsistencies with Demoman charge meters
 
--Fixed main menu background being blurry at low settings
+* Fixed main menu background being blurry at low settings
 
--Fixed MvM Upgrades summary not showing for selected item
+* Fixed MvM Upgrades summary not showing for selected item
 
--Fixed the popup for healing and damage not moving with KNEdit mode
+* Fixed the popup for healing and damage not moving with KNEdit mode
 
--Fixed several halloween things
+* Fixed several halloween things
 
--Fixed Hitmarkers not actually being disabled (Hotfix 1)
+* Fixed Hitmarkers not actually being disabled (Hotfix 1)
 
 **SPECIAL THANKS**
 
@@ -124,79 +124,79 @@ A big thanks to everyone else not mentioned here who lent a hand or maybe some c
 
 ### [KBNHud v502A1 - Harvest Home Edition](https://github.com/Jotunn/kbnhud/releases/tag/v502A1) (10/25/21)
 
--Fixed map pd_farmageddon not using custom player destruction HUD, thanks CriticalFlaw.
+* Fixed map pd_farmageddon not using custom player destruction HUD, thanks CriticalFlaw.
 
 ### [KBNHud v502 - Harvest Home Edition](https://github.com/Jotunn/kbnhud/commit/f65782d76363ea968d4cb93e91b5000768b2ff6b) (2/18/21)
 
--Changed TargetID to use a centered placement system a la MagnumHUD at the request of several users
+* Changed TargetID to use a centered placement system a la MagnumHUD at the request of several users
 
--Moved disguise status to sit just next to the player model/icon
+* Moved disguise status to sit just next to the player model/icon
 
--Removed disguise health indicator
+* Removed disguise health indicator
 
--Fixed issues with custom color settings
+* Fixed issues with custom color settings
 
 ### [KBNHud v501 - Arlington Edition](https://github.com/Jotunn/kbnhud/commit/4498fedcd06e22e0a16eaa21749640aa2d40867b) (12/29/20)
 
--Added the "Call Vote" button back to the main menu after I removed it during the final rework of the menu, and subsquently forgot to add it back before releasing v5. Sorry about that!
+* Added the "Call Vote" button back to the main menu after I removed it during the final rework of the menu, and subsquently forgot to add it back before releasing v5. Sorry about that!
 
 ### [KBNHud v5 - Drums of Heaven Edition - 9th Anniverssary](https://github.com/Jotunn/kbnhud/commit/aa1d8c42ca071fd0a991081af16a9c93a12c2df9) (12/11/20)
 
 **ADDITIONS**
 
--Added a "knedit" mode, with health and ammo displays (and their hangers-on) moved to be more widely spaced out on the horizonal axis; this mimics the KN Edit HUD often used by 6s players. - b1_rc7
+* Added a "knedit" mode, with health and ammo displays (and their hangers-on) moved to be more widely spaced out on the horizonal axis; this mimics the KN Edit HUD often used by 6s players. - b1_rc7
 
--Added a fully functional set of replacement files to fix the loadout menus for 4:3 aspect ratios - b1_rc7
+* Added a fully functional set of replacement files to fix the loadout menus for 4:3 aspect ratios - b1_rc7
 
--Added a streaming mode similar to FlawHUD, budhud, flarepunch, and sunsetHUD - b1_rc4
+* Added a streaming mode similar to FlawHUD, budhud, flarepunch, and sunsetHUD - b1_rc4
 
--Added a whole new menu UI, main menu, backpack, loadout, store, and everything in between. - b1_rc1, finished v5_final
+* Added a whole new menu UI, main menu, backpack, loadout, store, and everything in between. - b1_rc1, finished v5_final
 
--Added color customization back to the new crosshair and hitmarker system - v5_final
+* Added color customization back to the new crosshair and hitmarker system - v5_final
 
--Added custom CP icons - b1_rc1
+* Added custom CP icons - b1_rc1
 
--Added custom chat_english.txt file that makes several game messages more concise - b1_rc10
+* Added custom chat_english.txt file that makes several game messages more concise - b1_rc10
 
--Added custom player panels for the match status panel - b1_rc3
+* Added custom player panels for the match status panel - b1_rc3
 
--Added custom targetID health value color customization line - b2_r1
+* Added custom targetID health value color customization line - b2_r1
 
--Added customization that disables the black background on the targetID - b1_rc7
+* Added customization that disables the black background on the targetID - b1_rc7
 
--Added customized SourceScheme file, now the menu windows will match the overall theme - b1_rc6
+* Added customized SourceScheme file, now the menu windows will match the overall theme - b1_rc6
 
--Added dropshadows to team names in all scoreboards - b1_rc11
+* Added dropshadows to team names in all scoreboards - b1_rc11
 
--Added health value shadow color customization - b2_r1
+* Added health value shadow color customization - b2_r1
 
--Added new mini Ubercharge bar customization - b1_rc4
+* Added new mini Ubercharge bar customization - b1_rc4
 
--Added new, super minimal Payload and Payload Race progress bars - b1_rc6
+* Added new, super minimal Payload and Payload Race progress bars - b1_rc6
 
--Added opaque killfeed background customization - b1_rc4
+* Added opaque killfeed background customization - b1_rc4
 
--Added override that moves the killstreak counter to the popular spot of over the killfeed, works with or without the kn edit mode. - b1_rc11
+* Added override that moves the killstreak counter to the popular spot of over the killfeed, works with or without the kn edit mode. - b1_rc11
 
 **CHANGES**
 
--Adjusted Spy disguise status for better visibility of information as well as not overlapping with gravelpit C point icons - b1_rc6
+* Adjusted Spy disguise status for better visibility of information as well as not overlapping with gravelpit C point icons - b1_rc6
 
--Adjusted TargetID elements for easier readability and better use of screen space - b1_rc6
+* Adjusted TargetID elements for easier readability and better use of screen space - b1_rc6
 
--Changed CP icons to a flat color, in line with the new pastel shades - b1_rc9
+* Changed CP icons to a flat color, in line with the new pastel shades - b1_rc9
 
--Changed CTF HUD to be more minimal, with new flag icons and more - b1_rc1
+* Changed CTF HUD to be more minimal, with new flag icons and more - b1_rc1
 
--Changed MvM sapper meter from the broesel meter style to the kn style (finally) - b1_rc9
+* Changed MvM sapper meter from the broesel meter style to the kn style (finally) - b1_rc9
 
--Changed Special Delivery HUD to be in line with the new CTF HUD - b1_rc1
+* Changed Special Delivery HUD to be in line with the new CTF HUD - b1_rc1
 
--Changed most/all team colored panels to use new pastel shades of blue and red - b1_rc9
+* Changed most/all team colored panels to use new pastel shades of blue and red - b1_rc9
 
--Cleaned up MvM elements as a whole - b1_rc6, b2_r2, v5_final
+* Cleaned up MvM elements as a whole - b1_rc6, b2_r2, v5_final
 
--Cleaned up look of player health elements - b1_rc7
+* Cleaned up look of player health elements - b1_rc7
 	
         └──Changed max health customization to read vertically and moved it to sit just right of the main health value
 	
@@ -205,13 +205,13 @@ A big thanks to everyone else not mentioned here who lent a hand or maybe some c
         └──Switched default states of the health meters across the board to not having crosses, just text. 
            Player health cross can be re-enabled with a customization file.
 
--Compressed and simplified the player destruction and robot destruction objective meters to no more than 40px tall to fit new height restrictions due to the timers being on the bottom. - b1_rc9
+* Compressed and simplified the player destruction and robot destruction objective meters to no more than 40px tall to fit new height restrictions due to the timers being on the bottom. - b1_rc9
 
--Increased size of canel labels in the engy build/destroy menus - b3_rc2
+* Increased size of canel labels in the engy build/destroy menus - b3_rc2
 
--Made the code of several files make more sense - all, finished v5_final
+* Made the code of several files make more sense - all, finished v5_final
 
--Moved all timers to the bottom of the screen above the objective meters, shrank them to not interfere with scoped view as sniper - b1_rc3
+* Moved all timers to the bottom of the screen above the objective meters, shrank them to not interfere with scoped view as sniper - b1_rc3
 	
         └──Increased size of timer per request of a user - b1_rc5
 	
