@@ -1,4 +1,6 @@
-## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version. Current release is at the top.
+## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version. 
+
+## Current release is at the top.
 
 ### [KBNHud v510 - Oulhin Edition](https://github.com/Jotunn/kbnhud/releases/tag/v510) (1/30/23)
 
