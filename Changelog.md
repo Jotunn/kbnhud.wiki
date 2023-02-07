@@ -2,7 +2,7 @@
 
 ## Current release is at the top; KBNHud has had 112 releases to date.
 
-### [KBNHud v511 - Empire Ants Edition](https://github.com/Jotunn/kbnhud/releases/tag/v511) (2/6/23)
+### [KBNHud v511 - Empire Ants Edition](https://github.com/Jotunn/kbnhud/releases/tag/v511) (February 6, 2023)
 
 * Added main menu quickstart button for a local server running tf_newbots next to the existing one for tr_walkway as well as a unique icon for the button.
 
@@ -18,7 +18,7 @@
 
 **Special Thanks to:** [Peach](https://github.com/PapaPeach) and [Xhud](https://github.com/PapaPeach/xhud) for the base of the overhauled loading dialog.
 
-### [KBNHud v510 - Oulhin Edition](https://github.com/Jotunn/kbnhud/releases/tag/v510) (1/30/23)
+### [KBNHud v510 - Oulhin Edition](https://github.com/Jotunn/kbnhud/releases/tag/v510) (January 30, 2023)
 
 * Added stub 'huditemeffectmeter_action.res' to fix console errors.
 
@@ -28,7 +28,7 @@
 
 * Removed a great many unused minmode flags, as minmode is only used for switching scoreboards in KBNHud.
 
-### [KBNHud v509 - The River Edition](https://github.com/Jotunn/kbnhud/releases/tag/v509) (1/29/23)
+### [KBNHud v509 - The River Edition](https://github.com/Jotunn/kbnhud/releases/tag/v509) (January 29, 2023)
 
 * Added two lines to chat_english.
 
@@ -44,7 +44,7 @@
 
 **Special Thanks to:** Alena Aenami for the new menu BG. Piece name is 'Stardust' and can be found on her ArtStation page, will be linked in the readme and wiki
 
-### [KBNHud v508 - Riders on the Storm Edition](https://github.com/Jotunn/kbnhud/releases/tag/v508) (1/22/23)
+### [KBNHud v508 - Riders on the Storm Edition](https://github.com/Jotunn/kbnhud/releases/tag/v508) (January 22, 2023)
 
 * Added smaller size (7px) of the Maven Pro Medium font to facilitate the second fix below.
 
@@ -54,7 +54,7 @@
 
 * Removed several unnecessary files.
 
-### [KBNHud v507 - Cross-Eyed Mary Edition - 11th Anniverssary](https://github.com/Jotunn/kbnhud/releases/tag/v507) (12/13/22)
+### [KBNHud v507 - Cross-Eyed Mary Edition - 11th Anniverssary](https://github.com/Jotunn/kbnhud/releases/tag/v507) (December 13, 2022)
 
 * Moved MvM currency counter to hudlayout to fix after the Decmber 6 game patch. 
 
@@ -62,15 +62,15 @@ Apologies about the delay for this fix.
 
 KBNHud is now 11 years old as of two days ago.
 
-### [KBNHud v506 - Hollis Brown Edition](https://github.com/Jotunn/kbnhud/releases/tag/v506) (8/12/22)
+### [KBNHud v506 - Hollis Brown Edition](https://github.com/Jotunn/kbnhud/releases/tag/v506) (August 12, 2022)
 
 * Updated to comply with the August 11, 2022 TF2 update
 
-### [KBNHud v505 - Reef Edition](https://github.com/Jotunn/kbnhud/releases/tag/v505) (7/9/22)
+### [KBNHud v505 - Reef Edition](https://github.com/Jotunn/kbnhud/releases/tag/v505) (July 9, 2022)
 
 -Updated to comply with the June 21 TF2 update
 
-### [KBNHud v504 - Selig Edition](https://github.com/Jotunn/kbnhud/releases/tag/v504) (4/28/22)
+### [KBNHud v504 - Selig Edition](https://github.com/Jotunn/kbnhud/releases/tag/v504) (April 28, 2022)
 
 * Fixed inconsistencies with the Mann Co. Store tabs
 
@@ -78,7 +78,7 @@ KBNHud is now 11 years old as of two days ago.
 
 Thanks to lozangle for helping fix two of the mentioned menu popups 
 
-### [KBNHud v503 - Langsam-Ruhevoll-Empfunden Edition - 10th Anniverssary](https://github.com/Jotunn/kbnhud/releases/tag/v503) (12/11/21)
+### [KBNHud v503 - Langsam-Ruhevoll-Empfunden Edition - 10th Anniverssary](https://github.com/Jotunn/kbnhud/releases/tag/v503) (December 11, 2021)
 
 **ADDITIONS**
 
@@ -150,11 +150,11 @@ Thanks to lozangle for helping fix two of the mentioned menu popups
 
 A big thanks to everyone else not mentioned here who lent a hand or maybe some code over these 10 long years, whether you're still around in this or not. It's been an honor and a pleasure, and I wish all of you the best on your continuing paths; while I walk mine. Let's see if TF2 lives for another 10 years.
 
-### [KBNHud v502A1 - Harvest Home Edition](https://github.com/Jotunn/kbnhud/releases/tag/v502A1) (10/25/21)
+### [KBNHud v502A1 - Harvest Home Edition](https://github.com/Jotunn/kbnhud/releases/tag/v502A1) (October 25, 2021)
 
 * Fixed map pd_farmageddon not using custom player destruction HUD, thanks CriticalFlaw.
 
-### [KBNHud v502 - Harvest Home Edition](https://github.com/Jotunn/kbnhud/commit/f65782d76363ea968d4cb93e91b5000768b2ff6b) (2/18/21)
+### [KBNHud v502 - Harvest Home Edition](https://github.com/Jotunn/kbnhud/commit/f65782d76363ea968d4cb93e91b5000768b2ff6b) (February 18, 2021)
 
 * Changed TargetID to use a centered placement system a la MagnumHUD at the request of several users
 
@@ -164,11 +164,11 @@ A big thanks to everyone else not mentioned here who lent a hand or maybe some c
 
 * Fixed issues with custom color settings
 
-### [KBNHud v501 - Arlington Edition](https://github.com/Jotunn/kbnhud/commit/4498fedcd06e22e0a16eaa21749640aa2d40867b) (12/29/20)
+### [KBNHud v501 - Arlington Edition](https://github.com/Jotunn/kbnhud/commit/4498fedcd06e22e0a16eaa21749640aa2d40867b) (December 29, 2020)
 
 * Added the "Call Vote" button back to the main menu after I removed it during the final rework of the menu, and subsquently forgot to add it back before releasing v5. Sorry about that!
 
-### [KBNHud v5 - Drums of Heaven Edition - 9th Anniverssary](https://github.com/Jotunn/kbnhud/commit/aa1d8c42ca071fd0a991081af16a9c93a12c2df9) (12/11/20)
+### [KBNHud v5 - Drums of Heaven Edition - 9th Anniverssary](https://github.com/Jotunn/kbnhud/commit/aa1d8c42ca071fd0a991081af16a9c93a12c2df9) (December 11, 2020)
 
 **ADDITIONS**
 
@@ -352,11 +352,11 @@ A big thanks to everyone else not mentioned here who lent a hand or maybe some c
 
 * Post-mortem freezeframe not showing data properly on first death after joining game/server, works on second death
 
-### [KBNHud v450 - Further in Time Edition](https://github.com/Jotunn/kbnhud/commit/7edf3747c97e4ddd5ffec2cc0ff7c30bf47ad856) (1/10/20)
+### [KBNHud v450 - Further in Time Edition](https://github.com/Jotunn/kbnhud/commit/7edf3747c97e4ddd5ffec2cc0ff7c30bf47ad856) (October 1, 2020)
 
 * Updated main menu with Scream Fortress XII promotions
 
-### [KBNHud v449 - No Future Edition](https://github.com/Jotunn/kbnhud/commit/4ab09a867f22aed9a36ba18fcc64cf3c0dc75961) (1/9/20)
+### [KBNHud v449 - No Future Edition](https://github.com/Jotunn/kbnhud/commit/4ab09a867f22aed9a36ba18fcc64cf3c0dc75961) (September 1, 2020)
 
 * Added customizations for the Uberchage display that move the percentage and vaccinator count below the crosshair a la MrSlin's HUD, and another that hides the charge meter for both types of medigun
 
@@ -372,7 +372,7 @@ A big thanks to everyone else not mentioned here who lent a hand or maybe some c
 
 Thanks to the HUDS.TF Discord for help and advice!
 
-### [KBNHud v448 - No Future Edition](https://github.com/Jotunn/kbnhud/commit/4ab09a867f22aed9a36ba18fcc64cf3c0dc75961) (27/8/20)
+### [KBNHud v448 - No Future Edition](https://github.com/Jotunn/kbnhud/commit/4ab09a867f22aed9a36ba18fcc64cf3c0dc75961) (August 27, 2020)
 
 * Updated payload and payload race progress bars to a more minimal design
 
@@ -380,11 +380,11 @@ Thanks to the HUDS.TF Discord for help and advice!
 
 Thanks to Whisker and budhud for the workaround to the payload cap icons!
 
-### [KBNHud v447 - Rüzgarın Akışı Edition](https://github.com/Jotunn/kbnhud/commit/bfcbcc74b572ae4da608dbb6139bdbba8fb3e9df) (10/12/19)
+### [KBNHud v447 - Rüzgarın Akışı Edition](https://github.com/Jotunn/kbnhud/commit/bfcbcc74b572ae4da608dbb6139bdbba8fb3e9df) (October 12, 2019)
 
 * Updated for Scream Fortress 2019
 
-### [KBNHud v446 - Levee Edition](https://github.com/Jotunn/kbnhud/commit/a799e84910320107750b22873d40d75b907b02aa) (6/22/19)
+### [KBNHud v446 - Levee Edition](https://github.com/Jotunn/kbnhud/commit/a799e84910320107750b22873d40d75b907b02aa) (June 22, 2019)
 
 * Added color line for base health color, thanks davidera on discord
 
@@ -392,13 +392,13 @@ Thanks to Whisker and budhud for the workaround to the payload cap icons!
 
 * Reset all files in github repository to force all filenames to use lowercase only to ensure linux compatibility
 
-### [KBNHud v445 - Nànnuflày Edition - 7th Anniverssary](https://github.com/Jotunn/kbnhud/commit/34ced56ecdd40828f87a6821a3a13c96db74c805) (12/19/18)
+### [KBNHud v445 - Nànnuflày Edition - 7th Anniverssary](https://github.com/Jotunn/kbnhud/commit/34ced56ecdd40828f87a6821a3a13c96db74c805) (December 19, 2018)
 
 * Updated for Smissmass 2018
 
 * Thanks again for these seven years!
 
-### [KBNHud v444 - Shi Edition](https://github.com/Jotunn/kbnhud/commit/935b7753ba03a62e2ee7f6fd708feea4006471c9) (11/5/18)
+### [KBNHud v444 - Shi Edition](https://github.com/Jotunn/kbnhud/commit/935b7753ba03a62e2ee7f6fd708feea4006471c9) (November 5, 2018)
 
 * Added override to enable the maximum health indicator to the main player health element
 
