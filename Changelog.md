@@ -412,17 +412,17 @@ Thanks to Whisker and budhud for the workaround to the payload cap icons!
 
 * Moved the Halloween spells counter to the right of ammo and shrank the overall element
 
-### [KBNHud v443 - Zehn Edition](https://github.com/Jotunn/kbnhud/commit/cfb2975cf8b43aae3f16efd4e47a63ee190561fd) (10/20/18)
+### [KBNHud v443 - Zehn Edition](https://github.com/Jotunn/kbnhud/commit/cfb2975cf8b43aae3f16efd4e47a63ee190561fd) (October 20, 2018)
 
 * Changed to Halloween 2018 promos
 
-### [KBNHud v442 - LX5 Edition](https://github.com/Jotunn/kbnhud/commit/b3d3c8ae6436ae3024e593bdf3cf4b3ea2a450fa) (9/19/18)
+### [KBNHud v442 - LX5 Edition](https://github.com/Jotunn/kbnhud/commit/b3d3c8ae6436ae3024e593bdf3cf4b3ea2a450fa) (September 19, 2018)
 
 * Fixed store stamp popup
 
 September quarterly check, nothing new, just a fix for something annoying, thanks CriticalFlaw. Next update will more than likely be next month for the Halloween event.
 
-### [KBNHud v441 - 4x6DJ8 Edition](https://github.com/Jotunn/kbnhud/commit/e186fe70fd9fb8c6f7f6757b7bfae0dbde36b029) (8/3/18)
+### [KBNHud v441 - 4x6DJ8 Edition](https://github.com/Jotunn/kbnhud/commit/e186fe70fd9fb8c6f7f6757b7bfae0dbde36b029) (August 3, 2018)
 
 * Changed all but one customization option to use the #base system, so installation of overrides is simpler than it ever has been since the HUD was released.
 
@@ -434,7 +434,7 @@ September quarterly check, nothing new, just a fix for something annoying, thank
 
 * Fixed consistency errors in readme files
 
-### [KBNHud v440 - Kosciuszko Edition](https://github.com/Jotunn/kbnhud/commit/4a3bc045ff32885c72b8be28763e323130af5455) (7/25/18)
+### [KBNHud v440 - Kosciuszko Edition](https://github.com/Jotunn/kbnhud/commit/4a3bc045ff32885c72b8be28763e323130af5455) (July 25, 2018)
 
 * Moved new killstreak counter to sit above health after realizing it clips with ubercharge meter.
 
@@ -456,7 +456,7 @@ September quarterly check, nothing new, just a fix for something annoying, thank
 
 **NOTE:** Starting in September of this year, I will be doing checks to see if the HUD needs updating every three months. If it needs updating, I will do so. The exceptions are any major patches and holiday patches, which will warrant an update ASAP.
 
-### [KBNHud v439 - Levels Edition](https://github.com/Jotunn/kbnhud/commit/bbd29e257b9e38e0eda70107cb234114381b1a86) (4/20/18)
+### [KBNHud v439 - Levels Edition](https://github.com/Jotunn/kbnhud/commit/bbd29e257b9e38e0eda70107cb234114381b1a86) (April 20, 2018)
 
 * Changed killfeed font for better legibility at low resolutions
 
@@ -478,7 +478,7 @@ September quarterly check, nothing new, just a fix for something annoying, thank
 
 NOTE: A lot of quality of life fixes that I should have made ages ago. The HUD is finally coming up to a "standard of quality" that I feel many users have come to expect from a custom HUD, but that KBNHud never really met before either due to my own laziness or just not paying enough attention.
 
-### [KBNHud v438 - 2000 Boxes Edition](https://github.com/Jotunn/kbnhud/commit/a24e4b9dedc52e60fb76a81a4819d64cd3dd68d5) (4/13/18)
+### [KBNHud v438 - 2000 Boxes Edition](https://github.com/Jotunn/kbnhud/commit/a24e4b9dedc52e60fb76a81a4819d64cd3dd68d5) (April 13, 2018)
 
 * Updated visual style of the playlist panel
 
@@ -486,7 +486,7 @@ NOTE: A lot of quality of life fixes that I should have made ages ago. The HUD i
 
 * Fixed several issues relating to MvM HUD elements
 
-### [KBNHud v437 - White Pine Edition](https://github.com/Jotunn/kbnhud/commit/ab35a22a9578349000ee86d8c3acfe087a05a035) (4/2/18)
+### [KBNHud v437 - White Pine Edition](https://github.com/Jotunn/kbnhud/commit/ab35a22a9578349000ee86d8c3acfe087a05a035) (April 2, 2018)
 
 * **MAJOR CHANGE:** HUD installation is simpler now, just copy the unzipped folder directly to tf/custom.
 
@@ -496,7 +496,7 @@ NOTE: A lot of quality of life fixes that I should have made ages ago. The HUD i
 
 NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate volunteer testers to help fix this.
 
-### [KBNHud v436 - Morning Light Edition](https://github.com/Jotunn/kbnhud/commit/888db276bf9a09c2677c36abfc679bad51962c5c) (3/31/18)
+### [KBNHud v436 - Morning Light Edition](https://github.com/Jotunn/kbnhud/commit/888db276bf9a09c2677c36abfc679bad51962c5c) (March 31, 2018)
 
 * Added the fighter pilot crosshairs (Thanks RaysHud!)
 
@@ -511,7 +511,7 @@ it is now the default for all community servers.
 
 NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate volunteer testers to help fix this.
 
-### [KBNHud v435 - VGA Edition](https://github.com/Jotunn/kbnhud/commit/c3ca746b2dd6bc5b4e1e1aa17949ea20b1c67992) (3/29/18)
+### [KBNHud v435 - VGA Edition](https://github.com/Jotunn/kbnhud/commit/c3ca746b2dd6bc5b4e1e1aa17949ea20b1c67992) (March 29, 2018)
 
 * Fixed for Easter Update, will actually run the HUD when the game starts.
 
@@ -519,7 +519,7 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate volunteer testers to help fix this.
 
-### [KBNHud v434 - Girders Edition](https://github.com/Jotunn/kbnhud/commit/879acc2add596755ef3572c6db3bce176d313b20) (3/8/18)
+### [KBNHud v434 - Girders Edition](https://github.com/Jotunn/kbnhud/commit/879acc2add596755ef3572c6db3bce176d313b20) (March 8, 2018)
 
 * Added back the custom main menu background. To disable, delete KBNHud/materials/console from the installed folders.
 
@@ -539,7 +539,7 @@ NOTE: The removal of excess scripts and config files has reduced the size of the
 
 NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate volunteer testers to help fix this.
 
-### [KBNHud v433 - Boxes Edition](https://github.com/Jotunn/kbnhud/commit/da5d8081d37045548e82a4a153d4a49e3c9017f7) (2/18/18)
+### [KBNHud v433 - Boxes Edition](https://github.com/Jotunn/kbnhud/commit/da5d8081d37045548e82a4a153d4a49e3c9017f7) (February 18, 2018)
 
 * Reset menu image and TF2 logo to default following end of the Jungle Inferno campaign, along with other related elements
 
@@ -551,7 +551,7 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 * Disabled HUD crosshair that was enabled for some reason
 
-### [KBNHud v432 - Still not spooky Edition](https://github.com/Jotunn/kbnhud/commit/979f56edb52ecbc32eb3b825699cc695a26affd8) (10/26/17)
+### [KBNHud v432 - Still not spooky Edition](https://github.com/Jotunn/kbnhud/commit/979f56edb52ecbc32eb3b825699cc695a26affd8) (October 26, 2017)
 
 * Added ConTracker elements for Halloween missions
 
@@ -565,7 +565,7 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 * Fixed numerous issues in the backpack and loadout screens
 
-### [KBNHud v431 - Oh god everything is on fire Edition](https://github.com/Jotunn/kbnhud/commit/a6c5a5ed115fc97b30c64585726541e67b12e05b) (10/22/17)
+### [KBNHud v431 - Oh god everything is on fire Edition](https://github.com/Jotunn/kbnhud/commit/a6c5a5ed115fc97b30c64585726541e67b12e05b) (October 22, 2017)
 
 * Added proper, customized meter for the Thermal Thruster
 
@@ -577,7 +577,7 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 * Fixed new item panel being unclickable
 
-### [KBNHud v430 - Wide Edition](https://github.com/Jotunn/kbnhud/commit/09fe3f9d728707f0a097f2ab90cdb3169596bec2) (10/21/17)
+### [KBNHud v430 - Wide Edition](https://github.com/Jotunn/kbnhud/commit/09fe3f9d728707f0a097f2ab90cdb3169596bec2) (October 21, 2017)
 
 * Added new party dashboard. Invite friends from main menu, party chat is included
 
@@ -593,7 +593,7 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 * Fonts in ConTracker still not working, not sure why, will investigate when not mired in class-related stuff
 
-### [KBNHud v426 - Brot, Eier, und Bier Edition](https://github.com/Jotunn/kbnhud/commit/5031517de2da7b0ca079c70e4304f0d72f84aab8) (4/1/17)
+### [KBNHud v426 - Brot, Eier, und Bier Edition](https://github.com/Jotunn/kbnhud/commit/5031517de2da7b0ca079c70e4304f0d72f84aab8) (April 1, 2017)
 
 * Added full support for PASS Time with customized UI elements.
 
@@ -613,7 +613,7 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 * Fixed notifications button not appearing on the simple list main menu
 
-### [KBNHud v425 - Andere Länder, andere Sitten Edition](https://github.com/Jotunn/kbnhud/commit/013557d7edae415956e66e2b7134657aad447846) (3/20/17)
+### [KBNHud v425 - Andere Länder, andere Sitten Edition](https://github.com/Jotunn/kbnhud/commit/013557d7edae415956e66e2b7134657aad447846) (March 20, 2017)
 
 * Updated casual/comp timer panels to not use default TF2 BG, instead it now uses custom one that fits the HUD better.
 
@@ -621,17 +621,17 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 * Considered shrinking objective based elements such as the CP/KOTH indicators, CTF indicators, and Payload indicators and then placing them at the top of the screen, but decided it would use up too much of the upper view and leave the bottom of screen underutilized, creating obstuctions at one part of the screen unnecessarily.
 
-### [KBNHud v424 - Another year Edition](https://github.com/Jotunn/kbnhud/commit/69f4cda9c37118519be66832a4e2afed5f615f3e) (12/24/16)
+### [KBNHud v424 - Another year Edition](https://github.com/Jotunn/kbnhud/commit/69f4cda9c37118519be66832a4e2afed5f615f3e) (December 24, 2016)
 
 * Updated menu for Smissmas 2016
 
 * Late as hell (almost two weeks :/), but thanks for another amazing year of KBNHud, this is now five years in, and still going. Hell, I made this HUD on my dad's old iMac, which has since died, worked on it on my old PC build, and that too has died and been replaced with my current monster. Jeez man. Never thought a HUD would outlive two computers.
 
-### [KBNHud v423A1 - Honeymoon Edition](https://github.com/Jotunn/kbnhud/commit/73571e751a10f65afe1db61efa9babc2324c59a8) (11/29/16)
+### [KBNHud v423A1 - Honeymoon Edition](https://github.com/Jotunn/kbnhud/commit/73571e751a10f65afe1db61efa9babc2324c59a8) (November 29, 2016)
 
 * Actually fixed FPS drops with the damaged player event
 
-### [KBNHud v423 - Honeymoon Edition](https://github.com/Jotunn/kbnhud/commit/2179ff542e261b7167be3bd17f28fd78f97dbd0a) (11/29/16)
+### [KBNHud v423 - Honeymoon Edition](https://github.com/Jotunn/kbnhud/commit/2179ff542e261b7167be3bd17f28fd78f97dbd0a) (November 29, 2016)
 
 * Added newer version of better advanced options menu
 
@@ -641,7 +641,7 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 * Fixed most other glaring issues
 
-### [KBNHud v422 - Mad Phone Bill Edition](https://github.com/Jotunn/kbnhud/commit/6b92b1059eec82f83f86e1103e2b57c99a0707db) (7/20/16)
+### [KBNHud v422 - Mad Phone Bill Edition](https://github.com/Jotunn/kbnhud/commit/6b92b1059eec82f83f86e1103e2b57c99a0707db) (July 20, 2016)
 
 * Removed fat borders from most default backgrounds to bring a large majority of the HUD elements in line with KBNHud styling
 
@@ -655,33 +655,33 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 * Cleaned up disjointed versions of the same thing, ie the inspect panel being different in the killcam, the button activated panel, spectator, and tournament spectator
 
-### [KBNHud v421A4 - Lonely Robots Edition](https://github.com/Jotunn/kbnhud/commit/7fbc38c7bfd5ff93cda31c588aaeaf5cbea8c72a) (7/9/16)
+### [KBNHud v421A4 - Lonely Robots Edition](https://github.com/Jotunn/kbnhud/commit/7fbc38c7bfd5ff93cda31c588aaeaf5cbea8c72a) (July 9, 2016)
 
 * Fixed error in hudlayout.res that was causing the HUD to be non functional
 
 * Fixed remaining casual and comp display errors
 
-### [KBNHud v421A3 - Dying of Heat Edition](https://github.com/Jotunn/kbnhud/commit/93423f28e5cfdf43123728e4b8c285866ad31d0b) (7/8/16)
+### [KBNHud v421A3 - Dying of Heat Edition](https://github.com/Jotunn/kbnhud/commit/93423f28e5cfdf43123728e4b8c285866ad31d0b) (July 8, 2016)
 
 * Fixed minor errors due to internal code batch identifiers changing in the last update, causing competitive elements to not display properly
 
-### [KBNHud v421A2 - Farm Edition](https://github.com/Jotunn/kbnhud/commit/6df9219fbe6badf5e960937510f10758fbdd9709) (7/7/16)
+### [KBNHud v421A2 - Farm Edition](https://github.com/Jotunn/kbnhud/commit/6df9219fbe6badf5e960937510f10758fbdd9709) (July 7, 2016)
 
 * Fixed main menu buttons not functioning
 
 * Removed tile main menu due to needing extended fixing
 
-### [KBNHud v421 - Farm Edition](https://github.com/Jotunn/kbnhud/commit/a3fc0fe065e8ae7aa69a088f71e1fa53a3dfbc5c) (7/7/16)
+### [KBNHud v421 - Farm Edition](https://github.com/Jotunn/kbnhud/commit/a3fc0fe065e8ae7aa69a088f71e1fa53a3dfbc5c) (July 7, 2016)
 
 * Fixed HUD not loading due to new versioning system, along with some main menu issues
 
-### [KBNHud v420A6 - компот Edition](https://github.com/Jotunn/kbnhud/commit/149dc90c5d0a04275808843c1326e40198647c93) (6/9/16)
+### [KBNHud v420A6 - компот Edition](https://github.com/Jotunn/kbnhud/commit/149dc90c5d0a04275808843c1326e40198647c93) (June 9, 2016)
 
 * Fixed missing demo options in advanced options menu.
 
 * Fixed Ammo counters having pink and cyan shades and made them show up white again after three years of this issue persisting.
 
-### [KBNHud v420A5 - Chicken Fried Rice Edition](https://github.com/Jotunn/kbnhud/commit/8ca0380cd2e8e4193c3a7522e8248e57921295f5) (5/12/16)
+### [KBNHud v420A5 - Chicken Fried Rice Edition](https://github.com/Jotunn/kbnhud/commit/8ca0380cd2e8e4193c3a7522e8248e57921295f5) (May 12, 2016)
 
 * Fixed broken winpanel. Unfortunately, the existing winpanel could not be fixed, and so I made a new one, and with it, a matching Arena winpanel.
 
@@ -689,7 +689,7 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 * Fixed arena team counters
 
-### [KBNHud v420A4 - Not what you think it is Edition](https://github.com/Jotunn/kbnhud/commit/1ccbb587b166bf46e70c774c84a6a8b97a88373a) (3/25/16)
+### [KBNHud v420A4 - Not what you think it is Edition](https://github.com/Jotunn/kbnhud/commit/1ccbb587b166bf46e70c774c84a6a8b97a88373a) (March 25, 2016)
 
 * Added new main menu Streamer button, see people currently streaming TF2 on Twitch.tv to all main menus.
 
@@ -699,13 +699,13 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 * Fixed missing animation for in game player icons at the top of the screen.
 
-### [KBNHud v420A3 - Not what you think it is Edition](https://github.com/Jotunn/kbnhud/commit/706491a5b4491d898ca88261e301ace0fb1bc2d9) (3/18/16)
+### [KBNHud v420A3 - Not what you think it is Edition](https://github.com/Jotunn/kbnhud/commit/706491a5b4491d898ca88261e301ace0fb1bc2d9) (March 18, 2016)
 
 * Added new player panels for comp mode at the top of the screen, compatibility for stress test 8+9
 
 * Moved chatbox to top left corner to prevent overlapping with tournament spectator panels
 
-### [KBNHud v420A2 - Not what you think it is Edition](https://github.com/Jotunn/kbnhud/commit/2125267ed30d6de957a5e8c92d315ffa57a86572) (3/12/16)
+### [KBNHud v420A2 - Not what you think it is Edition](https://github.com/Jotunn/kbnhud/commit/2125267ed30d6de957a5e8c92d315ffa57a86572) (March 12, 2016)
 
 * Added [Clovervidia's](https://steamcommunity.com/sharedfiles/filedetails/?id=167785751) captions to the HUD as a default part of the package. To make them work (on any OS), you must add the following to your autoexec.cfg:
 				
@@ -722,11 +722,11 @@ NOTE: Still work to be done in fixing the HUD for comp mode, would appreciate vo
 
 Special thanks to [Clovervidia](https://steamcommunity.com/sharedfiles/filedetails/?id=167785751) for the captions
 
-### [KBNHud v420A1 - Not what you think it is Edition](https://github.com/Jotunn/kbnhud/commit/46cbd8f10fd1ea348888adc29246309dd8cfb327) (3/5/16)
+### [KBNHud v420A1 - Not what you think it is Edition](https://github.com/Jotunn/kbnhud/commit/46cbd8f10fd1ea348888adc29246309dd8cfb327) (March 5, 2016)
 
 * Fixed error with advanced options menu where FPS cap could be set resetting itself to 30 from 300. (Removed option entirely)
 
-### [KBNHud v420 - Not what you think it is Edition](https://github.com/Jotunn/kbnhud/commit/b8acd8183aa2156404881dcfa5531c261eee2884) (3/4/16)
+### [KBNHud v420 - Not what you think it is Edition](https://github.com/Jotunn/kbnhud/commit/b8acd8183aa2156404881dcfa5531c261eee2884) (March 4, 2016)
 
 * Added new, tile main menu, based off the guts of the RevHUD menu, with multiple modifications to improve aesthetics and layout, added as an override.
 
@@ -750,23 +750,23 @@ Special thanks to [Clovervidia](https://steamcommunity.com/sharedfiles/filedetai
 
 *Special thanks to [Dave|7corners](http://steamcommunity.com/profiles/76561198115498092/) for helping me fix the dueling stats panel, and to Decimation for the basis of the advanced options menu, and to [ZHnecc](http://steamcommunity.com/id/ZHnecc) for helping design the new tile menu.
 
-### [KBNHud v419A2 - Inconceivable Edition](https://github.com/Jotunn/kbnhud/commit/8fa428729e7bff1bbc0490f441096d6ca1becea3) (2/2/16)
+### [KBNHud v419A2 - Inconceivable Edition](https://github.com/Jotunn/kbnhud/commit/8fa428729e7bff1bbc0490f441096d6ca1becea3) (February 2, 2016)
 
 * Fixed new team icons (eeugh) not showing up on scoreboard. Team names will also properly show up when in tournament mode and names are set by the team. 
 
 * Changed default scoreboard to one that has no team icons, enabled by a patch made to the game, and created overrides for either the sixes or highlander boards to not have team icons (default) or to have them. **Note that having the icons significantly reduces the space for competitive team names on all the boards, especially the small boards.** (Hotfix 1)
 
-### [KBNHud v419 - Unemployed Edition](https://github.com/Jotunn/kbnhud/commit/d17a6cf9804116bc07f6461ec737fc0fbd6d87cd) (2/1/16)
+### [KBNHud v419 - Unemployed Edition](https://github.com/Jotunn/kbnhud/commit/d17a6cf9804116bc07f6461ec737fc0fbd6d87cd) (February 1, 2016)
 
 * Fixed scoreboard cutting off player names. Done by reducing space between other elements. Names will still be cut off on the sixes and highlander scoreboards due to the reduced overall width, but it is far less obnoxious than before. If the Ping value is cut off in the minmode scoreboards, disable and re-enable minmode. Did the trick for me.
 
 * Fixed overlapping of item meters, and in the process, standardized the design of all the item effect meters to the same style, wide and thin instead of a mix of that and thick, short ones. To tell the difference, simply remember that the order in which the meters are stacked corresponds to which weapon slot they read from. If a scout has the Soda Popper/Baby Face's Blaster, Mad Milk/Cleaver, and the Sandman/Wrap Assassin equipped, the Soda Popper/Blaster meter will be on top, Milk/Cleaver in the middle, and Sandman/Assassin at the bottom. Same for Soldier's Grordbort weapons, Focus meter over Jarate, Loose Cannon over Shield charge/Sticky carge, etc.
 
-### [KBNHud v418A2 - Where is my damn snow?! Edition](https://github.com/Jotunn/kbnhud/commit/7db7950abbf4b07b8c26f4a4733cc6aa0c8ea9f9) (12/20/15)
+### [KBNHud v418A2 - Where is my damn snow?! Edition](https://github.com/Jotunn/kbnhud/commit/7db7950abbf4b07b8c26f4a4733cc6aa0c8ea9f9) (December 20, 2015)
 
 * Fixed animations file issue that prevented access to new missions
 
-### [KBNHud v418 - Forgot how to Human Edition](https://github.com/Jotunn/kbnhud/commit/7f024e4a0345bd12389ac1d526d5bca3c34cc1e4) (12/20/15)
+### [KBNHud v418 - Forgot how to Human Edition](https://github.com/Jotunn/kbnhud/commit/7f024e4a0345bd12389ac1d526d5bca3c34cc1e4) (December 20, 2015)
 
 * Added Tough Break stuff
 
@@ -774,7 +774,7 @@ Special thanks to [Clovervidia](https://steamcommunity.com/sharedfiles/filedetai
 
 Sorry I took two days to realize that a major update happened.
 
-### [KBNHud v417A2 - Nuka-Cola Quantum Edition](https://github.com/Jotunn/kbnhud/commit/1a93e16d50324a9621e6fbbe70ef17673c359473) (11/20/15)
+### [KBNHud v417A2 - Nuka-Cola Quantum Edition](https://github.com/Jotunn/kbnhud/commit/1a93e16d50324a9621e6fbbe70ef17673c359473) (November 20, 2015)
 
 * Added preliminary support for new Steam Controller HUD elements, however, testing and refining these requires me to have a steam controller, and that requires money that I don't have
 
@@ -782,7 +782,7 @@ Sorry I took two days to realize that a major update happened.
 
 Took a while to realize that I had to disable Halloween 2015 stuff because of Fallout 4; hence the name of the update.
 
-### [KBNHud v417 - Some Quality Drugs Edition](https://github.com/Jotunn/kbnhud/commit/68c130b3b5befb1dae5719a8647b363996f767a2) (10/29/15)
+### [KBNHud v417 - Some Quality Drugs Edition](https://github.com/Jotunn/kbnhud/commit/68c130b3b5befb1dae5719a8647b363996f767a2) (October 29, 2015)
 
 * Added Mannpower PowerUp icons
 
@@ -790,7 +790,7 @@ Took a while to realize that I had to disable Halloween 2015 stuff because of Fa
 
 * Fixed font issues in all overrides
 
-### [KBNHud v416 - Learnding Edition](https://github.com/Jotunn/kbnhud/commit/891f2a839c3dddb468a396ffebc5799bb5efc147) (10/13/15)
+### [KBNHud v416 - Learnding Edition](https://github.com/Jotunn/kbnhud/commit/891f2a839c3dddb468a396ffebc5799bb5efc147) (October 13, 2015)
 
 * Renamed all instances of the main font from kbn to actual font name, MavenPro (i.e kbnBlack12 is now MavenProBlack12)
 
@@ -810,7 +810,7 @@ Took a while to realize that I had to disable Halloween 2015 stuff because of Fa
 
 * Fixed most, if not all issues caused by invasion update
 
-### [KBNHud v415 - I live in a Bag Edition](https://github.com/Jotunn/kbnhud/commit/925e3b946efba49873e4ef7fd96ed1b251648b04) (9/10/15)
+### [KBNHud v415 - I live in a Bag Edition](https://github.com/Jotunn/kbnhud/commit/925e3b946efba49873e4ef7fd96ed1b251648b04) (September 10, 2015)
 
 * Changed to a custom-ish Pass Time HUD
 
@@ -820,7 +820,7 @@ Took a while to realize that I had to disable Halloween 2015 stuff because of Fa
 
 * Fixed Gun Mettle rarity colors
 
-### [KBNHud v414A2 - All these colors Edition](https://github.com/Jotunn/kbnhud/commit/fd0893d945d2db73108f0a6dc2e7179ca2d5390f) (7/5/15)
+### [KBNHud v414A2 - All these colors Edition](https://github.com/Jotunn/kbnhud/commit/fd0893d945d2db73108f0a6dc2e7179ca2d5390f) (July 5, 2015)
 
 * Changed HUD update numbering scheme. A2, A3, and onward indicate a mini patch to the latest update. It is also faster to type, and easier for the Gamebanana mirror. LAZINESS INBOUND!
 
@@ -830,7 +830,7 @@ Took a while to realize that I had to disable Halloween 2015 stuff because of Fa
 
 Special thanks to my mixtape
 
-### [KBNHud 4.1.4 - Mun Gettle Edition](https://github.com/Jotunn/kbnhud/commit/37c4e5675ac9b9b69b568a584c27f7d7563be629) (7/2/15)
+### [KBNHud 4.1.4 - Mun Gettle Edition](https://github.com/Jotunn/kbnhud/commit/37c4e5675ac9b9b69b568a584c27f7d7563be629) (July 2, 2015)
 
 * Added scoreboard override that changes the 6v6 (sixes) minmode scoreboard to a highlander 9v9 
 
@@ -846,13 +846,13 @@ Special thanks to my mixtape
 
 Special thanks to Delfy for the new hitmarker code and stuff, and 1112e for the edition name
 
-### [KBNHud 4.1.3 - Target Sorta Locked Edition](https://github.com/Jotunn/kbnhud/commit/c024c68140807fc3380a9353952fdf4d92d4b7b8) (10/30/14)
+### [KBNHud 4.1.3 - Target Sorta Locked Edition](https://github.com/Jotunn/kbnhud/commit/c024c68140807fc3380a9353952fdf4d92d4b7b8) (October 30, 2014)
 
 * Fixed all the crap Valve broke
 
 * The TargetID is sorta transparent because it's opacity is now linked to a client-side (your computer) ConVar. I don't know the exact command to change the opacity as I write this, but I will find it. The Health showing above their heads will jitter and flash a crapton because of how Valve rigged it to attach to the playermodels, and when they go up stairs, it will be near impossible to read. I disagree with this change personally.
 
-### [KBNHud 4.1.2 - Proteus Edition](https://github.com/Jotunn/kbnhud/commit/cc29d91330c2682f2a99bd633e4a8272a9c42a99) (9/26/14)
+### [KBNHud 4.1.2 - Proteus Edition](https://github.com/Jotunn/kbnhud/commit/cc29d91330c2682f2a99bd633e4a8272a9c42a99) (September 26, 2014)
 
 * Widened server name box on big scoreboard (finally) and cleaned up some other bits on the scoreboard.
 
@@ -864,7 +864,7 @@ Special thanks to Delfy for the new hitmarker code and stuff, and 1112e for the 
 
 * Still haven't figured out why the ammo counters still have the reddish/blue-ish tint to them. Sorry for those whom are annoyed with this problem.
 
-### [KBNHud 4.1.1 - Prowling Panama Edition](https://github.com/Jotunn/kbnhud/commit/743645d4ac780a26acf5436a17ae9b30d9b921b6) (7/1/14)
+### [KBNHud 4.1.1 - Prowling Panama Edition](https://github.com/Jotunn/kbnhud/commit/743645d4ac780a26acf5436a17ae9b30d9b921b6) (July 1, 2014)
 
 * Added main menu server shortcut buttons
 
@@ -874,11 +874,11 @@ Special thanks to Delfy for the new hitmarker code and stuff, and 1112e for the 
 
 Special thanks to Sinders for server shortcut button code
 
-### [KBNHud 4.1.0 - Wild Whiskey Edition](https://github.com/Jotunn/kbnhud/commit/85411b6dbf6f6c76739f4979daf9ba52b8ac7526) (6/19/14)
+### [KBNHud 4.1.0 - Wild Whiskey Edition](https://github.com/Jotunn/kbnhud/commit/85411b6dbf6f6c76739f4979daf9ba52b8ac7526) (June 19, 2014)
 
 * Changelog deleted by accident
 
-### [KBNHud 4.0.2 - Finals Edition](https://github.com/Jotunn/kbnhud/commit/050913e4251e0c1db66255eeba0a27535df058b2) (6/11/14)
+### [KBNHud 4.0.2 - Finals Edition](https://github.com/Jotunn/kbnhud/commit/050913e4251e0c1db66255eeba0a27535df058b2) (June 11, 2014)
 
 * Added more minimal taunt selection dialog
 
@@ -886,7 +886,7 @@ Special thanks to Sinders for server shortcut button code
 
 Special thanks to Sinders for lending me a pip boy to fix the menus
 
-### [KBNHud 4.0.1 - Blood Soup Edition](https://github.com/Jotunn/kbnhud/commit/5548f5bb0ab84a0ee7bca537b355f5bf5cf3e188) (2/7/14)
+### [KBNHud 4.0.1 - Blood Soup Edition](https://github.com/Jotunn/kbnhud/commit/5548f5bb0ab84a0ee7bca537b355f5bf5cf3e188) (February 7, 2014)
 
 * Fixed changes to loadout panel
 
@@ -896,7 +896,7 @@ Special thanks to Sinders for lending me a pip boy to fix the menus
 
 * Updated crosshair setup and customization system
 
-### [KBNHud 4.0.0 - Birthday V2 Edition - 2nd Anniverssary](https://github.com/Jotunn/kbnhud/commit/f594169581db90b6d03d76a604513d6acd4314a1) (12/11/13)
+### [KBNHud 4.0.0 - Birthday V2 Edition - 2nd Anniverssary](https://github.com/Jotunn/kbnhud/commit/f594169581db90b6d03d76a604513d6acd4314a1) (December 11, 2013)
 
 **HAPPY 2nd BIRTHDAY KBNHud!**
 
@@ -930,7 +930,7 @@ Special thanks to Sinders for lending me a pip boy to fix the menus
 
 * Fixed multiple broken overrides
 
-### [KBNHud 3.7.3 - Two Cities Edition](https://github.com/Jotunn/kbnhud/commit/84eb9cc793ca1550921e6ab86020bd468989286e) (11/22/13)
+### [KBNHud 3.7.3 - Two Cities Edition](https://github.com/Jotunn/kbnhud/commit/84eb9cc793ca1550921e6ab86020bd468989286e) (November 22, 2013)
 
 * Added new Killstreak panels
 
@@ -940,25 +940,27 @@ Special thanks to Sinders for lending me a pip boy to fix the menus
 
 Note: Some things may not be aligned, as this update is mainly to make the HUD function properly again
 
-### [KBNHud 3.7.2 - 3spooky5me Edition](https://github.com/Jotunn/kbnhud/commit/d49252fc48d9ae409ff61e7e8574fa8c2e15288e) (10/29/13)
+### [KBNHud 3.7.2 - 3spooky5me Edition](https://github.com/Jotunn/kbnhud/commit/d49252fc48d9ae409ff61e7e8574fa8c2e15288e) (October 29, 2013)
 
 * Added new Main Menu button that toggles VR mode for those using an Oculus Rift
 
 * Fixed Scream Fortress 2013 stuff
 
-### [KBNHud 3.7.1 - Educational Edition](https://github.com/Jotunn/kbnhud/commit/184153741a84cd049fb25324ddee178d52fc2724) (8/28/13)
+### [KBNHud 3.7.1 - Educational Edition](https://github.com/Jotunn/kbnhud/commit/184153741a84cd049fb25324ddee178d52fc2724) (August 28, 2013)
 
 * Removed class image overrides. (Will make an on/off option later)
 
-### [KBNHud 3.7.0 - Boredom Edition](https://github.com/Jotunn/kbnhud/commit/72ffd3be1c6c7a1cbbb31021cb2935bf1d176c60) (7/24/13)
+### [KBNHud 3.7.0 - Boredom Edition](https://github.com/Jotunn/kbnhud/commit/72ffd3be1c6c7a1cbbb31021cb2935bf1d176c60) (July 24. 2013)
 
 * Fixed all the stuff Valve dun borked
 
-### [KBNHud 3.6.9.2 - Scorching Edition](https://github.com/Jotunn/kbnhud/commit/63eff1d12108e4c1133139a438db47aa9a6d609f) (6/6/13)
+### [KBNHud 3.6.9.2 - Scorching Edition](https://github.com/Jotunn/kbnhud/commit/63eff1d12108e4c1133139a438db47aa9a6d609f) (June 6, 2013)
 
 * Added new unusual editing elements to loadout panel
 
-### KBNHud 3.6.9 - Pipe Edition (4/30/13)
+**First release here on Github**
+
+### KBNHud 3.6.9 - Pipe Edition (April 30, 2013)
 
 * Updated install instructions for linux and to comply with Steampipe
 
@@ -968,7 +970,7 @@ Note: Some things may not be aligned, as this update is mainly to make the HUD f
 
 Thanks to 6000 ANGRY BEES (The Kins) for some info regarding Steampipe and .vpk related stuff
 
-### KBNHud 3.6.8 - Pinpoint Edition (1/12/13)
+### KBNHud 3.6.8 - Pinpoint Edition (January 12, 2013)
 
 * HUD CROSSHAIRS ARE HERE!
 
@@ -980,7 +982,7 @@ Thanks to 6000 ANGRY BEES (The Kins) for some info regarding Steampipe and .vpk 
 
 Thanks to -Gov- Fog for the HUD crosshairs, and Pasapeb for the name
 
-### KBNHud 3.6.7 - 2013 Edition (1/1/13)
+### KBNHud 3.6.7 - 2013 Edition (January 1, 2013)
 
 * Added yellow low health and green overheal animations
 
@@ -990,13 +992,13 @@ Thanks to -Gov- Fog for the HUD crosshairs, and Pasapeb for the name
 
 * Removed override version of the white circle
 
-### KBNHud 3.6.6 - Update at the end of the world Edition (12/21/12)
+### KBNHud 3.6.6 - Update at the end of the world Edition (December 21, 2012)
 
 * Added new tournament spectator panels (Thanks Rays!)
 
 * Fixed stuff for vaccinator as best I could while being limited by Valve's fetish for hardcoding stuff
 
-### KBNHud 3.6.5 - Cake Edition - 1st Anniverssary (12/11/12)
+### KBNHud 3.6.5 - Cake Edition - 1st Anniverssary (December 11, 2012)
 
 **HAPPY BIRTHDAY KBNHud!**
 
@@ -1026,7 +1028,7 @@ Chippy for letting Quartz and I use old KNHUD as a base for this HUD
 
 So many other people who have given feedback, support, help, and suggestions. 
 
-### KBNHud 3.5.5 - Ten Foot Edition (12/5/12)
+### KBNHud 3.5.5 - Ten Foot Edition (December 5, 2012)
 
 * Added main menu navigation setup for controllers
 
@@ -1034,13 +1036,13 @@ So many other people who have given feedback, support, help, and suggestions.
 
 * Fixed other stuff that Valve broke when updating for Big Picture mode
 
-### KBNHud 3.5.4 - Sleepy Edition (11/30/12)
+### KBNHud 3.5.4 - Sleepy Edition (November 30, 2012)
 
 * Added HUD name and current version to both main menus
 
 * Added the new meters from last update
 
-### KBNHud 3.5.3 - Lunchtime Edition (11/16/12)
+### KBNHud 3.5.3 - Lunchtime Edition (November 26, 2012)
 
 * Added no health cross numbers override back
 
@@ -1048,7 +1050,7 @@ So many other people who have given feedback, support, help, and suggestions.
 
 * Fixed placement of Diamondback crits counter
 
-### KBNHud 3.5.2 - Mind on vacation Edition (11/8/12)
+### KBNHud 3.5.2 - Mind on vacation Edition (November 8, 2012)
 
 * Fixed crashing on joining MvM queue
 
@@ -1056,11 +1058,11 @@ So many other people who have given feedback, support, help, and suggestions.
 
 * Fixed the top panel showing the classes cutting off in Calignous Caper
 
-### KBNHud 3.5.1.2 - Fak u Valve Edition (11/4/12)
+### KBNHud 3.5.1.2 - Fak u Valve Edition (November 4, 2012)
 
 * Fixed main menu stuff
 
-### KBNHud 3.5.1 - 3spooky Edition (10/31/12)
+### KBNHud 3.5.1 - 3spooky Edition (October 31, 2012)
 
 * Added smaller halloween boss health meter
 
@@ -1080,7 +1082,7 @@ So many other people who have given feedback, support, help, and suggestions.
 
 Special thanks to Ap Mana for tournament panel advice
 
-### KBNHud 3.5.0 - 2spooky Edition (10/27/12)
+### KBNHud 3.5.0 - 2spooky Edition (October 27, 2012)
 
 * Added Wheel of Fate icons
 
@@ -1094,7 +1096,7 @@ Special thanks to Ap Mana for tournament panel advice
 
 * I still have no idea why it crashes when joining an MvM queue
 
-### KBNHud 3.4.6.2 - VALVE! WHY U BREAK MORE STUFF Edition (10/14/12)
+### KBNHud 3.4.6.2 - VALVE! WHY U BREAK MORE STUFF Edition (October 14, 2012)
 
 * Added a new, fixed simple text menu
 
@@ -1106,7 +1108,7 @@ Special thanks to Ap Mana for tournament panel advice
 
 * Special thanks to Quartz for new text menu
 
-### KBNHud 3.4.6 - To please one's fanbase... Edition (10/7/12)
+### KBNHud 3.4.6 - To please one's fanbase... Edition (October 7, 2012)
 
 * Added better class images that only show up when using a disguise as a spy to compromise between those who want it for spy and those who don't want default class images at all
 
@@ -1122,13 +1124,13 @@ Special thanks to Ap Mana for tournament panel advice
 
 * Removed simple KNHUD text menu due to updating issues and general glitches
 
-### KBNHud 3.4.5.2 - A scoop of fix and a scoop of request Edition (9/21/12)
+### KBNHud 3.4.5.2 - A scoop of fix and a scoop of request Edition (September 21, 2012)
 
 * Added class images in default location at bottom left of screen to aid spies
 
 * Added new counter for MvM money that is still on the ground
 
-### KBNHud 3.4.5 - 1 cup of fix, 1 pinch of request Edition (8/25/12)
+### KBNHud 3.4.5 - 1 cup of fix, 1 pinch of request Edition (August 25, 2012)
 
 * Added new round timers
 
@@ -1140,7 +1142,7 @@ Special thanks to Ap Mana for tournament panel advice
 
 * Special thanks to "chaosk | jollyranchers" (steam name) for providing the concept and basis of the new timers and inspect panel.
 
-### KBNHud 3.4.4 - More bug squashing Edition (8/23/12)
+### KBNHud 3.4.4 - More bug squashing Edition (August 23, 2012)
 
 * Changed MvM scoreboard from stock to fit style and added difficulty text
 
@@ -1148,7 +1150,7 @@ Special thanks to Ap Mana for tournament panel advice
 
 * Fixed more tiny bugs
 
-### KBNHud 3.4.3.2 - Micro update number 2 Edition  (8/20/12)
+### KBNHud 3.4.3.2 - Micro update number 2 Edition  (August 20, 2012)
 
 * Moved credits counter to left of health to prevent clipping with end of wave winpanel
 
@@ -1156,7 +1158,7 @@ Special thanks to Ap Mana for tournament panel advice
 
 * Fixed respawn timer on tournament panels
 
-### KBNHud 3.4.3 - Mental Insanity Edition (8/20/12)
+### KBNHud 3.4.3 - Mental Insanity Edition (August 20, 2012)
 
 * Added better canteen meter
 
@@ -1166,7 +1168,7 @@ Special thanks to Ap Mana for tournament panel advice
 
 * Fixed health showing above sentry busters and giants
 
-### KBNHud 3.4.1 - Edge of Insanity Edition (8/18/12)
+### KBNHud 3.4.1 - Edge of Insanity Edition (August 18, 2012)
 
 * Added more hidden MvM shit
 
@@ -1176,7 +1178,7 @@ Special thanks to Ap Mana for tournament panel advice
 
 * Removed secondary TargetID system due to complications
 
-### KBNHud 3.4.0 - BEEP BOOP Edition (8/16/12)
+### KBNHud 3.4.0 - BEEP BOOP Edition (August 26, 2012)
 
 * Added all the MvM stuff
 
@@ -1184,11 +1186,11 @@ Special thanks to Ap Mana for tournament panel advice
 
 * Thanks to Sinders for help making this update
 
-### KBNHud 3.2.4 - Triad-Ition (8/2/12)
+### KBNHud 3.2.4 - Triad-Ition (August 2, 2012)
 
 * Added Cleaver meter
 
-### KBNHud 3.1.4 - First non broken download Edition (7/29/12)
+### KBNHud 3.1.4 - First non broken download Edition (July 29, 2012)
 
 * Added new TargetID panels
 
@@ -1198,11 +1200,11 @@ Special thanks to Ap Mana for tournament panel advice
 
 Thanks to Sinders for new TargetID panels
 
-### KBNHud 3.1.3 - Pyromania Edition (7/13/12)
+### KBNHud 3.1.3 - Pyromania Edition (July 13, 2012)
 
 * Fixed Freezecam panels
 
-### KBNHud 3.1.2 - Pyromania Edition (7/10/12)
+### KBNHud 3.1.2 - Pyromania Edition (July 10, 2012)
 
 * Added in old KNHUD text menu as override, modded to include scoreboard switch buttons
 
@@ -1214,17 +1216,17 @@ Thanks to Sinders for new TargetID panels
 
 Special thanks to Sinders and e.v.e HUD for the Special Delivery CTF panel fix code.
 
-### KBNHud 3.1.1 - Pyromania Edition (7/10/12)
+### KBNHud 3.1.1 - Pyromania Edition (July 10, 2012)
 
 * Fixed even more stuff from Pyromania update.
 
-### KBNHud 3.1.0 - Pyromania Edition (7/1/12)
+### KBNHud 3.1.0 - Pyromania Edition (July 1, 2012)
 
 * Added Focus meter for new Sniper Rifle
 
 * Fixed Marked for Death images and milk images
 
-### KBNHud 3.0.0 - It Should Be Christmas! Edition - First major HUD update - First named update (5/29/12)
+### KBNHud 3.0.0 - It Should Be Christmas! Edition - First major HUD update - First named update (May 29, 2012)
 
 * Added CUSTOMIZATIONS! (Now you can choose some optional customizations to the HUD to modify it to your liking)
 
@@ -1282,46 +1284,46 @@ We would like to thank Summoner for being the first one to show up in the group 
 
 And of course we can't forget our creators: Special thanks to Chippy(the creator of KNHud) and Sinders(the creator of e.v.e HUD) which was responsible for most of the v3 updates. More thanks to Sinders for providing us with help when we needed it.
 
-### KBNHud 2.8.2 (5/3/12)
+### KBNHud 2.8.2 (May 3, 2012)
 
 * Fixed main menu in accordance with May 3rd update.
 
-### KBNHud 2.8.1 (4/25/12)
+### KBNHud 2.8.1 (April 25, 2012)
 
 * Reverted strange backpack colors and genuine backpack colors to their originals.
 
-### KBNHud 2.8 (4/21/12)
+### KBNHud 2.8 (April 21, 2012)
 
 * Moved newer meters closer to crosshair. Added a health received notification, team colored bar next to health cross, improved legibility of Target ID health numbers, and reverted to KNHUD 6v6 and 12v12 scoreboards.
 
-### KBNHud 2.6 (4/16/12)
+### KBNHud 2.6 (April 26, 2012)
 
 * Fixed Spy-cicle meter to not cover the text stating the weapon your disguise is wearing, and added a complex, detailed new menu for those who want it.
 
-### KBNHud 2.4 (4/13/12)
+### KBNHud 2.4 (April 13, 2012)
 
 * Made an emergency complete rebuild of HUD and HUD elements as I was encountering severe errors; and added the PVHUD end-of-round leaderboard panel as well as getting the health cross to work in player and spectator view. This includes when you look at someone and the disguise status panel when playing spy.
 
-### KBNHud 2.3 (3/26/12)
+### KBNHud 2.3 (March 26, 2012)
 
 * I like the PVHud alt main menu and scoreboards. I hope you do too. Minmode toggles to 6v6 (12 player) competitive scoreboard. Turning minmode off goes back to 16v16 (32 player). I did this because some of us play on servers with more than 24 slots.
 
-### KBNHud 2.1 (3/1/12)
+### KBNHud 2.1 (March 1, 2012)
 
 * Added a Building monitor set more characteristic of KNHud, with all but the counters and meters transparent, and kill counters.
 
-### KBNHud 2.0 (2/22/12)
+### KBNHud 2.0 (February 22, 2012)
 
 * Added engineer building notifications that include sentry kill counters. These are from e.v.e Hud. Credit to Sinders, the creator of e.v.e HUD
 
-### KBNHud 1.2 (2/18/12)
+### KBNHud 1.2 (February 18, 2012)
 
 * Removed files from scripts folder that applied to some of my own skins/mods
 
-### KBNHud 1.1 (2/13/12)
+### KBNHud 1.1 (February 13, 2012)
 
 * No Changelog
 
-### KBNHud (Made on 12/11/11, released on (2/12/12)
+### KBNHud (Made on December 11, 2011, released on February 12, 2012)
 
 * No Changelog
