@@ -1,6 +1,22 @@
 ## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version. 
 
-## Current release is at the top; KBNHud has had 111 releases to date.
+## Current release is at the top; KBNHud has had 112 releases to date.
+
+### [KBNHud v511 - Empire Ants Edition](https://github.com/Jotunn/kbnhud/releases/tag/v511) (2/6/23)
+
+* Added main menu quickstart button for a local server running tf_newbots next to the existing one for tr_walkway as well as a unique icon for the button.
+
+* Added the new form of the huds.tf link button, the Mastercomfig HUD DB link button. The teal one.
+
+* Changed tr_walkway main menu icon.
+
+* Overhauled loading screen dialog.
+
+* Removed unused closed caption variants.
+
+* Removed unused font files.
+
+**Special Thanks to:** [Peach](https://github.com/PapaPeach) and [Xhud](https://github.com/PapaPeach/xhud) for the base of the overhauled loading dialog.
 
 ### [KBNHud v510 - Oulhin Edition](https://github.com/Jotunn/kbnhud/releases/tag/v510) (1/30/23)
 
