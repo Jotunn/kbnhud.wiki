@@ -1178,7 +1178,7 @@ Special thanks to Ap Mana for tournament panel advice
 
 * Removed secondary TargetID system due to complications
 
-### KBNHud 3.4.0 - BEEP BOOP Edition (August 26, 2012)
+### KBNHud 3.4.0 - BEEP BOOP Edition (August 16, 2012)
 
 * Added all the MvM stuff
 
