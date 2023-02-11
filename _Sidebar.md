@@ -29,7 +29,7 @@
 
 [MISC](https://github.com/Jotunn/kbnhud/wiki/Misc)
 ------
-* [Changelogs](https://github.com/Jotunn/KBNHud/wiki/Changelog)
+* [Changelog](https://github.com/Jotunn/KBNHud/wiki/Changelog)
 * [Tools I use](https://github.com/Jotunn/kbnhud/wiki/Tools-I-use-to-edit-this-HUD)
 
 [LINKS](https://github.com/Jotunn/kbnhud/wiki/Links)
