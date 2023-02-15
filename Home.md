@@ -57,4 +57,4 @@ If you need further assistance, you can get it via the following methods:
 
 [My Discord Server](https://discord.gg/NhnSysw "Discord server link")
 
-[HUDS.TF Discord server](http://discord.huds.tf/ "HUDS.TF Discord link")
+[HUDS.TF Discord server](https://discord.gg/Y5vUPyyGVP "HUDS.TF Discord link")
