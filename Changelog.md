@@ -1,6 +1,10 @@
 ## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version. All known release dates are also listed.
 
-## Current release is at the top; KBNHud has had 112 releases to date.
+## Current release is at the top; KBNHud has had 113 releases to date.
+
+### [KBNHud v512 - Common Disaster Edition](https://github.com/Jotunn/kbnhud/releases/tag/v512)
+
+* Removed the bulk of the loading screen customization due to a recurring error of displaying that users had encountered VAC errors.
 
 ### [KBNHud v511 - Empire Ants Edition](https://github.com/Jotunn/kbnhud/releases/tag/v511) (February 6, 2023)
 
