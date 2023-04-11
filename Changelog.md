@@ -2,7 +2,7 @@
 
 ## Current release is at the top; KBNHud has had 113 releases to date.
 
-### [KBNHud v512 - Common Disaster Edition](https://github.com/Jotunn/kbnhud/releases/tag/v512)
+### [KBNHud v512 - Common Disaster Edition](https://github.com/Jotunn/kbnhud/releases/tag/v512) (April 10, 2023)
 
 * Removed the bulk of the loading screen customization due to a recurring error of displaying that users had encountered VAC errors.
 
