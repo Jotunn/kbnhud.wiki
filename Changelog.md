@@ -1326,8 +1326,8 @@ And of course we can't forget our creators: Special thanks to Chippy(the creator
 
 ### KBNHud 1.1 (February 13, 2012)
 
-* No Changelog
+* No Changelog exists
 
-### KBNHud (Made on December 11, 2011, released on February 12, 2012)
+### KBNHud 1.0 (Made on December 11, 2011, released on February 12, 2012)
 
-* No Changelog
+* No Changelog exists
