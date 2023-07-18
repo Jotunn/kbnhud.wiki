@@ -1,6 +1,12 @@
 ## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version. All known release dates are also listed.
 
-## Current release is at the top; KBNHud has had 113 releases to date.
+## Current release is at the top; KBNHud has had 114 releases to date.
+
+### [KBNHud v513 - Shaktar Donetsk Edition](https://github.com/Jotunn/kbnhud/releases/tag/v513) (July 18, 2023)
+
+* Moved KOTH timers to an acceptable location to work in regular KOTH but also in the new cp_sulfur map with its three capture points and KOTH style D point
+
+**NOTE:** No custom cp_sulfur D objective icon yet, as I have yet to locate the material sprite for it. Will update when I do.
 
 ### [KBNHud v512 - Common Disaster Edition](https://github.com/Jotunn/kbnhud/releases/tag/v512) (April 10, 2023)
 
