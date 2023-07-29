@@ -4,6 +4,10 @@
 
 ***[Click here to download KBNHud](https://github.com/Jotunn/kbnhud/archive/refs/heads/master.zip)***
 
+### Extract
+
+Extract `kbnhud-master.zip`, and you should see it give you a `kbnhud-master` folder
+
 ### Install
 
 **Where to install:**
