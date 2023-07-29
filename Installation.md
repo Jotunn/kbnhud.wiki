@@ -34,7 +34,7 @@ Or to:
 
 `(Games drive)/SteamLibrary/SteamApps/common/Team Fortress 2/tf/custom`
 
-Copy+Paste the `kbnhud-master` folder into the above folder
+Copy+Paste the `kbnhud-master` folder into the above folders, whichever one you are using
 
 ***Linux (Most distros)***
 
@@ -45,7 +45,7 @@ Or to:
 
 `(Games drive)/SteamLibrary/steamapps/common/Team Fortress 2/tf/custom`
 
-Copy+Paste the `kbnhud-master` folder into the above folder
+Copy+Paste the `kbnhud-master` folder into the above folders, whichever one you are using
 
 **If the above file paths aren't exact to your distro, simply use the manage files menu option from within steam. The above example is the file path for most distros, as steam makes a folder link to the local data folder used by the distro within `(home folder)/.steam/`**
 
