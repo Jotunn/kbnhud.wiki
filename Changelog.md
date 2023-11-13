@@ -1,6 +1,12 @@
 ## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version. All known release dates are also listed.
 
-## Current release is at the top; KBNHud has had 114 releases to date.
+## Current release is at the top; KBNHud has had 115 releases to date.
+
+### [KBNHud v514 - Supercell Edition](https://github.com/Jotunn/kbnhud/releases/tag/v514) (November 12, 2023)
+
+* Updated VSH HUD to use a custom health bar for Saxton Hale
+
+**NOTE:** Hypnotize and m0rehud for the base VSH HUD file, techno on the HUDS.TF Discord for pointing me to resources, and to [Squid Eevee](https://gamebanana.com/mods/460590) on Gamebanana for sorting out the file locations to make this work, see [their mod here.](https://gamebanana.com/mods/460590)
 
 ### [KBNHud v513 - Shaktar Donetsk Edition](https://github.com/Jotunn/kbnhud/releases/tag/v513) (July 18, 2023)
 
