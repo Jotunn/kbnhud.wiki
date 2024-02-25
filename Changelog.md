@@ -1,6 +1,16 @@
 ## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version. All known release dates are also listed.
 
-## Current release is at the top; KBNHud has had 115 releases to date.
+## Current release is at the top; KBNHud has had 116 releases to date.
+
+### [KBNHud v515 - Optimist Edition](https://github.com/Jotunn/kbnhud/releases/tag/v515) (February 25, 2024)
+
+* Split the DemoUI button on the main menu to make one for DemoUI 2, allowing for better preference with users
+
+* Fixed MMPH and Gas Passer overlap
+
+* Fixed Competitive round counters being covered by KOTH timers, also generally neatened up their placement and alignments, as well as shrinking them to a much more reasonable size to fit neatly into the margins of both KOTH and CP modes
+
+* Fixed with prior GitHub merge: fixed war paint mouseover panel in inventory to not cut names off, thanks to  impale1
 
 ### [KBNHud v514 - Supercell Edition](https://github.com/Jotunn/kbnhud/releases/tag/v514) (November 12, 2023)
 
