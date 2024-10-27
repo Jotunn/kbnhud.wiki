@@ -1,6 +1,14 @@
 ## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version. All known release dates are also listed.
 
-## Current release is at the top; KBNHud has had 116 releases to date.
+## Current release is at the top; KBNHud has had 117 releases to date.
+
+### [KBNHud v516 - Miami Disco Edition](https://github.com/Jotunn/kbnhud/releases/tag/v516) (October 27, 2024)
+
+* Fixed font scaling post Scream Fortress 2024
+
+* Removed 1112e's class portraits from the overrides folder as it was never fixed for the current preloading methods and I personally doubt anyone using this HUD still uses them. They will be available via previous HUD versions.
+
+**NOTE:** To fix font scaling in chat, server browser, console, etc, you must run the console command vgui_ui_scale_factor. Default is 1, which on displays 1080p or less will be normal. On displays over that, ie 1440p, those will be scaled up massively. To have these be normal as before, run the command with 0.5. I will be adding this to the Woolen's configs but commented out by default.
 
 ### [KBNHud v515 - Optimist Edition](https://github.com/Jotunn/kbnhud/releases/tag/v515) (February 25, 2024)
 
