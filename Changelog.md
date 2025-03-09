@@ -2,6 +2,10 @@
 
 ## Current release is at the top; KBNHud has had 117 releases to date.
 
+### [KBNHud v517 - Stoyat Devchonki Edition](https://github.com/Jotunn/kbnhud/releases/tag/v517) (March 9, 2025)
+
+* Fixed fonts being completely broken since the SDK update, my bad for not getting off my ass on this. Please report any missed spots.
+
 ### [KBNHud v516 - Miami Disco Edition](https://github.com/Jotunn/kbnhud/releases/tag/v516) (October 27, 2024)
 
 * Fixed font scaling post Scream Fortress 2024
