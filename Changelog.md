@@ -6,6 +6,8 @@
 
 * Fixed fonts being completely broken since the SDK update, my bad for not getting off my ass on this. Please report any missed spots.
 
+[Full changelog in commit](https://github.com/Jotunn/kbnhud/commit/d2c81fbc72f29f0006f8d0ddc43d0bc31d6eb199)
+
 ### [KBNHud v516 - Miami Disco Edition](https://github.com/Jotunn/kbnhud/releases/tag/v516) (October 27, 2024)
 
 * Fixed font scaling post Scream Fortress 2024
