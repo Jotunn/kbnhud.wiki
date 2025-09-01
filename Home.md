@@ -6,9 +6,9 @@ Use the sidebar to navigate to specific instructions >>>>>>>
 Before you go any further:
 ======
 
-If you're on Windows
+If you're on Windows or Linux
 ------
-KBNHud is now included in [CriticalFlaw's and Revan's HUD Editor](https://github.com/CriticalFlaw/TF2HUD.Editor), an installer and customization tool that provides a visual system for enabling the customizations you use, as well as set up your crosshairs, colors, and more.
+KBNHud is included in [CriticalFlaw's and Revan's HUD Editor](https://github.com/CriticalFlaw/TF2HUD.Editor), an installer and customization tool that provides a visual system for enabling the customizations you use, as well as set up your crosshairs, colors, and more.
 
 How to edit HUD files
 ------
