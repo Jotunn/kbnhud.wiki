@@ -6,14 +6,14 @@
 
 16x9 Mode
 ======
-![Example](https://i.imgur.com/4hLvOkb.png)
-![Example](https://i.imgur.com/WfAwlZQ.png)
+![Example](https://i.imgur.com/AWJG1RZ.png)
+![Example](https://i.imgur.com/ddcMIrI.png)
 ![Example](https://i.imgur.com/WydbIvr.png)
-![Example](https://i.imgur.com/uvXQAis.png)
+![Example](https://i.imgur.com/uVFHl5g.png)
 
 4x3 Mode
 ======
-![Example](https://i.imgur.com/eAqOo7H.png)
-![Example](https://i.imgur.com/3V3t5MI.png)
-![Example](https://i.imgur.com/a1THqfi.png)
-![Example](https://i.imgur.com/M1X0vRm.png)
+![Example](https://i.imgur.com/RxAVKAe.png)
+![Example](https://i.imgur.com/SvDKG5H.png)
+![Example](https://i.imgur.com/IhxcX1z.png)
+![Example](https://i.imgur.com/ABbfg2D.png)
