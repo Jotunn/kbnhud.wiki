@@ -1,6 +1,16 @@
 ## This is the changelog for the HUD, going back to v1. All versions on GitHub now link to their release or commit, and all Edition names have been added as of 1/23/23, when I recovered the full archives of every HUD version. All known release dates are also listed.
 
-## Current release is at the top; KBNHud has had 118 releases to date.
+## Current release is at the top; KBNHud has had 119 releases to date.
+
+### [KBNHud v518 - Long As I Can See The Light Edition](https://github.com/Jotunn/kbnhud/releases/tag/v518) (March 20, 2026)
+
+* Added new Main Menu background, as well as matching loading screen background a photo taken by myself on 35mm slide film, chosen from 10 options by the HUDS.tf discord community. Come the next Smisssmas update, a more winter-y themed photo will go up in its place.
+
+* Added background to the main menu rank panel, as the new main menu background image is bright and makes the white text impossible to read without this rank background.
+
+**Special Thanks to:** The HUDS.tf community discord for the background voting.
+
+[Full changelog in commit](https://github.com/Jotunn/kbnhud/commit/daeda0c20310a54646253f7dfdc9536ae7acdfb6)
 
 ### [KBNHud v517 - Stoyat Devchonki Edition](https://github.com/Jotunn/kbnhud/releases/tag/v517) (March 9, 2025)
 
