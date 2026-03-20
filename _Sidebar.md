@@ -35,7 +35,7 @@
 [LINKS](https://github.com/Jotunn/kbnhud/wiki/Links)
 ------
 * [Download](https://github.com/Jotunn/kbnhud/archive/refs/heads/master.zip)
-* [Screenshots](https://imgur.com/a/nmXU42d)
+* [Screenshots](https://imgur.com/a/MIXppFP)
 
 [CREDITS](https://github.com/Jotunn/kbnhud/wiki/Credits-dir)
 -------
