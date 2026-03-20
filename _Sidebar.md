@@ -1,4 +1,4 @@
-![blah](https://i.imgur.com/ehYUnaI.png)
+![blah](https://i.imgur.com/r6Yv3Pz.png)
 [HOME](https://github.com/Jotunn/kbnhud/wiki)
 =======
 [SETUP](https://github.com/Jotunn/kbnhud/wiki/Setup)
