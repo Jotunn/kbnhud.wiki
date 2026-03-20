@@ -8,7 +8,7 @@
 
 **MENU VTFS:** extracrispy & Rawsor
 
-**MAIN MENU BACKGROUND, BANNERS:** Alena Aenami, via her [ArtStation](https://aenamiart.artstation.com/). The piece used is called [Stardust](https://aenamiart.artstation.com/projects/4Xa124).
+**MAIN MENU BACKGROUND, BANNERS:** Myself, all backgrounds from March 2026 onward are photos taken by me on a 35mm film camera
 
 **HITMARKERS:** Originally written by Quartz, updated versions by Hypnotize
 
