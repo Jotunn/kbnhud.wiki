@@ -2,4 +2,4 @@
 
 2. To disable, delete the copy of `killfeedbackground_hudlayout.res` from `^customizations/#enabled`.
 
-![Example](https://i.imgur.com/yGi8cAN.png)
+![Example](https://i.imgur.com/WShRbJZ.png)
