@@ -8,6 +8,8 @@
 
 * Added background to the main menu rank panel, as the new main menu background image is bright and makes the white text impossible to read without this rank background.
 
+* UNDOCUMENTED IN CHANGELOG FILE: Added missing team swap buttons to the war paint preview window
+
 **Special Thanks to:** The HUDS.tf community discord for the background voting.
 
 [Full changelog in commit](https://github.com/Jotunn/kbnhud/commit/daeda0c20310a54646253f7dfdc9536ae7acdfb6)
