@@ -26,7 +26,7 @@
 
 * Removed 1112e's class portraits from the overrides folder as it was never fixed for the current preloading methods and I personally doubt anyone using this HUD still uses them. They will be available via previous HUD versions.
 
-**NOTE:** To fix font scaling in chat, server browser, console, etc, you must run the console command vgui_ui_scale_factor. Default is 1, which on displays 1080p or less will be normal. On displays over that, ie 1440p, those will be scaled up massively. To have these be normal as before, run the command with 0.5. I will be adding this to the Woolen's configs but commented out by default.
+**NOTE:** To fix font scaling in chat, server browser, console, etc, you must run the console command `vgui_ui_scale_factor`. Default is 1, which on displays 1080p or less will be normal. On displays over that, ie 1440p, those will be scaled up massively. To have these be normal as before, run the command with 0.5. I will be adding this to the Woolen's configs but commented out by default.
 
 ### [KBNHud v515 - Optimist Edition](https://github.com/Jotunn/kbnhud/releases/tag/v515) (February 25, 2024)
 
