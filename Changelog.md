@@ -4,15 +4,11 @@
 
 ### [KBNHud v519 - Down On The Riverbed Edition](https://github.com/Jotunn/kbnhud/releases/tag/v519) (October 29, 2026)
 
-* Added new Main Menu background, as well as matching loading screen background a photo taken by myself on 35mm slide film, chosen from 10 options by the HUDS.tf discord community. Come the next Smisssmas update, a more winter-y themed photo will go up in its place.
+* Added new Main Menu background, this time with more fall colors
 
-* Added background to the main menu rank panel, as the new main menu background image is bright and makes the white text impossible to read without this rank background.
+* Added map release years to the casual map selections, up-to-date with Scream Fortress XVIII (2026)
 
-* UNDOCUMENTED IN CHANGELOG FILE: Added missing team swap buttons to the war paint preview window
-
-**Special Thanks to:** The HUDS.tf community discord for the background voting.
-
-[Full changelog in commit](https://github.com/Jotunn/kbnhud/commit/daeda0c20310a54646253f7dfdc9536ae7acdfb6)
+[Full changelog in commit](https://github.com/Jotunn/kbnhud/commit/66fc21fa5886c2a589d8b7190a0a97b979c19ecd)
 
 ### [KBNHud v518 - Long As I Can See The Light Edition](https://github.com/Jotunn/kbnhud/releases/tag/v518) (March 20, 2026)
 
